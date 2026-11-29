@@ -19,7 +19,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: node deneme/muze-konum.mjs
       - run: node deneme/ek-yerler.mjs
+        if: ${{ hashFiles('deneme/ek-yerler.mjs') != '' && github.event_name == 'workflow_dispatch' }}
       - name: Raporu dala yaz
         run: |
           git config user.name "github-actions[bot]"
