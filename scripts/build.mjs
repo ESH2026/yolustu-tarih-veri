@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 
-const UA = 'YolustuTarih/1.0 (https://github.com/ESH2026/antik-rota; veri derleme)';
+const UA = 'YolustuTarih/1.0 (https://github.com/ESH2026/yolustu-tarih; veri derleme)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function getJSON(url, opt = {}, tries = 4) {
   let last;
