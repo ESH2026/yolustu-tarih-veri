@@ -1,4 +1,4 @@
-// Antik Rota açık verisi — haftalık derleyici (GitHub Actions: .github/workflows/guncelle.yml)
+// Yolüstü Tarih açık verisi — haftalık derleyici (GitHub Actions: .github/workflows/guncelle.yml)
 // 1) Bakanlık (DÖSİMM) ücret sayfasından ücret/durum (kapalı vb.) bilgisini yeniler, yeni ören yerlerini ekler.
 // 2) Vikipedi "Türkiye'deki antik kentler listesi" ve "List of ancient settlements in Turkey" sayfalarından
 //    Bakanlık listesinde olmayan antik kentleri ekler (koordinat: Vikipedi maddesi ya da Vikiveri P625).
@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 
-const UA = 'AntikRota/1.0 (https://github.com/ESH2026/antik-rota; veri derleme)';
+const UA = 'YolustuTarih/1.0 (https://github.com/ESH2026/antik-rota; veri derleme)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function getJSON(url, opt = {}, tries = 4) {
   let last;

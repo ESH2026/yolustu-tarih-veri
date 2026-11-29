@@ -1,6 +1,6 @@
-# Antik Rota – açık veri
+# Yolüstü Tarih – açık veri
 
-[Antik Rota](https://github.com/ESH2026) Android uygulamasının kullandığı veri. Uygulama açılınca günde en fazla bir kez buradaki `dist/version.json` dosyasına bakar; yeni sürüm varsa listeyi indirir.
+[Yolüstü Tarih](https://github.com/ESH2026) Android uygulamasının kullandığı veri. Uygulama açılınca günde en fazla bir kez buradaki `dist/version.json` dosyasına bakar; yeni sürüm varsa listeyi indirir.
 
 ## Dosyalar
 
