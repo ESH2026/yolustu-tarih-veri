@@ -1,0 +1,30 @@
+name: Deneme raporu (ek yerler)
+
+# Wikidata + OpenStreetMap çapraz kontrolü; sonucu "deneme-rapor" dalına yazar. Uygulama verisine dokunmaz.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['deneme/**', '.github/workflows/deneme-rapor.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  rapor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node deneme/ek-yerler.mjs
+      - name: Raporu dala yaz
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git checkout -B deneme-rapor
+          git add -f rapor
+          git commit -qm "Deneme raporu: ek yerler $(date -u +%F)"
+          git push -f origin deneme-rapor
