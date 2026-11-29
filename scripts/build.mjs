@@ -317,8 +317,9 @@ const readJSON = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } c
 const prevSites = readJSON(`${DIST}/sites.json`), prevEv = readJSON(`${DIST}/ev.json`), prevVer = readJSON(`${DIST}/version.json`) || {};
 if (!FINAL) FINAL = prevSites ? prevSites.ek : [];
 /* ---------- 2b) küçük resimler: Wikimedia Commons (Vikiveri P18 > Vikipedi sayfa görseli > Commons kategorisi) ---------- */
-const IMG_OK = /\.(jpe?g|png|webp)$/i;
-const IMG_BAD = /\b(map|maps|karte|harita|haritas[ıi]|plan|plano|location|locator|relief|atlas|legend|lageplan|positionskarte|coin|sikke|logo|flag|bayrak|diagram|drawing|circa|seal|stamp|pul)\b/i;
+const IMG_OK = /\.(jpe?g|webp)$/i; /* png/svg çoğunlukla harita ya da çizim */
+const IMG_BAD = /\b(map|maps|karte|harita|haritas[ıi]|plan|plano|location|locator|relief|atlas|legend|lageplan|positionskarte|coin|coins|sikke|moneta|munze|münze|nummus|drachm|tetradrachm|stater|obol|logo|flag|bayrak|diagram|drawing|circa|seal|stamp|pul|district|districts|ilçeleri|provinces|province)\b/i;
+const GEO_OK = /\b(ruin|ruins|ancient|antik|archaeolog\w*|arkeoloj\w*|theat(re|er)|tiyatro\w*|temple|tapınağı|tapınak|agora|necropolis|nekropol\w*|column\w*|sütun\w*|castle|kale\w*|church|kilise\w*|tomb\w*|mezar\w*|amphitheat\w*|stadi\w*|bath\w*|hamam\w*|aqueduct|kemer\w*|höyük\w*|hüyük\w*|mound|excavation|kazı\w*|acropolis|akropol\w*|basilica|bazilika|mosaic|mozaik\w*|fortress|walls|sur|gate|kapı\w*|cistern|sarnıç\w*|monastery|manastır\w*|cave|mağara\w*)\b/i;
 const imgPath = f => { const n = String(f || '').replace(/^(File|Dosya):/i, '').replace(/ /g, '_'); if (!IMG_OK.test(n) || IMG_BAD.test(n.replace(/[_\-,.()]+/g, ' '))) return null; const h = crypto.createHash('md5').update(n).digest('hex'); return `${h[0]}/${h.slice(0, 2)}/${n}`; };
 async function pageInfo(host, titles) {
   const out = {};
@@ -350,7 +351,7 @@ async function searchPage(host, s) {
   } catch (e) { return null; }
 }
 const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevSites.ek) : [])) if (s.img) prevImg[s.id] = s.img;
-{ const n = {}; for (const v of Object.values(prevImg)) n[v] = (n[v] || 0) + 1; for (const [id, v] of Object.entries(prevImg)) if (n[v] >= 3 || !imgPath(v.split('/').pop())) delete prevImg[id]; }
+{ const n = {}; for (const v of Object.values(prevImg)) n[v] = (n[v] || 0) + 1; for (const [id, v] of Object.entries(prevImg)) if (n[v] >= 2 || !imgPath(v.split('/').pop())) delete prevImg[id]; }
 const fullImg = process.env.EV === '1' || process.env.IMG === '1' || !Object.keys(prevImg).length;
 try {
   const ALLS = BASE.concat(FINAL);
@@ -406,11 +407,11 @@ try {
   const aiTr = await articleImages('tr.wikipedia.org', noMain, 'tw'), aiEn = await articleImages('en.wikipedia.org', noMain, 'w');
   console.log('Madde fotoğrafı taranan yer:', noMain.length);
   /* aday görseller; birçok yerde ortak görünen görsel (konum haritası vb.) elenir */
-  for (const s of need) { const w = s.q && wd[s.q]; s._c = [...new Set([...(w ? w.p18 : []), s._en, s._tr, ...((s.tw && aiTr[s.tw]) || []), ...((s.w && aiEn[s.w]) || [])].map(imgPath).filter(Boolean))]; s._cat = w && w.p373; }
+  for (const s of need) { const w = s.q && wd[s.q]; s._p18 = new Set((w ? w.p18 : []).map(imgPath).filter(Boolean)); s._c = [...new Set([...s._p18, s._en, s._tr, ...((s.tw && aiTr[s.tw]) || []), ...((s.w && aiEn[s.w]) || [])].map(x => x && x.includes('/') && /^[0-9a-f]\//.test(x) ? x : imgPath(x)).filter(Boolean))]; s._cat = w && w.p373; }
   const freq = {}; for (const s of ALLS) for (const c of (s._c || (s.img ? [s.img] : []))) freq[c] = (freq[c] || 0) + 1;
   let fromCat = 0, fromGeo = 0;
   for (const s of need) {
-    s.img = s._c.find(c => freq[c] < 3) || null;
+    s.img = s._c.find(c => freq[c] < (s._p18.has(c) ? 3 : 2)) || null;
     if (!s.img && s._cat) {
       try {
         const j = await getJSON(`https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=categorymembers&cmtype=file&cmlimit=20&cmtitle=${encodeURIComponent('Category:' + s._cat)}`, {}, 2);
@@ -423,18 +424,18 @@ try {
     if (!s.img && !/yaklaşık|otomatik/.test((s.k || '') + (s.not || ''))) {
       try {
         const j = await getJSON(`https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=geosearch&gsnamespace=6&gsradius=400&gslimit=15&gscoord=${s.lat}|${s.lng}`, {}, 2);
-        const f = ((j.query && j.query.geosearch) || []).sort((a, b) => a.dist - b.dist).map(g => g.title).filter(t => /\.jpe?g$/i.test(t)).map(imgPath).find(c => c && !(freq[c] >= 3));
+        const f = ((j.query && j.query.geosearch) || []).sort((a, b) => a.dist - b.dist).map(g => g.title).filter(t => /\.jpe?g$/i.test(t) && (GEO_OK.test(t.replace(/[_\-,.()]+/g, ' ')) || [...toks(s.n, s.il)].some(k => k.length >= 4 && ph(low(t)).includes(k)))).map(imgPath).find(c => c && !(freq[c] >= 2));
         if (f) { s.img = f; fromGeo++; }
       } catch (e) { /* yok */ }
       await sleep(200);
     }
     if (!s.img && !fullImg && prevImg[s.id]) s.img = prevImg[s.id];
     if (!s.img) delete s.img;
-    delete s._en; delete s._tr; delete s._c; delete s._cat;
+    delete s._en; delete s._tr; delete s._c; delete s._cat; delete s._p18;
   }
   console.log('Görselli yer:', ALLS.filter(s => s.img).length, '/', ALLS.length, '· kategoriden:', fromCat, '· konumdan:', fromGeo, '· düzeltilen İngilizce madde:', fixedW);
   console.log('Görseli olmayan Bakanlık yerleri:', BASE.filter(s => !s.img).map(s => s.n).join(', '));
-} catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(FINAL)) { delete s._en; delete s._tr; delete s._c; delete s._cat; if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; } }
+} catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(FINAL)) { delete s._en; delete s._tr; delete s._c; delete s._cat; delete s._p18; if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; } }
 
 const MIRRORS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 const EV_DEADLINE = Date.now() + 15 * 60 * 1000; /* Overpass için en fazla 15 dakika */

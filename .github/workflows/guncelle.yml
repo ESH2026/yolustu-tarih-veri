@@ -29,6 +29,7 @@ jobs:
       - name: Veriyi derle
         run: |
           if { [ "$(date -u +%u)" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; } || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then export EV=1; fi
+          if [ "${{ github.event_name }}" = "push" ]; then export IMG=1; fi   # betik değişince görselleri baştan tara
           node scripts/build.mjs
       - name: Değişiklikleri işle
         run: |
