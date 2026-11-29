@@ -2,6 +2,10 @@
 
 ## 2026-11-29
 
+- Müzeler eklendi: 186 müze ve tarihi yapı
+
+## 2026-11-29
+
 - Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
 
 ## 2026-11-29
