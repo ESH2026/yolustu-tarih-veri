@@ -3,9 +3,6 @@ name: Deneme raporu (ek yerler)
 # Wikidata + OpenStreetMap çapraz kontrolü; sonucu "deneme-rapor" dalına yazar. Uygulama verisine dokunmaz.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['deneme/muze-konum.mjs', 'deneme/ek-yerler.mjs', '.github/workflows/deneme-rapor.yml']
 
 permissions:
   contents: write
@@ -26,7 +23,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/r && cp -r rapor/. /tmp/r/
+          mkdir -p /tmp/r && cp -r rapor/. /tmp/r/ && rm -rf rapor
           git fetch -q origin deneme-rapor && git checkout -q -B deneme-rapor origin/deneme-rapor || git checkout -q -B deneme-rapor
           mkdir -p rapor && cp -r /tmp/r/. rapor/
           git add -f rapor

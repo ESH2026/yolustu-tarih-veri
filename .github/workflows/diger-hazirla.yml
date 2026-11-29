@@ -2,9 +2,6 @@ name: Diğer gezilecek yerleri hazırla (bir kez)
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['deneme/hazirla.mjs', 'deneme/diger-aday.csv', '.github/workflows/diger-hazirla.yml']
 
 permissions:
   contents: write
