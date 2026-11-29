@@ -6,13 +6,14 @@
 
 | Dosya | İçerik |
 |---|---|
-| `dist/sites.json` | `bakanlik`: T.C. Kültür ve Turizm Bakanlığı listesindeki ören yerleri, kaleler, kaya kiliseleri vb. (ücret, kapalı/açık durumu). `ek`: Bakanlık listesinde olmayan antik kentler ve höyükler (Vikipedi/Vikiveri). |
+| `dist/sites.json` | `bakanlik`: T.C. Kültür ve Turizm Bakanlığı listesindeki ören yerleri, kaleler, kaya kiliseleri vb. (ücret, kapalı/açık durumu). `muze`: aynı listedeki müzeler ve diğer tarihi yapılar (konumları OpenStreetMap/Vikipedi'den otomatik bulundu). `ek`: Bakanlık listesinde olmayan antik kentler ve höyükler (Vikipedi/Vikiveri). |
 | `dist/ev.json` | Yerlerin 30 km çevresindeki elektrikli araç şarj istasyonları ve 500 m içindeki otoparklar (OpenStreetMap). |
 | `dist/version.json` | Sürüm, tarih ve son değişikliklerin özeti. |
 | `veri/bakanlik.json` | Bakanlık listesinin ana kaydı (Google yer kimliği, elle eklenen notlar). |
+| `veri/muzeler.json` | Müzelerin ana kaydı (Bakanlık listesindeki adı `dn`, bulunan konum). Konumu yanlışsa buradan düzeltilebilir. |
 | `DEGISIKLIKLER.md` | Her güncellemede neyin değiştiği. |
 
-Yer alanları: `id`, `n` ad, `il`, `ilce`, `lat`, `lng`, `c` tür (`antik`, `kaya`, `kale`, `hoyuk`, `diger`), `u` giriş (`MüzeKart` / `Ücretsiz`; Vikipedi kaynaklılarda boş), `k` not (kapalı, konum yaklaşık vb.), `w` İngilizce Vikipedi maddesi, `tw` Türkçe Vikipedi maddesi, `q` Vikiveri kimliği, `pid` Google yer kimliği, `src: "w"` Vikipedi kaynaklı, `img` Wikimedia Commons görselinin yolu (küçük resim: `https://upload.wikimedia.org/wikipedia/commons/thumb/<img>/250px-<dosya adı>`; yazar ve lisans Commons sayfasında).
+Yer alanları: `id`, `n` ad, `il`, `ilce`, `lat`, `lng`, `c` tür (`antik`, `kaya`, `kale`, `hoyuk`, `muze`, `diger`), `u` giriş (`MüzeKart` / `Ücretsiz`; Vikipedi kaynaklılarda boş), `k` not (kapalı, konum yaklaşık vb.), `w` İngilizce Vikipedi maddesi, `tw` Türkçe Vikipedi maddesi, `q` Vikiveri kimliği, `pid` Google yer kimliği, `src: "w"` Vikipedi kaynaklı, `img` Wikimedia Commons görselinin yolu (küçük resim: `https://upload.wikimedia.org/wikipedia/commons/thumb/<img>/250px-<dosya adı>`; yazar ve lisans Commons sayfasında).
 
 ## Güncelleme
 

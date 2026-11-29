@@ -119,6 +119,8 @@ const core = s => low(s).replace(STOP, ' ').replace(/\s+/g, ' ').trim();
 const DOSIM_URL = 'https://dosim.ktb.gov.tr/TR-218202/muze-ve-oren-yeri-ucretleri.html';
 const BAK_FILE = 'veri/bakanlik.json';
 const BASE = JSON.parse(fs.readFileSync(BAK_FILE, 'utf8'));
+const MUZE_FILE = 'veri/muzeler.json';
+const MUZE = fs.existsSync(MUZE_FILE) ? JSON.parse(fs.readFileSync(MUZE_FILE, 'utf8')) : [];
 const today = new Date().toISOString().slice(0, 10);
 const CHANGES = [];
 const decode = s => String(s || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n)).replace(/\s+/g, ' ').trim();
@@ -165,6 +167,17 @@ async function fetchDosim() {
   }
   if (rows.length < 100) throw new Error('DÖSİMM tablosu okunamadı (' + rows.length + ' satır)');
   return rows;
+}
+async function photonFind(q, il, tag) {
+  try {
+    const j = await getJSON(`https://photon.komoot.io/api/?limit=5&bbox=25.5,35.7,45,42.4${tag ? '&osm_tag=' + tag : ''}&q=${encodeURIComponent(q)}`, {}, 2);
+    const f = (j.features || []).find(f => low(f.properties.state || '').includes(low(il)) || low(f.properties.county || '').includes(low(il)) || low(f.properties.city || '').includes(low(il)));
+    if (f) return [f.geometry.coordinates[1], f.geometry.coordinates[0]];
+  } catch (e) { /* bulunamadı */ }
+  return null;
+}
+async function geocodeMuseum(name, il) {
+  return (await photonFind(name, il, 'tourism:museum')) || (await sleep(1100), await photonFind(`${name}, ${il}`, il)) || geocode(name, il);
 }
 async function geocode(name, il) {
   const q = `${name.replace(/\b(Ören Yeri|Antik Kenti|Arkeolojik Alanı)\b/g, '').trim()}, ${il}`;
@@ -219,7 +232,34 @@ try {
     const du = condense(r.durum); if (du) s.durum = du; if (closedAll(du)) s.kapali = 1;
     BASE.push(s); CHANGES.push(`YENİ: ${n} (${r.il})`);
   }
+  /* müzeler (ve listede olup ören yeri olmayan diğer yapılar): ayrı kayıt, konum bir kez bulunur */
+  const firstMuze = MUZE.length === 0, byDn = new Map(MUZE.map(m => [m.dn, m])), seen = new Set();
+  let nextM = Math.max(5000, ...MUZE.map(m => m.id)) + 1, addedM = 0;
+  for (const [i, r] of rows.entries()) {
+    if (used.has(i) || isSite(r.name) || seen.has(r.name)) continue;
+    seen.add(r.name);
+    const u = low(r.tc).includes('ucretsiz') ? 'Ücretsiz' : 'MüzeKart', du = condense(r.durum);
+    let m = byDn.get(r.name);
+    if (!m) {
+      const n = titleTR(r.name).replace(/\bTbmm\b/g, 'TBMM');
+      const c = await geocodeMuseum(n, r.il); await sleep(1100);
+      if (!c) { console.log('Müze konumu bulunamadı:', r.name, `(${r.il})`); continue; }
+      m = { id: nextM++, n, il: r.il, ilce: '', lat: r5(c[0]), lng: r5(c[1]), c: /muze/.test(low(r.name)) ? 'muze' : 'diger', u, dn: r.name };
+      if (!firstMuze) { m.yeni = today; CHANGES.push(`YENİ müze: ${n} (${r.il})`); }
+      MUZE.push(m); byDn.set(r.name, m); addedM++;
+    } else {
+      if (m.yok) delete m.yok;
+      if (u !== m.u) { CHANGES.push(`${m.n} (${m.il}): ${m.u} → ${u}`); m.u = u; }
+      if ((du || '') !== (m.durum || '')) CHANGES.push(`${m.n} (${m.il}): ${du ? `"${du}"` : 'kapalı/ücret notu kalktı'}`);
+    }
+    if (du) m.durum = du; else delete m.durum;
+    if (closedAll(du)) m.kapali = 1; else delete m.kapali;
+  }
+  for (const m of MUZE) if (!seen.has(m.dn) && !m.yok) { m.yok = today; CHANGES.push(`${m.n} (${m.il}): Bakanlık listesinden çıktı`); }
+  if (firstMuze && addedM) CHANGES.push(`Müzeler eklendi: ${addedM} müze ve tarihi yapı`);
+  console.log('Müze kaydı:', MUZE.length, '· yeni:', addedM);
 } catch (e) { console.warn('Bakanlık listesi güncellenemedi, eski hâli korunuyor:', e.message); }
+fs.writeFileSync(MUZE_FILE, '[\n' + MUZE.map(s => JSON.stringify(s)).join(',\n') + '\n]\n');
 fs.writeFileSync(BAK_FILE, '[\n' + BASE.map(s => JSON.stringify(s)).join(',\n') + '\n]\n');
 
 /* ---------- 2) Vikipedi/Vikiveri: Bakanlık listesinde olmayan antik kentler ---------- */
@@ -319,7 +359,7 @@ if (!FINAL) FINAL = prevSites ? prevSites.ek : [];
 /* ---------- 2b) küçük resimler: Wikimedia Commons (Vikiveri P18 > Vikipedi sayfa görseli > Commons kategorisi) ---------- */
 const IMG_OK = /\.(jpe?g|webp)$/i; /* png/svg çoğunlukla harita ya da çizim */
 const IMG_BAD = /\b(map|maps|karte|harita|haritas[ıi]|plan|plano|location|locator|relief|atlas|legend|lageplan|positionskarte|coin|coins|sikke|moneta|munze|münze|münzkabinett|numismatic|cng|nummus|drachm|tetradrachm|stater|obol|satrap|kings|menologion|bc|logo|flag|bayrak|diagram|drawing|circa|seal|stamp|pul|district|districts|ilçeleri|provinces|province)\b/i;
-const GEO_OK = /\b(ruin|ruins|ancient|antik|archaeolog\w*|arkeoloj\w*|theat(re|er)|tiyatro\w*|temple|tapınağı|tapınak|agora|necropolis|nekropol\w*|column\w*|sütun\w*|castle|kale\w*|church|kilise\w*|tomb\w*|mezar\w*|amphitheat\w*|stadi\w*|bath\w*|hamam\w*|aqueduct|kemer\w*|höyük\w*|hüyük\w*|mound|excavation|kazı\w*|acropolis|akropol\w*|basilica|bazilika|mosaic|mozaik\w*|fortress|walls|sur|gate|kapı\w*|cistern|sarnıç\w*|monastery|manastır\w*|cave|mağara\w*)\b/i;
+const GEO_OK = /\b(ruin|ruins|ancient|antik|archaeolog\w*|arkeoloj\w*|theat(re|er)|tiyatro\w*|temple|tapınağı|tapınak|agora|necropolis|nekropol\w*|column\w*|sütun\w*|castle|kale\w*|church|kilise\w*|tomb\w*|mezar\w*|amphitheat\w*|stadi\w*|bath\w*|hamam\w*|aqueduct|kemer\w*|höyük\w*|hüyük\w*|mound|excavation|kazı\w*|acropolis|akropol\w*|basilica|bazilika|mosaic|mozaik\w*|fortress|walls|sur|gate|kapı\w*|cistern|sarnıç\w*|monastery|manastır\w*|cave|mağara\w*|museum|müze\w*|muzesi|exhibit\w*|sergi\w*)\b/i;
 const imgPath = f => { const n = String(f || '').replace(/^(File|Dosya):/i, '').replace(/ /g, '_'); if (!IMG_OK.test(n) || IMG_BAD.test(n.replace(/[_\-,.()]+/g, ' '))) return null; const h = crypto.createHash('md5').update(n).digest('hex'); return `${h[0]}/${h.slice(0, 2)}/${n}`; };
 async function pageInfo(host, titles) {
   const out = {};
@@ -350,11 +390,11 @@ async function searchPage(host, s) {
     return ok.find(p => /\((antik|ören|arkeolojik|ancient|archaeological)|\b(antik kent|ören yeri)\b/i.test(p.title) || low(p.title).includes(low(s.il))) || ok[0] || null;
   } catch (e) { return null; }
 }
-const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevSites.ek) : [])) if (s.img) prevImg[s.id] = s.img;
+const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevSites.muze || [], prevSites.ek) : [])) if (s.img) prevImg[s.id] = s.img;
 { const n = {}; for (const v of Object.values(prevImg)) n[v] = (n[v] || 0) + 1; for (const [id, v] of Object.entries(prevImg)) if (n[v] >= 2 || !imgPath(v.split('/').pop())) delete prevImg[id]; }
 const fullImg = process.env.EV === '1' || process.env.IMG === '1' || !Object.keys(prevImg).length;
 try {
-  const ALLS = BASE.concat(FINAL);
+  const ALLS = BASE.concat(MUZE.filter(m => !m.yok), FINAL);
   const need = fullImg ? ALLS : ALLS.filter(s => !prevImg[s.id]);
   for (const s of ALLS) if (!fullImg && prevImg[s.id]) s.img = prevImg[s.id];
   console.log('Görsel aranacak yer:', need.length, fullImg ? '(tam tarama)' : '(yalnız eksikler)');
@@ -435,7 +475,7 @@ try {
   }
   console.log('Görselli yer:', ALLS.filter(s => s.img).length, '/', ALLS.length, '· kategoriden:', fromCat, '· konumdan:', fromGeo, '· düzeltilen İngilizce madde:', fixedW);
   console.log('Görseli olmayan Bakanlık yerleri:', BASE.filter(s => !s.img).map(s => s.n).join(', '));
-} catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(FINAL)) { delete s._en; delete s._tr; delete s._c; delete s._cat; delete s._p18; if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; } }
+} catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(MUZE, FINAL)) { delete s._en; delete s._tr; delete s._c; delete s._cat; delete s._p18; if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; } }
 
 const MIRRORS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 const EV_DEADLINE = Date.now() + 15 * 60 * 1000; /* Overpass için en fazla 15 dakika */
@@ -459,7 +499,7 @@ let EV = prevEv;
 const doEV = process.env.EV === '1' || !prevEv;
 if (!doEV) console.log('Şarj/otopark verisi bu çalıştırmada yenilenmiyor (haftalık).');
 else try {
-  const ALL = BASE.concat(FINAL).map(s => [s.id, s.lat, s.lng]);
+  const ALL = BASE.concat(MUZE.filter(m => !m.yok), FINAL).map(s => [s.id, s.lat, s.lng]);
   const st = await overpass('[out:json][timeout:110];nwr["amenity"="charging_station"](35.7,25.5,42.2,44.9);out center tags;');
   const SC = { type2: 't2', type2_combo: 'c2', chademo: 'ch', type1: 't1', type1_combo: 'c1', type2_cable: 't2k', schuko: 'sc', tesla_supercharger: 'ts' };
   const nrm = s => String(s || '').toLocaleLowerCase('tr').replace(/[^a-z0-9çğıöşü]/g, '');
@@ -495,7 +535,8 @@ else try {
 const hash = o => crypto.createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 12);
 const pub = s => { const o = { ...s }; delete o.dn; delete o.yok; const k = [o.durum, o.not].filter(Boolean).join(' · '); delete o.durum; delete o.not; if (k) o.k = k; return o; };
 const bak = BASE.map(pub);
-const sitesBody = { bakanlik: bak, ek: FINAL };
+const muz = MUZE.filter(m => !m.yok).map(pub);
+const sitesBody = { bakanlik: bak, muze: muz, ek: FINAL };
 const hS = hash(sitesBody), hE = hash(EV && { s: EV.s, p: EV.p });
 /* Vikipedi tarafındaki değişiklikler */
 if (prevSites) {
@@ -514,7 +555,7 @@ if (hS !== prevVer.hS) {
     ek: { kaynak: "Vikipedi – Türkiye'deki antik kentler listesi", kaynakUrl: 'https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_antik_kentler_listesi', tarih: today, adet: FINAL.length } }, ...sitesBody }));
 }
 if (EV && hE !== prevVer.hE) { ver.v = now; ver.hE = hE; ver.evTarih = EV.d; fs.writeFileSync(`${DIST}/ev.json`, JSON.stringify(EV)); }
-ver.bakanlik = bak.length; ver.ek = FINAL.length;
+ver.bakanlik = bak.length; ver.muze = muz.length; ver.ek = FINAL.length;
 if (ver.v !== prevVer.v) {
   ver.ozet = CHANGES.length ? CHANGES.slice(0, 3).join('; ').slice(0, 200) : 'Veri yenilendi';
   fs.writeFileSync(`${DIST}/version.json`, JSON.stringify(ver, null, 1));
