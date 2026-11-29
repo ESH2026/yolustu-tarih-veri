@@ -1,16 +1,15 @@
-// Konumu kesinleşmeyen birkaç müze için OpenStreetMap Nominatim araması (sonuç yalnız günlüğe yazılır).
+// Konumu kesinleşmeyen birkaç müze için OpenStreetMap'te çevredeki müzeleri listeler (sonuç yalnız günlüğe yazılır).
 const UA = 'YolustuTarih/1.0 (https://github.com/ESH2026/yolustu-tarih; muze konum kontrolu)';
-const sleep = ms => new Promise(r => setTimeout(r, ms));
-const Q = ['Arastalı Bedesten, Tokat', 'Tokat Müzesi', 'Sulu Han, Tokat', '15 Temmuz Şehitleri ve Demokrasi Müzesi, Kahramankazan', 'Enver Paşa Sokak, Kahramankazan', 'Ova Çayı Millet Bahçesi, Kahramankazan',
-  'Uluborlu Müzesi', 'müze, Uluborlu', 'Uluborlu, Isparta', 'Ahilik Müzesi, Kırşehir', 'Ahi Evran Külliyesi, Kırşehir', 'Ahi Evran Camii, Kırşehir',
-  'Side Müzesi, Manavgat', 'Arif Müfid Mansel, Side', 'Side Arkeoloji Müzesi', 'Kahramanmaraş Müzesi', 'Kahramanmaraş Arkeoloji Müzesi', 'Hacıbektaş Müzesi', 'Hacı Bektaş Veli Müzesi, Hacıbektaş',
-  'Aşık Veysel Müzesi, Şarkışla', 'Sivrialan, Şarkışla', 'Akdamar Adası, Gevaş'];
-for (const q of Q) {
-  try {
-    const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=4&countrycodes=tr&q=${encodeURIComponent(q)}`, { headers: { 'User-Agent': UA, 'Accept-Language': 'tr' } });
-    const j = r.ok ? await r.json() : [];
-    if (!j.length) console.log(`ARA | ${q} | sonuç yok`);
-    for (const x of j) console.log(`ARA | ${q} | ${(+x.lat).toFixed(5)},${(+x.lon).toFixed(5)} | ${x.category}/${x.type} | ${x.display_name.slice(0, 110)}`);
-  } catch (e) { console.log('ARA | ' + q + ' | hata ' + e.message); }
-  await sleep(1300);
+const MIRRORS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+const YER = { Kahramankazan: [40.207, 32.683, 7000], Uluborlu: [38.079, 30.449, 3000], Kirsehir: [39.146, 34.160, 3000], Side: [36.770, 31.392, 3000] };
+const q = '[out:json][timeout:90];(' + Object.values(YER).map(([la, lo, r]) => `nwr["tourism"="museum"](around:${r},${la},${lo});nwr["name"~"[Mm]üze"](around:${r},${la},${lo});nwr["name"~"15 Temmuz|Ahi|Mansel"](around:${r},${la},${lo});`).join('') + ');out center tags;';
+let j = null;
+for (const m of MIRRORS) {
+  try { const r = await fetch(m, { method: 'POST', body: 'data=' + encodeURIComponent(q), headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' } }); console.log(m, r.status); if (r.ok) { j = await r.json(); break; } }
+  catch (e) { console.log(m, 'hata', e.message); }
+}
+for (const e of (j ? j.elements : [])) {
+  const t = e.tags || {}, la = e.lat ?? e.center?.lat, lo = e.lon ?? e.center?.lon;
+  const yer = Object.entries(YER).sort((a, b) => Math.hypot(a[1][0] - la, a[1][1] - lo) - Math.hypot(b[1][0] - la, b[1][1] - lo))[0][0];
+  console.log(`ARA | ${yer} | ${t.name || '-'} | ${(+la).toFixed(5)},${(+lo).toFixed(5)} | ${t.tourism || t.historic || t.amenity || t.leisure || t.building || ''} | ${e.type}/${e.id}`);
 }
