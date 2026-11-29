@@ -371,12 +371,34 @@ try {
   /* Vikiveri: P18 (görsel), P373 (Commons kategorisi) */
   const qs = [...new Set(need.map(s => s.q).filter(Boolean))], wd = {};
   for (let i = 0; i < qs.length; i += 50) {
-    const j = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${qs.slice(i, i + 50).join('|')}`);
-    for (const [id, e] of Object.entries(j.entities || {})) { const v = p => ((e.claims || {})[p] || []).map(c => c.mainsnak && c.mainsnak.datavalue && c.mainsnak.datavalue.value).filter(Boolean); wd[id] = { p18: v('P18'), p373: v('P373')[0] }; }
+    const j = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|sitelinks&sitefilter=commonswiki&ids=${qs.slice(i, i + 50).join('|')}`);
+    for (const [id, e] of Object.entries(j.entities || {})) {
+      const v = p => ((e.claims || {})[p] || []).map(c => c.mainsnak && c.mainsnak.datavalue && c.mainsnak.datavalue.value).filter(Boolean);
+      const cw = e.sitelinks && e.sitelinks.commonswiki && e.sitelinks.commonswiki.title;
+      wd[id] = { p18: v('P18'), p373: v('P373')[0] || (cw && /^Category:/.test(cw) ? cw.slice(9) : null) };
+    }
     await sleep(200);
   }
+  /* madde içindeki diğer fotoğraflar (yalnız jpg) */
+  async function articleImages(host, list, key) {
+    const titles = [...new Set(list.map(s => s[key]).filter(Boolean))], out = {};
+    for (let i = 0; i < titles.length; i += 10) {
+      let cont = null;
+      do {
+        const j = await getJSON(`https://${host}/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=images&imlimit=max&titles=${encodeURIComponent(titles.slice(i, i + 10).join('|'))}` + (cont ? '&imcontinue=' + encodeURIComponent(cont.imcontinue) : ''));
+        const map = {}; for (const n of (j.query.normalized || [])) map[n.to] = n.from; for (const n of (j.query.redirects || [])) map[n.to] = map[n.from] || n.from;
+        for (const p of j.query.pages || []) { const k = map[p.title] || p.title; out[k] = (out[k] || []).concat((p.images || []).map(x => x.title).filter(t => /\.jpe?g$/i.test(t))); }
+        cont = j.continue || null;
+      } while (cont);
+      await sleep(150);
+    }
+    return out;
+  }
+  const noMain = need.filter(s => { const w = s.q && wd[s.q]; return ![...(w ? w.p18 : []), s._en, s._tr].map(imgPath).some(Boolean); });
+  const aiTr = await articleImages('tr.wikipedia.org', noMain, 'tw'), aiEn = await articleImages('en.wikipedia.org', noMain, 'w');
+  console.log('Madde fotoğrafı taranan yer:', noMain.length);
   /* aday görseller; birçok yerde ortak görünen görsel (konum haritası vb.) elenir */
-  for (const s of need) { const w = s.q && wd[s.q]; s._c = [...new Set([...(w ? w.p18 : []), s._en, s._tr].map(imgPath).filter(Boolean))]; s._cat = w && w.p373; }
+  for (const s of need) { const w = s.q && wd[s.q]; s._c = [...new Set([...(w ? w.p18 : []), s._en, s._tr, ...((s.tw && aiTr[s.tw]) || []), ...((s.w && aiEn[s.w]) || [])].map(imgPath).filter(Boolean))]; s._cat = w && w.p373; }
   const freq = {}; for (const s of ALLS) for (const c of (s._c || (s.img ? [s.img] : []))) freq[c] = (freq[c] || 0) + 1;
   let fromCat = 0;
   for (const s of need) {
