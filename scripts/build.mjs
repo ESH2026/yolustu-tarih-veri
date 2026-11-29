@@ -497,11 +497,16 @@ async function overpass(q, rounds = 2) {
   }
   throw new Error('Overpass kullanılamadı: ' + last);
 }
+/* Diğer gezilecek yerler: Bakanlık listesinde olmayan, konumu OpenStreetMap ve Wikidata'da tutarlı yerler (veri/diger.json).
+   Bakanlık listesine sonradan girenler (500 m içinde) burada tekrar etmesin. */
+const DIGER = fs.existsSync('veri/diger.json') ? JSON.parse(fs.readFileSync('veri/diger.json', 'utf8')) : [];
+const resmi = BASE.concat(MUZE.filter(m => !m.yok));
+const dig = DIGER.filter(d => !resmi.some(b => hav([b.lat, b.lng], [d.lat, d.lng]) < 500)).map(({ wt, ...o }) => wt ? { ...o, tw: wt } : o);
 let EV = prevEv;
 const doEV = process.env.EV === '1' || !prevEv;
 if (!doEV) console.log('Şarj/otopark verisi bu çalıştırmada yenilenmiyor (haftalık).');
 else try {
-  const ALL = BASE.concat(MUZE.filter(m => !m.yok), FINAL).map(s => [s.id, s.lat, s.lng]);
+  const ALL = BASE.concat(MUZE.filter(m => !m.yok), FINAL, dig).map(s => [s.id, s.lat, s.lng]);
   const st = await overpass('[out:json][timeout:110];nwr["amenity"="charging_station"](35.7,25.5,42.2,44.9);out center tags;');
   const SC = { type2: 't2', type2_combo: 'c2', chademo: 'ch', type1: 't1', type1_combo: 'c1', type2_cable: 't2k', schuko: 'sc', tesla_supercharger: 'ts' };
   const nrm = s => String(s || '').toLocaleLowerCase('tr').replace(/[^a-z0-9çğıöşü]/g, '');
@@ -535,12 +540,12 @@ else try {
 
 /* ---------- 4) çıktı: dist/sites.json, dist/ev.json, dist/version.json, DEGISIKLIKLER.md ---------- */
 const hash = o => crypto.createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 12);
-const pub = s => { const o = { ...s }; delete o.dn; delete o.yok; const k = [o.durum, o.not].filter(Boolean).join(' · '); delete o.durum; delete o.not; if (k) o.k = k; return o; };
+const pub = s => { const o = { ...s }; delete o.dn; delete o.yok; delete o.kk; const k = [o.durum, o.not].filter(Boolean).join(' · '); delete o.durum; delete o.not; if (k) o.k = k; return o; };
 const bak = BASE.map(pub);
 /* müze olmayan yapılardan Bakanlık ören yeri kaydıyla aynı yerde olanlar (ör. Ahlat Selçuklu Mezarları) tekrar etmesin */
 const dupOfBase = m => m.c !== 'muze' && BASE.some(b => hav([b.lat, b.lng], [m.lat, m.lng]) < 2000);
 const muz = MUZE.filter(m => !m.yok && !dupOfBase(m)).map(pub);
-const sitesBody = { bakanlik: bak, muze: muz, ek: FINAL };
+const sitesBody = { bakanlik: bak, muze: muz, ek: FINAL, diger: dig };
 const hS = hash(sitesBody), hE = hash(EV && { s: EV.s, p: EV.p });
 /* Vikipedi tarafındaki değişiklikler */
 if (prevSites) {
@@ -556,10 +561,11 @@ if (hS !== prevVer.hS) {
   ver.v = now; ver.hS = hS; ver.tarih = today;
   fs.writeFileSync(`${DIST}/sites.json`, JSON.stringify({ v: now, tarih: today, meta: {
     bakanlik: { kaynak: 'T.C. Kültür ve Turizm Bakanlığı – DÖSİMM müze ve ören yeri listesi', kaynakUrl: DOSIM_URL, tarih: dosimOK ? today : (prevSites && prevSites.meta && prevSites.meta.bakanlik.tarih) || today },
+    diger: dig.length ? { kaynak: 'OpenStreetMap katkıcıları (ODbL) ve Wikidata (CC0); Bakanlık listesinde değil', adet: dig.length } : null,
     ek: FINAL.length ? { kaynak: "Vikipedi – Türkiye'deki antik kentler listesi", kaynakUrl: 'https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_antik_kentler_listesi', tarih: today, adet: FINAL.length } : null }, ...sitesBody }));
 }
 if (EV && hE !== prevVer.hE) { ver.v = now; ver.hE = hE; ver.evTarih = EV.d; fs.writeFileSync(`${DIST}/ev.json`, JSON.stringify(EV)); }
-ver.bakanlik = bak.length; ver.muze = muz.length; ver.ek = FINAL.length;
+ver.bakanlik = bak.length; ver.muze = muz.length; ver.ek = FINAL.length; ver.diger = dig.length;
 if (ver.v !== prevVer.v) {
   ver.ozet = CHANGES.length ? CHANGES.slice(0, 3).join('; ').slice(0, 200) : 'Veri yenilendi';
   fs.writeFileSync(`${DIST}/version.json`, JSON.stringify(ver, null, 1));
