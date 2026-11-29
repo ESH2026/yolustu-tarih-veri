@@ -338,7 +338,15 @@ async function searchPage(host, s) {
   const q = s.n.replace(/\b(Ören Yeri|Antik Kenti|Arkeolojik Alanı)\b/g, ' ').replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
   try {
     const j = await getJSON(`https://${host}/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrlimit=3&prop=pageprops|pageimages&piprop=name&pilicense=free&ppprop=wikibase_item|disambiguation&gsrsearch=${encodeURIComponent(q + (host.startsWith('tr') ? ' ' + s.il : ''))}`, {}, 2);
-    return ((j.query && j.query.pages) || []).sort((a, b) => a.index - b.index).find(p => !(p.pageprops && 'disambiguation' in p.pageprops) && overlap(toks(p.title, s.il), toks(s.n, s.il)) >= 0.5) || null;
+    /* adımızdaki ayırt edici kelimelerin hepsi başlıkta olmalı (ör. "Bergama Asklepion" için yalnız "Asklepion" maddesi olmaz) */
+    const mine = [...toks(s.n, s.il)];
+    const ok = ((j.query && j.query.pages) || []).sort((a, b) => a.index - b.index).filter(p => {
+      if (p.pageprops && 'disambiguation' in p.pageprops) return false;
+      const t = [...toks(p.title.replace(/\(([^)]*)\)/g, ' $1 '), s.il)];
+      return mine.length && mine.every(m => t.some(x => same(m, x)));
+    });
+    /* "(antik kent)", "(ören yeri)" ya da il adı geçen başlık önce */
+    return ok.find(p => /\((antik|ören|arkeolojik|ancient|archaeological)|\b(antik kent|ören yeri)\b/i.test(p.title) || low(p.title).includes(low(s.il))) || ok[0] || null;
   } catch (e) { return null; }
 }
 const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevSites.ek) : [])) if (s.img) prevImg[s.id] = s.img;
@@ -400,7 +408,7 @@ try {
   /* aday görseller; birçok yerde ortak görünen görsel (konum haritası vb.) elenir */
   for (const s of need) { const w = s.q && wd[s.q]; s._c = [...new Set([...(w ? w.p18 : []), s._en, s._tr, ...((s.tw && aiTr[s.tw]) || []), ...((s.w && aiEn[s.w]) || [])].map(imgPath).filter(Boolean))]; s._cat = w && w.p373; }
   const freq = {}; for (const s of ALLS) for (const c of (s._c || (s.img ? [s.img] : []))) freq[c] = (freq[c] || 0) + 1;
-  let fromCat = 0;
+  let fromCat = 0, fromGeo = 0;
   for (const s of need) {
     s.img = s._c.find(c => freq[c] < 3) || null;
     if (!s.img && s._cat) {
@@ -411,11 +419,20 @@ try {
       } catch (e) { /* kategori yok */ }
       await sleep(250);
     }
+    /* son çare: yerin 400 m çevresinde çekilmiş Commons fotoğrafları (konumu yaklaşık olanlar hariç) */
+    if (!s.img && !/yaklaşık|otomatik/.test((s.k || '') + (s.not || ''))) {
+      try {
+        const j = await getJSON(`https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=geosearch&gsnamespace=6&gsradius=400&gslimit=15&gscoord=${s.lat}|${s.lng}`, {}, 2);
+        const f = ((j.query && j.query.geosearch) || []).sort((a, b) => a.dist - b.dist).map(g => g.title).filter(t => /\.jpe?g$/i.test(t)).map(imgPath).find(c => c && !(freq[c] >= 3));
+        if (f) { s.img = f; fromGeo++; }
+      } catch (e) { /* yok */ }
+      await sleep(200);
+    }
     if (!s.img && !fullImg && prevImg[s.id]) s.img = prevImg[s.id];
     if (!s.img) delete s.img;
     delete s._en; delete s._tr; delete s._c; delete s._cat;
   }
-  console.log('Görselli yer:', ALLS.filter(s => s.img).length, '/', ALLS.length, '· kategoriden:', fromCat, '· düzeltilen İngilizce madde:', fixedW);
+  console.log('Görselli yer:', ALLS.filter(s => s.img).length, '/', ALLS.length, '· kategoriden:', fromCat, '· konumdan:', fromGeo, '· düzeltilen İngilizce madde:', fixedW);
   console.log('Görseli olmayan Bakanlık yerleri:', BASE.filter(s => !s.img).map(s => s.n).join(', '));
 } catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(FINAL)) { delete s._en; delete s._tr; delete s._c; delete s._cat; if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; } }
 
