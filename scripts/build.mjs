@@ -317,40 +317,57 @@ const readJSON = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } c
 const prevSites = readJSON(`${DIST}/sites.json`), prevEv = readJSON(`${DIST}/ev.json`), prevVer = readJSON(`${DIST}/version.json`) || {};
 if (!FINAL) FINAL = prevSites ? prevSites.ek : [];
 /* ---------- 2b) küçük resimler: Wikimedia Commons (Vikiveri P18 > Vikipedi sayfa görseli > Commons kategorisi) ---------- */
-const IMG_OK = /\.(jpe?g|png|webp)$/i, IMG_BAD = /\b(map|karte|harita|plan|plano|location|locator|lageplan|coin|sikke|logo|flag|bayrak|diagram|drawing)\b/i;
-const imgPath = f => { const n = String(f || '').replace(/^(File|Dosya):/i, '').replace(/ /g, '_'); if (!IMG_OK.test(n) || IMG_BAD.test(n)) return null; const h = crypto.createHash('md5').update(n).digest('hex'); return `${h[0]}/${h.slice(0, 2)}/${n}`; };
-async function pageInfo(host, titles, withTr) {
+const IMG_OK = /\.(jpe?g|png|webp)$/i;
+const IMG_BAD = /\b(map|maps|karte|harita|haritas[ıi]|plan|plano|location|locator|relief|atlas|legend|lageplan|positionskarte|coin|sikke|logo|flag|bayrak|diagram|drawing|circa|seal|stamp|pul)\b/i;
+const imgPath = f => { const n = String(f || '').replace(/^(File|Dosya):/i, '').replace(/ /g, '_'); if (!IMG_OK.test(n) || IMG_BAD.test(n.replace(/[_\-,.()]+/g, ' '))) return null; const h = crypto.createHash('md5').update(n).digest('hex'); return `${h[0]}/${h.slice(0, 2)}/${n}`; };
+async function pageInfo(host, titles) {
   const out = {};
   for (let i = 0; i < titles.length; i += 50) {
     const chunk = titles.slice(i, i + 50);
-    const j = await getJSON(`https://${host}/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages|pageprops${withTr ? '|langlinks&lllang=tr' : ''}&piprop=name&pilicense=free&ppprop=wikibase_item&titles=${encodeURIComponent(chunk.join('|'))}`);
+    const j = await getJSON(`https://${host}/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageimages|pageprops&piprop=name&pilicense=free&ppprop=wikibase_item|disambiguation&titles=${encodeURIComponent(chunk.join('|'))}`);
     const map = {}; for (const n of (j.query.normalized || [])) map[n.to] = n.from; for (const n of (j.query.redirects || [])) map[n.to] = map[n.from] || n.from;
-    for (const p of j.query.pages || []) out[map[p.title] || p.title] = { file: p.pageimage || null, q: p.pageprops && p.pageprops.wikibase_item, tr: p.langlinks && p.langlinks[0] && p.langlinks[0].title };
+    for (const p of j.query.pages || []) {
+      const bad = p.missing || p.invalid || (p.pageprops && 'disambiguation' in p.pageprops);
+      out[map[p.title] || p.title] = bad ? { bad: true } : { title: p.title, file: p.pageimage || null, q: p.pageprops && p.pageprops.wikibase_item };
+    }
     await sleep(150);
   }
   return out;
 }
+async function searchPage(host, s) {
+  const q = s.n.replace(/\b(Ören Yeri|Antik Kenti|Arkeolojik Alanı)\b/g, ' ').replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
+  try {
+    const j = await getJSON(`https://${host}/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrlimit=3&prop=pageprops|pageimages&piprop=name&pilicense=free&ppprop=wikibase_item|disambiguation&gsrsearch=${encodeURIComponent(q + (host.startsWith('tr') ? ' ' + s.il : ''))}`, {}, 2);
+    return ((j.query && j.query.pages) || []).sort((a, b) => a.index - b.index).find(p => !(p.pageprops && 'disambiguation' in p.pageprops) && overlap(toks(p.title, s.il), toks(s.n, s.il)) >= 0.5) || null;
+  } catch (e) { return null; }
+}
 const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevSites.ek) : [])) if (s.img) prevImg[s.id] = s.img;
-const fullImg = process.env.EV === '1' || !Object.keys(prevImg).length;
+{ const n = {}; for (const v of Object.values(prevImg)) n[v] = (n[v] || 0) + 1; for (const [id, v] of Object.entries(prevImg)) if (n[v] >= 3 || !imgPath(v.split('/').pop())) delete prevImg[id]; }
+const fullImg = process.env.EV === '1' || process.env.IMG === '1' || !Object.keys(prevImg).length;
 try {
   const ALLS = BASE.concat(FINAL);
-  let need = fullImg ? ALLS : ALLS.filter(s => !prevImg[s.id]);
+  const need = fullImg ? ALLS : ALLS.filter(s => !prevImg[s.id]);
   for (const s of ALLS) if (!fullImg && prevImg[s.id]) s.img = prevImg[s.id];
   console.log('Görsel aranacak yer:', need.length, fullImg ? '(tam tarama)' : '(yalnız eksikler)');
-  /* Bakanlık yerleri: İngilizce madde → Türkçe madde, Vikiveri kimliği */
-  const en = await pageInfo('en.wikipedia.org', [...new Set(need.filter(s => s.w).map(s => s.w))], true);
-  for (const s of need) { const p = s.w && en[s.w]; if (!p) continue; if (!s.q && p.q) s.q = p.q; if (!s.tw && p.tr) s.tw = p.tr; s._en = p.file; }
-  /* maddesi olmayan Bakanlık yerleri: Türkçe Vikipedi'de ara */
-  for (const s of need.filter(s => s.src !== 'w' && !s.w && !s.tw)) {
-    try {
-      const j = await getJSON(`https://tr.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrlimit=2&prop=pageprops&ppprop=wikibase_item&gsrsearch=${encodeURIComponent(s.n.replace(/\([^)]*\)/g, '') + ' ' + s.il)}`, {}, 2);
-      const p = ((j.query && j.query.pages) || []).sort((a, b) => a.index - b.index).find(p => overlap(toks(p.title, s.il), toks(s.n, s.il)) >= 0.5);
-      if (p) { s.tw = p.title; if (!s.q && p.pageprops) s.q = p.pageprops.wikibase_item; }
-    } catch (e) { /* bulunamadı */ }
-    await sleep(300);
+  /* İngilizce madde (Bakanlık kayıtlarındaki "w" bazen yanlış: yoksa ya da anlam ayrımıysa aranır) */
+  const en = await pageInfo('en.wikipedia.org', [...new Set(need.filter(s => s.w).map(s => s.w))]);
+  let fixedW = 0;
+  for (const s of need) {
+    let p = s.w ? en[s.w] : null;
+    if (s.src !== 'w' && (!p || p.bad)) { const f = await searchPage('en.wikipedia.org', s); await sleep(250); if (f) { p = { title: f.title, file: f.pageimage || null, q: f.pageprops && f.pageprops.wikibase_item }; if (s.w !== f.title) fixedW++; s.w = f.title; } else if (p && p.bad) { delete s.w; p = null; } }
+    if (!p || p.bad) continue;
+    if (!s.q && p.q) s.q = p.q; s._en = p.file;
   }
-  const tr = await pageInfo('tr.wikipedia.org', [...new Set(need.filter(s => s.tw).map(s => s.tw))], false);
-  for (const s of need) { const p = s.tw && tr[s.tw]; if (!p) continue; if (!s.q && p.q) s.q = p.q; s._tr = p.file; }
+  /* Türkçe madde: Bakanlık kayıtlarında Vikiveri'den, yoksa aramayla */
+  const qs0 = [...new Set(need.filter(s => s.q && !s.tw).map(s => s.q))];
+  for (let i = 0; i < qs0.length; i += 50) {
+    const j = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks&sitefilter=trwiki&ids=${qs0.slice(i, i + 50).join('|')}`);
+    for (const s of need) { const e = s.q && j.entities && j.entities[s.q]; if (e && e.sitelinks && e.sitelinks.trwiki && !s.tw) s.tw = e.sitelinks.trwiki.title; }
+    await sleep(200);
+  }
+  for (const s of need.filter(s => s.src !== 'w' && !s.tw)) { const f = await searchPage('tr.wikipedia.org', s); await sleep(250); if (f) { s.tw = f.title; if (!s.q && f.pageprops) s.q = f.pageprops.wikibase_item; } }
+  const tr = await pageInfo('tr.wikipedia.org', [...new Set(need.filter(s => s.tw).map(s => s.tw))]);
+  for (const s of need) { const p = s.tw && tr[s.tw]; if (!p) continue; if (p.bad) { if (s.src !== 'w') delete s.tw; continue; } if (!s.q && p.q) s.q = p.q; s._tr = p.file; }
   /* Vikiveri: P18 (görsel), P373 (Commons kategorisi) */
   const qs = [...new Set(need.map(s => s.q).filter(Boolean))], wd = {};
   for (let i = 0; i < qs.length; i += 50) {
@@ -358,23 +375,27 @@ try {
     for (const [id, e] of Object.entries(j.entities || {})) { const v = p => ((e.claims || {})[p] || []).map(c => c.mainsnak && c.mainsnak.datavalue && c.mainsnak.datavalue.value).filter(Boolean); wd[id] = { p18: v('P18'), p373: v('P373')[0] }; }
     await sleep(200);
   }
+  /* aday görseller; birçok yerde ortak görünen görsel (konum haritası vb.) elenir */
+  for (const s of need) { const w = s.q && wd[s.q]; s._c = [...new Set([...(w ? w.p18 : []), s._en, s._tr].map(imgPath).filter(Boolean))]; s._cat = w && w.p373; }
+  const freq = {}; for (const s of ALLS) for (const c of (s._c || (s.img ? [s.img] : []))) freq[c] = (freq[c] || 0) + 1;
   let fromCat = 0;
   for (const s of need) {
-    const w = s.q && wd[s.q];
-    s.img = [...(w ? w.p18 : []), s._en, s._tr].map(imgPath).find(Boolean) || (fullImg ? null : prevImg[s.id]) || null;
-    delete s._en; delete s._tr;
-    if (!s.img && w && w.p373) {
+    s.img = s._c.find(c => freq[c] < 3) || null;
+    if (!s.img && s._cat) {
       try {
-        const j = await getJSON(`https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=categorymembers&cmtype=file&cmlimit=15&cmtitle=${encodeURIComponent('Category:' + w.p373)}`, {}, 2);
-        const f = ((j.query && j.query.categorymembers) || []).map(m => imgPath(m.title)).find(Boolean);
+        const j = await getJSON(`https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&list=categorymembers&cmtype=file&cmlimit=20&cmtitle=${encodeURIComponent('Category:' + s._cat)}`, {}, 2);
+        const f = ((j.query && j.query.categorymembers) || []).map(m => imgPath(m.title)).find(c => c && !(freq[c] >= 3));
         if (f) { s.img = f; fromCat++; }
       } catch (e) { /* kategori yok */ }
       await sleep(250);
     }
+    if (!s.img && !fullImg && prevImg[s.id]) s.img = prevImg[s.id];
     if (!s.img) delete s.img;
+    delete s._en; delete s._tr; delete s._c; delete s._cat;
   }
-  console.log('Görselli yer:', ALLS.filter(s => s.img).length, '/', ALLS.length, '· kategoriden:', fromCat);
-} catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(FINAL)) if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; }
+  console.log('Görselli yer:', ALLS.filter(s => s.img).length, '/', ALLS.length, '· kategoriden:', fromCat, '· düzeltilen İngilizce madde:', fixedW);
+  console.log('Görseli olmayan Bakanlık yerleri:', BASE.filter(s => !s.img).map(s => s.n).join(', '));
+} catch (e) { console.warn('Görseller güncellenemedi, eski hâli korunuyor:', e.message); for (const s of BASE.concat(FINAL)) { delete s._en; delete s._tr; delete s._c; delete s._cat; if (!s.img && prevImg[s.id]) s.img = prevImg[s.id]; } }
 
 const MIRRORS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 const EV_DEADLINE = Date.now() + 15 * 60 * 1000; /* Overpass için en fazla 15 dakika */
