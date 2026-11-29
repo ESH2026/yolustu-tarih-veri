@@ -23,13 +23,14 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # kuyrukta bekleyen çalıştırma da en güncel veriden başlasın
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Veriyi derle
         run: |
           if { [ "$(date -u +%u)" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; } || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then export EV=1; fi
-          if [ "${{ github.event_name }}" = "push" ]; then export IMG=1; fi   # betik değişince görselleri baştan tara
           node scripts/build.mjs
       - name: Değişiklikleri işle
         run: |
@@ -38,5 +39,5 @@ jobs:
           git add -A dist veri DEGISIKLIKLER.md
           if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
           git commit -m "Veri güncellendi: $(date -u +%Y-%m-%d)"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main   # çakışmada yeni üretilen veri geçerli
           git push origin HEAD:main
