@@ -2,6 +2,10 @@
 
 ## 2026-11-29
 
+- Vikipedi listesinden çıkan 833 yer: Antiochia ad Pyramum, Augusta, Cabassus, Comona, Halae, Kirkota, Mallus, Misis, Sirkeli Höyüğü, Ancoz, Samosata, Tille Höyük, Amorium, Anaua, Apameia Kibotos…
+
+## 2026-11-29
+
 - Müzeler eklendi: 186 müze ve tarihi yapı
 
 ## 2026-11-29
