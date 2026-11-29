@@ -122,13 +122,15 @@ const BASE = JSON.parse(fs.readFileSync(BAK_FILE, 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 const CHANGES = [];
 const decode = s => String(s || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (m, n) => String.fromCharCode(+n)).replace(/\s+/g, ' ').trim();
-const sentence = s => { const t = String(s || '').trim(); if (!t) return ''; const l = t === t.toLocaleUpperCase('tr') ? t.toLocaleLowerCase('tr') : t; return l.charAt(0).toLocaleUpperCase('tr') + l.slice(1); };
+const sentence = s => { const t = String(s || '').trim(); if (!t) return ''; const l = t.replace(/\p{Lu}{3,}/gu, w => w.toLocaleLowerCase('tr')); return l.charAt(0).toLocaleUpperCase('tr') + l.slice(1); };
 const titleTR = s => String(s || '').toLocaleLowerCase('tr').replace(/(^|[\s(/-])(\p{L})/gu, (m, a, b) => a + b.toLocaleUpperCase('tr')).replace(/\bVe\b/g, 've').replace(/Örenyeri/g, 'Ören Yeri');
 const NONMUSEUM = /oren ?yeri|orenyeri|antik kent|kale|yeralti|kilise|manastir|hoyuk|huyuk|tumulus|magara|arkeolojik|tiyatro|sarnic|kaya mezar|anit mezar|mozaik|kervansaray|kulliye|arasta|su kemer/;
 const DROP = new Set(['oren', 'yeri', 'orenyeri', 'antik', 'kenti', 'kent', 've', 'muzesi', 'muze', 'alani', 'arkeolojik', 'sehri', 'merkez']);
 const ph = w => w.replace(/ph/g, 'f').replace(/x/g, 'ks').replace(/th/g, 't').replace(/y/g, 'i').replace(/c/g, 'k').replace(/(.)\1+/g, '$1');
 const toks = (s, il) => new Set(low(s).split(' ').filter(w => w.length > 1 && !DROP.has(w) && w !== low(il)).map(ph));
-const same = (a, b) => a === b || (a.length >= 5 && b.length >= 5 && (a.startsWith(b) || b.startsWith(a)));
+function lev(a, b) { const d = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { let p = d[0]; d[0] = i; for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = t; } } return d[b.length]; }
+/* aynı ad: eşit, ortak önek (≥5 harf) ya da küçük yazım farkı (Lymra/Limyra, Kibrya/Kibyra, Aizonai/Aizanoi) */
+const same = (a, b) => a === b || (a.length >= 5 && b.length >= 5 && (a.startsWith(b) || b.startsWith(a) || lev(a, b) <= (Math.min(a.length, b.length) >= 6 ? 2 : 1)));
 function overlap(A, B) {
   if (!A.size || !B.size) return 0;
   let n = 0, ok = false;
@@ -166,6 +168,12 @@ async function fetchDosim() {
 }
 async function geocode(name, il) {
   const q = `${name.replace(/\b(Ören Yeri|Antik Kenti|Arkeolojik Alanı)\b/g, '').trim()}, ${il}`;
+  /* önce Türkçe Vikipedi maddesinin koordinatı */
+  try {
+    const j = await getJSON(`https://tr.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&generator=search&gsrlimit=3&prop=coordinates&gsrsearch=${encodeURIComponent(name + ' ' + il)}`, {}, 2);
+    const p = ((j.query && j.query.pages) || []).sort((a, b) => a.index - b.index).find(p => p.coordinates && p.coordinates[0] && overlap(toks(p.title, il), toks(name, il)) >= 0.5);
+    if (p) return [p.coordinates[0].lat, p.coordinates[0].lon];
+  } catch (e) { /* yok */ }
   try {
     const j = await getJSON(`https://photon.komoot.io/api/?limit=3&bbox=25.5,35.7,45,42.4&q=${encodeURIComponent(q)}`, {}, 2);
     const f = (j.features || []).find(f => low(f.properties.state || '').includes(low(il)) || low(f.properties.county || '').includes(low(il)));
@@ -203,8 +211,8 @@ try {
     const n = titleTR(r.name.replace(new RegExp('^' + r.il.toLocaleUpperCase('tr') + '[\\s-]+'), ''));
     const c = await geocode(n, r.il); await sleep(1100);
     if (!c) { console.log(`Listede yeni ama konumu bulunamadı: ${r.name} (${r.il})`); continue; }
-    const near = BASE.find(x => x.il === r.il && !x.dn && hav([x.lat, x.lng], c) < 3000);
-    if (near) { near.dn = r.name; console.log(`Konumdan eşleşti: ${near.n} ← ${r.name}`); continue; }
+    const near = BASE.find(x => x.il === r.il && hav([x.lat, x.lng], c) < 3000);
+    if (near) { if (!near.dn) near.dn = r.name; console.log(`Yakında zaten var: ${near.n} ← ${r.name}`); continue; }
     const ln = low(r.name);
     const cat = /kale/.test(ln) ? 'kale' : /kilise|manastir|yeralti|magara/.test(ln) ? 'kaya' : /hoyuk|huyuk|tumulus/.test(ln) ? 'hoyuk' : 'antik';
     const s = { id: nextId++, n, il: r.il, ilce: '', lat: r5(c[0]), lng: r5(c[1]), c: cat, u: low(r.tc).includes('ucretsiz') ? 'Ücretsiz' : 'MüzeKart', dn: r.name, yeni: today, not: 'Konum otomatik bulundu, doğrulanmadı' };
