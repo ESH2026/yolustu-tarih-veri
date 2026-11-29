@@ -126,8 +126,29 @@ const sentence = s => { const t = String(s || '').trim(); if (!t) return ''; con
 const titleTR = s => String(s || '').toLocaleLowerCase('tr').replace(/(^|[\s(/-])(\p{L})/gu, (m, a, b) => a + b.toLocaleUpperCase('tr')).replace(/\bVe\b/g, 've').replace(/Örenyeri/g, 'Ören Yeri');
 const NONMUSEUM = /oren ?yeri|orenyeri|antik kent|kale|yeralti|kilise|manastir|hoyuk|huyuk|tumulus|magara|arkeolojik|tiyatro|sarnic|kaya mezar|anit mezar|mozaik|kervansaray|kulliye|arasta|su kemer/;
 const DROP = new Set(['oren', 'yeri', 'orenyeri', 'antik', 'kenti', 'kent', 've', 'muzesi', 'muze', 'alani', 'arkeolojik', 'sehri', 'merkez']);
-const toks = (s, il) => new Set(low(s).split(' ').filter(w => w.length > 1 && !DROP.has(w) && w !== low(il)));
-const overlap = (A, B) => { if (!A.size || !B.size) return 0; let n = 0, long = false; for (const a of A) if (B.has(a)) { n++; if (a.length >= 4) long = true; } return long ? n / Math.min(A.size, B.size) : 0; };
+const ph = w => w.replace(/ph/g, 'f').replace(/x/g, 'ks').replace(/th/g, 't').replace(/y/g, 'i').replace(/c/g, 'k').replace(/(.)\1+/g, '$1');
+const toks = (s, il) => new Set(low(s).split(' ').filter(w => w.length > 1 && !DROP.has(w) && w !== low(il)).map(ph));
+const same = (a, b) => a === b || (a.length >= 5 && b.length >= 5 && (a.startsWith(b) || b.startsWith(a)));
+function overlap(A, B) {
+  if (!A.size || !B.size) return 0;
+  let n = 0, ok = false;
+  for (const a of A) if ([...B].some(b => same(a, b))) { n++; if (a.length >= 4 || A.size === 1 || B.size === 1) ok = true; }
+  if (ok) return n / Math.min(A.size, B.size);
+  const aj = [...A].join(''), bj = [...B].join('');
+  return aj.length >= 5 && bj.length >= 5 && (aj.includes(bj) || bj.includes(aj)) ? 0.6 : 0;
+}
+const isSite = name => NONMUSEUM.test(low(name)) && !(/muzesi\b/.test(low(name)) && !/oren/.test(low(name)));
+/* durum sütunundan kısa not: kapalı/ücretsiz/tarih bilgisi */
+function condense(d) {
+  const parts = [];
+  for (const p of String(d || '').split(' · ')) {
+    const paren = [...p.matchAll(/\(([^)]*)\)?/g)].map(m => m[1].trim()).filter(x => /kapal|acik|ucretsiz|tarih|gunleri/.test(low(x)));
+    if (paren.length) parts.push(...paren);
+    else if (/kapal|acik|ucretsiz|tarih|gunleri/.test(low(p))) parts.push(p.trim());
+  }
+  return [...new Set(parts.filter(Boolean).map(x => sentence(x.replace(/[\s.]+$/, ''))))].join(' · ');
+}
+const closedAll = d => { const l = low(d); return l === 'kapali' || (/ziyarete kapali/.test(l) && !/kismi|kismen|salon|bolum|tiyatro|havuz|kilise|muze/.test(l)); };
 
 async function fetchDosim() {
   const r = await fetch(DOSIM_URL, { headers: { 'User-Agent': UA, 'Accept-Language': 'tr' }, signal: AbortSignal.timeout(60000) });
@@ -162,29 +183,32 @@ try {
   for (const s of BASE) if (s.dn) { const i = rows.findIndex((r, k) => !used.has(k) && r.name === s.dn); if (i >= 0) { used.add(i); s._row = rows[i]; } }
   /* ilk kez: il + ad benzerliği */
   const pairs = [];
-  for (const s of BASE) if (!s._row) { const A = toks(s.n, s.il); rows.forEach((r, i) => { if (used.has(i) || r.il !== s.il) return; const sc = overlap(A, toks(r.name, r.il)); if (sc >= 0.5) pairs.push([sc, s, i]); }); }
+  for (const s of BASE) if (!s._row) { const A = toks(s.n, s.il); rows.forEach((r, i) => { if (used.has(i) || r.il !== s.il) return; let sc = overlap(A, toks(r.name, r.il)); if (sc >= 0.5) { if (isSite(r.name)) sc += 0.1; pairs.push([sc, s, i]); } }); }
   pairs.sort((a, b) => b[0] - a[0]);
   for (const [, s, i] of pairs) if (!s._row && !used.has(i)) { used.add(i); s._row = rows[i]; s.dn = rows[i].name; }
   for (const s of BASE) {
     const r = s._row; delete s._row;
-    if (!r) { if (!s.yok) { s.yok = today; CHANGES.push(`${s.n} (${s.il}): Bakanlık ücret listesinde bulunamadı`); } continue; }
+    if (!r) { if (s.dn && !s.yok) { s.yok = today; CHANGES.push(`${s.n} (${s.il}): Bakanlık ücret listesinden çıktı`); } continue; }
     if (s.yok) delete s.yok;
-    const u = /ücretsiz/i.test(r.tc) ? 'Ücretsiz' : 'MüzeKart';
+    const u = low(r.tc).includes('ucretsiz') ? 'Ücretsiz' : 'MüzeKart';
     if (u !== s.u) { CHANGES.push(`${s.n} (${s.il}): ${s.u} → ${u}`); s.u = u; }
-    const durum = sentence(r.durum);
-    if ((durum || '') !== (s.durum || '')) { CHANGES.push(`${s.n} (${s.il}): durum "${s.durum || '—'}" → "${durum || '—'}"`); if (durum) s.durum = durum; else delete s.durum; }
+    const durum = condense(r.durum);
+    if ((durum || '') !== (s.durum || '')) { CHANGES.push(`${s.n} (${s.il}): ${durum ? `"${durum}"` : 'kapalı/ücret notu kalktı'}`); if (durum) s.durum = durum; else delete s.durum; }
+    if (closedAll(durum)) s.kapali = 1; else delete s.kapali;
   }
   /* listede olup uygulamada olmayan ören yeri/kale/kilise vb. */
   let nextId = Math.max(...BASE.map(s => s.id)) + 1;
   for (const [i, r] of rows.entries()) {
-    if (used.has(i) || !NONMUSEUM.test(low(r.name)) || /muzesi\b/.test(low(r.name)) && !/oren/.test(low(r.name))) continue;
-    const n = titleTR(r.name.replace(new RegExp('^' + r.il.toLocaleUpperCase('tr') + '\\s+'), ''));
+    if (used.has(i) || !isSite(r.name)) continue;
+    const n = titleTR(r.name.replace(new RegExp('^' + r.il.toLocaleUpperCase('tr') + '[\\s-]+'), ''));
     const c = await geocode(n, r.il); await sleep(1100);
-    if (!c) { CHANGES.push(`YENİ ama konumu bulunamadı: ${r.name} (${r.il})`); continue; }
+    if (!c) { console.log(`Listede yeni ama konumu bulunamadı: ${r.name} (${r.il})`); continue; }
+    const near = BASE.find(x => x.il === r.il && !x.dn && hav([x.lat, x.lng], c) < 3000);
+    if (near) { near.dn = r.name; console.log(`Konumdan eşleşti: ${near.n} ← ${r.name}`); continue; }
     const ln = low(r.name);
     const cat = /kale/.test(ln) ? 'kale' : /kilise|manastir|yeralti|magara/.test(ln) ? 'kaya' : /hoyuk|huyuk|tumulus/.test(ln) ? 'hoyuk' : 'antik';
-    const s = { id: nextId++, n, il: r.il, ilce: '', lat: r5(c[0]), lng: r5(c[1]), c: cat, u: /ücretsiz/i.test(r.tc) ? 'Ücretsiz' : 'MüzeKart', dn: r.name, yeni: today, not: 'Konum otomatik bulundu, doğrulanmadı' };
-    if (r.durum) s.durum = sentence(r.durum);
+    const s = { id: nextId++, n, il: r.il, ilce: '', lat: r5(c[0]), lng: r5(c[1]), c: cat, u: low(r.tc).includes('ucretsiz') ? 'Ücretsiz' : 'MüzeKart', dn: r.name, yeni: today, not: 'Konum otomatik bulundu, doğrulanmadı' };
+    const du = condense(r.durum); if (du) s.durum = du; if (closedAll(du)) s.kapali = 1;
     BASE.push(s); CHANGES.push(`YENİ: ${n} (${r.il})`);
   }
 } catch (e) { console.warn('Bakanlık listesi güncellenemedi, eski hâli korunuyor:', e.message); }
@@ -362,6 +386,8 @@ if (ver.v !== prevVer.v) {
   ver.ozet = CHANGES.length ? CHANGES.slice(0, 3).join('; ').slice(0, 200) : 'Veri yenilendi';
   fs.writeFileSync(`${DIST}/version.json`, JSON.stringify(ver, null, 1));
   const old = fs.existsSync('DEGISIKLIKLER.md') ? fs.readFileSync('DEGISIKLIKLER.md', 'utf8').split('\n## ').slice(1, 40).map(x => '## ' + x).join('\n') : '';
-  fs.writeFileSync('DEGISIKLIKLER.md', `# Değişiklikler\n\n## ${today}\n\n${CHANGES.length ? CHANGES.map(c => '- ' + c).join('\n') : '- Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)'}\n\n${old}`.trimEnd() + '\n');
+  const items = !old ? ['İlk sürüm: Bakanlık listesi ' + bak.length + ' yer, Vikipedi listesi ' + FINAL.length + ' yer'] : CHANGES.length ? CHANGES : ['Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)'];
+  fs.writeFileSync('DEGISIKLIKLER.md', `# Değişiklikler\n\n## ${today}\n\n${items.map(c => '- ' + c).join('\n')}\n\n${old}`.trimEnd() + '\n');
+  if (!old) ver.ozet = items[0];
   console.log('Yeni sürüm:', ver.v, '\n' + CHANGES.join('\n'));
 } else console.log('Değişiklik yok');
