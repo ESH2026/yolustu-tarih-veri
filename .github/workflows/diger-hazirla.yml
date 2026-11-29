@@ -1,0 +1,35 @@
+name: Diğer gezilecek yerleri hazırla (bir kez)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['deneme/hazirla.mjs', 'deneme/diger-aday.csv', '.github/workflows/diger-hazirla.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node deneme/hazirla.mjs
+      - name: veri/diger.json'u işle
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add veri/diger.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Diğer gezilecek yerler: OpenStreetMap + Wikidata ($(date -u +%F))"
+          git pull -q --rebase -X theirs origin main && git push origin HEAD:main

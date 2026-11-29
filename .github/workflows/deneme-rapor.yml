@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['deneme/**', '.github/workflows/deneme-rapor.yml']
+    paths: ['deneme/muze-konum.mjs', 'deneme/ek-yerler.mjs', '.github/workflows/deneme-rapor.yml']
 
 permissions:
   contents: write
@@ -26,7 +26,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git checkout -B deneme-rapor
+          mkdir -p /tmp/r && cp -r rapor/. /tmp/r/
+          git fetch -q origin deneme-rapor && git checkout -q -B deneme-rapor origin/deneme-rapor || git checkout -q -B deneme-rapor
+          mkdir -p rapor && cp -r /tmp/r/. rapor/
           git add -f rapor
           git commit -qm "Deneme raporu: ek yerler $(date -u +%F)"
-          git push -f origin deneme-rapor
+          git push origin deneme-rapor
