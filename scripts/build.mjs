@@ -227,7 +227,7 @@ try {
     const near = BASE.find(x => x.il === r.il && hav([x.lat, x.lng], c) < 3000);
     if (near) { if (!near.dn) near.dn = r.name; console.log(`Yakında zaten var: ${near.n} ← ${r.name}`); continue; }
     const ln = low(r.name);
-    const cat = /kale/.test(ln) ? 'kale' : /kilise|manastir|yeralti|magara/.test(ln) ? 'kaya' : /hoyuk|huyuk|tumulus/.test(ln) ? 'hoyuk' : 'antik';
+    const cat = /kale/.test(ln) ? 'kale' : /kilise|manastir|yeralti|magara/.test(ln) ? 'kaya' : 'antik';
     const s = { id: nextId++, n, il: r.il, ilce: '', lat: r5(c[0]), lng: r5(c[1]), c: cat, u: low(r.tc).includes('ucretsiz') ? 'Ücretsiz' : 'MüzeKart', dn: r.name, yeni: today, not: 'Konum otomatik bulundu, doğrulanmadı' };
     const du = condense(r.durum); if (du) s.durum = du; if (closedAll(du)) s.kapali = 1;
     BASE.push(s); CHANGES.push(`YENİ: ${n} (${r.il})`);
@@ -262,9 +262,11 @@ try {
 fs.writeFileSync(MUZE_FILE, '[\n' + MUZE.map(s => JSON.stringify(s)).join(',\n') + '\n]\n');
 fs.writeFileSync(BAK_FILE, '[\n' + BASE.map(s => JSON.stringify(s)).join(',\n') + '\n]\n');
 
-/* ---------- 2) Vikipedi/Vikiveri: Bakanlık listesinde olmayan antik kentler ---------- */
+/* ---------- 2) Vikipedi/Vikiveri: Bakanlık listesinde olmayan antik kentler ----------
+   KAPALI (29.11.2026): liste yalnız T.C. Kültür ve Turizm Bakanlığı listesine dayanır. Yeniden açmak için WIKI=1. */
 let FINAL = null;
-try {
+if (process.env.WIKI !== '1') { FINAL = []; console.log('Vikipedi listesi kapalı: yalnız Bakanlık listesi kullanılıyor.'); }
+else try {
 const trRows = parseRows(await wikitext('tr.wikipedia.org', "Türkiye'deki antik kentler listesi"));
 const enRows = parseRows(await wikitext('en.wikipedia.org', 'List of ancient settlements in Turkey'));
 console.log('Vikipedi satırları: tr', trRows.length, 'en', enRows.length);
@@ -355,7 +357,7 @@ const byCat = {}; for (const r of FINAL) byCat[r.c] = (byCat[r.c] || 0) + 1; con
 const DIST = 'dist';
 const readJSON = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
 const prevSites = readJSON(`${DIST}/sites.json`), prevEv = readJSON(`${DIST}/ev.json`), prevVer = readJSON(`${DIST}/version.json`) || {};
-if (!FINAL) FINAL = prevSites ? prevSites.ek : [];
+if (!FINAL) FINAL = prevSites && process.env.WIKI === '1' ? prevSites.ek : [];
 /* ---------- 2b) küçük resimler: Wikimedia Commons (Vikiveri P18 > Vikipedi sayfa görseli > Commons kategorisi) ---------- */
 const IMG_OK = /\.(jpe?g|webp)$/i; /* png/svg çoğunlukla harita ya da çizim */
 const IMG_BAD = /\b(map|maps|karte|harita|haritas[ıi]|plan|plano|location|locator|relief|atlas|legend|lageplan|positionskarte|coin|coins|sikke|moneta|munze|münze|münzkabinett|numismatic|cng|nummus|drachm|tetradrachm|stater|obol|satrap|kings|menologion|bc|logo|flag|bayrak|diagram|drawing|circa|seal|stamp|pul|district|districts|ilçeleri|provinces|province)\b/i;
@@ -552,7 +554,7 @@ if (hS !== prevVer.hS) {
   ver.v = now; ver.hS = hS; ver.tarih = today;
   fs.writeFileSync(`${DIST}/sites.json`, JSON.stringify({ v: now, tarih: today, meta: {
     bakanlik: { kaynak: 'T.C. Kültür ve Turizm Bakanlığı – DÖSİMM müze ve ören yeri listesi', kaynakUrl: DOSIM_URL, tarih: dosimOK ? today : (prevSites && prevSites.meta && prevSites.meta.bakanlik.tarih) || today },
-    ek: { kaynak: "Vikipedi – Türkiye'deki antik kentler listesi", kaynakUrl: 'https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_antik_kentler_listesi', tarih: today, adet: FINAL.length } }, ...sitesBody }));
+    ek: FINAL.length ? { kaynak: "Vikipedi – Türkiye'deki antik kentler listesi", kaynakUrl: 'https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_antik_kentler_listesi', tarih: today, adet: FINAL.length } : null }, ...sitesBody }));
 }
 if (EV && hE !== prevVer.hE) { ver.v = now; ver.hE = hE; ver.evTarih = EV.d; fs.writeFileSync(`${DIST}/ev.json`, JSON.stringify(EV)); }
 ver.bakanlik = bak.length; ver.muze = muz.length; ver.ek = FINAL.length;
