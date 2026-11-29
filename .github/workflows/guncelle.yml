@@ -1,0 +1,41 @@
+name: Veriyi güncelle
+
+# Her gün: Bakanlık ücret/durum listesi ve Vikipedi antik kent listesi.
+# Pazartesi (ve elle çalıştırınca): OpenStreetMap şarj istasyonu ve otopark verisi de.
+on:
+  schedule:
+    - cron: "41 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'veri/**', '.github/workflows/guncelle.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Veriyi derle
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ]; then export EV=1; fi
+          node scripts/build.mjs
+      - name: Değişiklikleri işle
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add -A dist veri DEGISIKLIKLER.md
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git commit -m "Veri güncellendi: $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main
