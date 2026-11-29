@@ -396,7 +396,7 @@ const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevS
 { const n = {}; for (const v of Object.values(prevImg)) n[v] = (n[v] || 0) + 1; for (const [id, v] of Object.entries(prevImg)) if (n[v] >= 2 || !imgPath(v.split('/').pop())) delete prevImg[id]; }
 const fullImg = process.env.EV === '1' || process.env.IMG === '1' || !Object.keys(prevImg).length;
 try {
-  const ALLS = BASE.concat(MUZE.filter(m => !m.yok), FINAL);
+  const ALLS = BASE.concat(MUZE.filter(m => !m.yok && !(m.c !== 'muze' && BASE.some(b => hav([b.lat, b.lng], [m.lat, m.lng]) < 2000))), FINAL);
   const need = fullImg ? ALLS : ALLS.filter(s => !prevImg[s.id]);
   for (const s of ALLS) if (!fullImg && prevImg[s.id]) s.img = prevImg[s.id];
   console.log('Görsel aranacak yer:', need.length, fullImg ? '(tam tarama)' : '(yalnız eksikler)');
@@ -537,7 +537,9 @@ else try {
 const hash = o => crypto.createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 12);
 const pub = s => { const o = { ...s }; delete o.dn; delete o.yok; const k = [o.durum, o.not].filter(Boolean).join(' · '); delete o.durum; delete o.not; if (k) o.k = k; return o; };
 const bak = BASE.map(pub);
-const muz = MUZE.filter(m => !m.yok).map(pub);
+/* müze olmayan yapılardan Bakanlık ören yeri kaydıyla aynı yerde olanlar (ör. Ahlat Selçuklu Mezarları) tekrar etmesin */
+const dupOfBase = m => m.c !== 'muze' && BASE.some(b => hav([b.lat, b.lng], [m.lat, m.lng]) < 2000);
+const muz = MUZE.filter(m => !m.yok && !dupOfBase(m)).map(pub);
 const sitesBody = { bakanlik: bak, muze: muz, ek: FINAL };
 const hS = hash(sitesBody), hE = hash(EV && { s: EV.s, p: EV.p });
 /* Vikipedi tarafındaki değişiklikler */
