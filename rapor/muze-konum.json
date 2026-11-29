@@ -1,0 +1,4118 @@
+[
+ {
+  "id": 5001,
+  "n": "Adana Arkeoloji Müzesi",
+  "il": "Adana",
+  "lat": 36.99505,
+  "lng": 35.31315,
+  "stacked": [],
+  "osm": {
+   "id": "node/5014570422",
+   "name": "Adana Müzesi",
+   "lat": 36.9950525,
+   "lng": 35.3131496,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q195019",
+   "name": "Adana Arkeoloji Müzesi",
+   "lat": 36.995135,
+   "lng": 35.313741,
+   "s": 1,
+   "d": 53
+  },
+  "osm_wd_m": 53
+ },
+ {
+  "id": 5002,
+  "n": "Adana Atatürk Evi Müzesi",
+  "il": "Adana",
+  "lat": 36.98864,
+  "lng": 35.33181,
+  "stacked": [],
+  "osm": {
+   "id": "node/12092510814",
+   "name": "Atatürk Evi",
+   "lat": 36.9886434,
+   "lng": 35.3318113,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6014804",
+   "name": "Adana Atatürk Evi Müzesi",
+   "lat": 36.98861111,
+   "lng": 35.33194444,
+   "s": 1,
+   "d": 12
+  },
+  "osm_wd_m": 12
+ },
+ {
+  "id": 5003,
+  "n": "Süleyman Kulesi",
+  "il": "Adana",
+  "lat": 36.76855,
+  "lng": 35.77681,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5004,
+  "n": "Adıyaman Müzesi",
+  "il": "Adıyaman",
+  "lat": 37.76302,
+  "lng": 38.278,
+  "stacked": [],
+  "osm": {
+   "id": "relation/15552863",
+   "name": "Adıyaman Müzesi",
+   "lat": 37.7630223,
+   "lng": 38.2781315,
+   "s": 1,
+   "d": 12
+  },
+  "wd": {
+   "id": "Q636876",
+   "name": "Adıyaman Müzesi",
+   "lat": 37.76277778,
+   "lng": 38.27805556,
+   "s": 1,
+   "d": 27
+  },
+  "osm_wd_m": 28
+ },
+ {
+  "id": 5005,
+  "n": "Afyonkarahisar Müzesi",
+  "il": "Afyonkarahisar",
+  "lat": 38.78652,
+  "lng": 30.47331,
+  "stacked": [],
+  "osm": {
+   "id": "way/1370713107",
+   "name": "Afyonkarahisar Müzesi",
+   "lat": 38.7865297,
+   "lng": 30.4731747,
+   "s": 1,
+   "d": 12
+  },
+  "wd": {
+   "id": "Q6034872",
+   "name": "Afyonkarahisar Arkeoloji Müzesi",
+   "lat": 38.785889841,
+   "lng": 30.472896051,
+   "s": 1,
+   "d": 79
+  },
+  "osm_wd_m": 75
+ },
+ {
+  "id": 5006,
+  "n": "Ağrı İshakpaşa Sarayı",
+  "il": "Ağrı",
+  "lat": 39.52038,
+  "lng": 44.12969,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5007,
+  "n": "Aksaray Müzesi",
+  "il": "Aksaray",
+  "lat": 38.36056,
+  "lng": 33.99383,
+  "stacked": [],
+  "osm": {
+   "id": "way/359634500",
+   "name": "Aksaray Müzesi",
+   "lat": 38.360563,
+   "lng": 33.9938351,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q6015876",
+   "name": "Aksaray Müzesi",
+   "lat": 38.361111111,
+   "lng": 33.993611111,
+   "s": 1,
+   "d": 64
+  },
+  "osm_wd_m": 64
+ },
+ {
+  "id": 5008,
+  "n": "Amasya Müzesi",
+  "il": "Amasya",
+  "lat": 40.6495,
+  "lng": 35.82475,
+  "stacked": [],
+  "osm": {
+   "id": "way/499528118",
+   "name": "Amasya Müzesi",
+   "lat": 40.6494862,
+   "lng": 35.8247482,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q25472502",
+   "name": "Amasya Arkeoloji ve Mumya Müzesi",
+   "lat": 40.649444444,
+   "lng": 35.824722222,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 5
+ },
+ {
+  "id": 5009,
+  "n": "Amasya Hazeranlar Konağı",
+  "il": "Amasya",
+  "lat": 40.65229,
+  "lng": 35.82979,
+  "stacked": [],
+  "osm": {
+   "id": "node/5363404321",
+   "name": "Hazeranlar Konağı",
+   "lat": 40.652291,
+   "lng": 35.8297873,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q109521001",
+   "name": "Hazeranlar Konağı",
+   "lat": 40.652344,
+   "lng": 35.829775,
+   "s": 1,
+   "d": 6
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5010,
+  "n": "Ankara Anadolu Medeniyetleri Müzesi",
+  "il": "Ankara",
+  "lat": 39.93795,
+  "lng": 32.86176,
+  "stacked": [],
+  "osm": {
+   "id": "way/363095473",
+   "name": "Anadolu Medeniyetleri Müzesi",
+   "lat": 39.9379522,
+   "lng": 32.8617633,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q754322",
+   "name": "Anadolu Medeniyetleri Müzesi",
+   "lat": 39.938333,
+   "lng": 32.861944,
+   "s": 1,
+   "d": 45
+  },
+  "osm_wd_m": 45
+ },
+ {
+  "id": 5011,
+  "n": "Ankara Cumhuriyet Müzesi",
+  "il": "Ankara",
+  "lat": 39.94138,
+  "lng": 32.85162,
+  "stacked": [],
+  "osm": {
+   "id": "way/419393082",
+   "name": "Cumhuriyet Müzesi",
+   "lat": 39.9413794,
+   "lng": 32.8516313,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q6090164",
+   "name": "Cumhuriyet Müzesi",
+   "lat": 39.941111111,
+   "lng": 32.851666666,
+   "s": 1,
+   "d": 30
+  },
+  "osm_wd_m": 30
+ },
+ {
+  "id": 5012,
+  "n": "Ankara Etnografya Müzesi",
+  "il": "Ankara",
+  "lat": 39.93267,
+  "lng": 32.8553,
+  "stacked": [],
+  "osm": {
+   "id": "way/217483084",
+   "name": "Etnografya Müzesi",
+   "lat": 39.9326719,
+   "lng": 32.8552989,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q4533056",
+   "name": "Ankara Etnografya Müzesi",
+   "lat": 39.932668,
+   "lng": 32.854894,
+   "s": 1,
+   "d": 35
+  },
+  "osm_wd_m": 35
+ },
+ {
+  "id": 5013,
+  "n": "15 Temmuz Demokrasi Müzesi",
+  "il": "Ankara",
+  "lat": 39.92894,
+  "lng": 32.80382,
+  "stacked": [
+   "Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi"
+  ],
+  "osm": {
+   "id": "relation/16363339",
+   "name": "15 Temmuz Demokrasi Şehitleri Müzesi",
+   "lat": 39.9289649,
+   "lng": 32.8037554,
+   "s": 0.92,
+   "d": 6
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5014,
+  "n": "Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi",
+  "il": "Ankara",
+  "lat": 39.92894,
+  "lng": 32.80382,
+  "stacked": [
+   "15 Temmuz Demokrasi Müzesi"
+  ],
+  "osm": {
+   "id": "relation/16363339",
+   "name": "15 Temmuz Demokrasi Şehitleri Müzesi",
+   "lat": 39.9289649,
+   "lng": 32.8037554,
+   "s": 0.8,
+   "d": 6
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5015,
+  "n": "Ankara Resim Heykel Müzesi",
+  "il": "Ankara",
+  "lat": 39.93332,
+  "lng": 32.85576,
+  "stacked": [],
+  "osm": {
+   "id": "way/318274938",
+   "name": "Ankara Resim ve Heykel Müzesi",
+   "lat": 39.9333126,
+   "lng": 32.855749,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q4818221",
+   "name": "Ankara Resim ve Heykel Müzesi",
+   "lat": 39.933056,
+   "lng": 32.855833,
+   "s": 1,
+   "d": 30
+  },
+  "osm_wd_m": 29
+ },
+ {
+  "id": 5016,
+  "n": "Alanya Atatürk Evi Müzesi",
+  "il": "Antalya",
+  "lat": 36.54908,
+  "lng": 31.99982,
+  "stacked": [
+   "Antalya Atatürk Evi Müzesi"
+  ],
+  "osm": {
+   "id": "way/485953102",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 36.5490742,
+   "lng": 31.9998233,
+   "s": 0.5,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q6051732",
+   "name": "Alanya Arkeoloji Müzesi",
+   "lat": 36.5441411,
+   "lng": 31.9885783,
+   "s": 0.5,
+   "d": 1145
+  },
+  "osm_wd_m": 1145
+ },
+ {
+  "id": 5017,
+  "n": "Alanya Müzesi",
+  "il": "Antalya",
+  "lat": 36.54394,
+  "lng": 31.98891,
+  "stacked": [],
+  "osm": {
+   "id": "way/72231171",
+   "name": "Alanya Arkeoloji Müzesi",
+   "lat": 36.5439367,
+   "lng": 31.9889435,
+   "s": 1,
+   "d": 3
+  },
+  "wd": {
+   "id": "Q6051732",
+   "name": "Alanya Arkeoloji Müzesi",
+   "lat": 36.5441411,
+   "lng": 31.9885783,
+   "s": 1,
+   "d": 37
+  },
+  "osm_wd_m": 40
+ },
+ {
+  "id": 5018,
+  "n": "Antalya Atatürk Evi Müzesi",
+  "il": "Antalya",
+  "lat": 36.54908,
+  "lng": 31.99982,
+  "stacked": [
+   "Alanya Atatürk Evi Müzesi"
+  ],
+  "osm": {
+   "id": "way/485953102",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 36.5490742,
+   "lng": 31.9998233,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q4812882",
+   "name": "Antalya Atatürk Müzesi",
+   "lat": 36.88051,
+   "lng": 30.70773,
+   "s": 1,
+   "d": 120924
+  },
+  "osm_wd_m": 120924
+ },
+ {
+  "id": 5019,
+  "n": "Antalya Etnografya Müzesi",
+  "il": "Antalya",
+  "lat": 36.88329,
+  "lng": 30.70393,
+  "stacked": [],
+  "osm": {
+   "id": "way/1452438262",
+   "name": "Antalya Etnografya Müzesi",
+   "lat": 36.883311,
+   "lng": 30.7039052,
+   "s": 1,
+   "d": 3
+  },
+  "wd": {
+   "id": "Q109518397",
+   "name": "Antalya Etnografya Müzesi",
+   "lat": 36.88328,
+   "lng": 30.70396,
+   "s": 1,
+   "d": 3
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5020,
+  "n": "Antalya Müzesi",
+  "il": "Antalya",
+  "lat": 36.88577,
+  "lng": 30.67976,
+  "stacked": [],
+  "osm": {
+   "id": "way/435948613",
+   "name": "Antalya Arkeoloji Müzesi (Museum)",
+   "lat": 36.8857689,
+   "lng": 30.6795146,
+   "s": 1,
+   "d": 22
+  },
+  "wd": {
+   "id": "Q843241",
+   "name": "Antalya Müzesi",
+   "lat": 36.8856,
+   "lng": 30.6797,
+   "s": 1,
+   "d": 20
+  },
+  "osm_wd_m": 25
+ },
+ {
+  "id": 5021,
+  "n": "Antalya Aziz (St.) Nikolaos Anıt Müzesi",
+  "il": "Antalya",
+  "lat": 36.32251,
+  "lng": 29.84337,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5022,
+  "n": "Antalya Elmalı Müzesi",
+  "il": "Antalya",
+  "lat": 36.74012,
+  "lng": 29.917,
+  "stacked": [],
+  "osm": {
+   "id": "way/1299803848",
+   "name": "Elmalı Müzesi",
+   "lat": 36.740148,
+   "lng": 29.9169912,
+   "s": 1,
+   "d": 3
+  },
+  "wd": {
+   "id": "Q109520172",
+   "name": "Elmalı Müzesi",
+   "lat": 36.7400894,
+   "lng": 29.9168873,
+   "s": 1,
+   "d": 11
+  },
+  "osm_wd_m": 11
+ },
+ {
+  "id": 5023,
+  "n": "Mevlevihane Müzesi",
+  "il": "Antalya",
+  "lat": 36.88694,
+  "lng": 30.7043,
+  "stacked": [],
+  "osm": {
+   "id": "node/9978802317",
+   "name": "Antalya Mevlevihane Müzesi",
+   "lat": 36.886937,
+   "lng": 30.704299,
+   "s": 1,
+   "d": 0
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5024,
+  "n": "Nekropol",
+  "il": "Antalya",
+  "lat": 36.88697,
+  "lng": 30.71331,
+  "stacked": [],
+  "osm": {
+   "id": "way/1452372826",
+   "name": "Antalya Nekropol Müzesi",
+   "lat": 36.8871842,
+   "lng": 30.713305,
+   "s": 1,
+   "d": 24
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5025,
+  "n": "Antalya Side Müzesi",
+  "il": "Antalya",
+  "lat": 36.76907,
+  "lng": 31.391,
+  "stacked": [
+   "Side Arif Müfid Mansel Arkeoloji Müzesi"
+  ],
+  "osm": {
+   "id": "way/484336466",
+   "name": "Side Müzesi",
+   "lat": 36.769035,
+   "lng": 31.3909975,
+   "s": 1,
+   "d": 4
+  },
+  "wd": {
+   "id": "Q6032977",
+   "name": "Side Müzesi",
+   "lat": 36.7690659,
+   "lng": 31.3909969,
+   "s": 1,
+   "d": 1
+  },
+  "osm_wd_m": 3
+ },
+ {
+  "id": 5026,
+  "n": "Side Arif Müfid Mansel Arkeoloji Müzesi",
+  "il": "Antalya",
+  "lat": 36.76917,
+  "lng": 31.39111,
+  "stacked": [
+   "Antalya Side Müzesi"
+  ],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5027,
+  "n": "Aydın Adnan Menderes Demokrasi Müzesi",
+  "il": "Aydın",
+  "lat": 37.76211,
+  "lng": 27.8342,
+  "stacked": [],
+  "osm": {
+   "id": "way/1021899846",
+   "name": "Adnan Menderes Müzesi",
+   "lat": 37.7621051,
+   "lng": 27.8341985,
+   "s": 0.67,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q127698622",
+   "name": "Adnan Menderes Demokrasi Müzesi",
+   "lat": 37.762262,
+   "lng": 27.834152,
+   "s": 1,
+   "d": 17
+  },
+  "osm_wd_m": 18
+ },
+ {
+  "id": 5028,
+  "n": "Aydın Karacasu Etnografya Müzesi",
+  "il": "Aydın",
+  "lat": 37.91463,
+  "lng": 28.32653,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5029,
+  "n": "Aydın Arkeoloji Müzesi",
+  "il": "Aydın",
+  "lat": 37.84691,
+  "lng": 27.86276,
+  "stacked": [],
+  "osm": {
+   "id": "way/517638951",
+   "name": "Aydın Arkeoloji Müzesi",
+   "lat": 37.8469264,
+   "lng": 27.8628091,
+   "s": 1,
+   "d": 5
+  },
+  "wd": {
+   "id": "Q20988313",
+   "name": "Aydın Arkeoloji Müzesi",
+   "lat": 37.846666666,
+   "lng": 27.8625,
+   "s": 1,
+   "d": 35
+  },
+  "osm_wd_m": 40
+ },
+ {
+  "id": 5030,
+  "n": "Aydın Yörük Ali Efe Evi Müzesi",
+  "il": "Aydın",
+  "lat": 37.82221,
+  "lng": 28.19017,
+  "stacked": [],
+  "osm": {
+   "id": "node/11459525713",
+   "name": "Yörük Ali Efe Evi Müzesi",
+   "lat": 37.8222075,
+   "lng": 28.1901733,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6091815",
+   "name": "Yörük Ali Efe Müzesi",
+   "lat": 37.8221321,
+   "lng": 28.1901779,
+   "s": 1,
+   "d": 9
+  },
+  "osm_wd_m": 8
+ },
+ {
+  "id": 5031,
+  "n": "Balıkesir Kuva-Yi Milliye Müzesi",
+  "il": "Balıkesir",
+  "lat": 39.64584,
+  "lng": 27.87958,
+  "stacked": [],
+  "osm": {
+   "id": "way/232389727",
+   "name": "Balıkesir Kuvâ-yi Milliye Müzesi",
+   "lat": 39.6458481,
+   "lng": 27.8795735,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28136983",
+   "name": "Burhaniye Kuva-yı Milliye Kültür Müzesi",
+   "lat": 39.503611111,
+   "lng": 26.981111111,
+   "s": 0.92,
+   "d": 78613
+  },
+  "osm_wd_m": 78613
+ },
+ {
+  "id": 5032,
+  "n": "Balıkesir Taksiyarhis Anıt Müzesi",
+  "il": "Balıkesir",
+  "lat": 39.31977,
+  "lng": 26.69489,
+  "stacked": [],
+  "osm": {
+   "id": "way/267142600",
+   "name": "Taksiyarhis Müzesi",
+   "lat": 39.3198009,
+   "lng": 26.6948918,
+   "s": 0.5,
+   "d": 3
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5033,
+  "n": "Bandırma Müzesi",
+  "il": "Balıkesir",
+  "lat": 40.34717,
+  "lng": 27.95332,
+  "stacked": [],
+  "osm": {
+   "id": "way/1111718273",
+   "name": "Bandırma Arkeoloji Müzesi",
+   "lat": 40.3471611,
+   "lng": 27.9533627,
+   "s": 1,
+   "d": 4
+  },
+  "wd": {
+   "id": "Q30329756",
+   "name": "Bandırma Müzesi",
+   "lat": 40.347222222,
+   "lng": 27.953333333,
+   "s": 1,
+   "d": 6
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5034,
+  "n": "Bartın Amasra Müzesi",
+  "il": "Bartın",
+  "lat": 41.74714,
+  "lng": 32.38309,
+  "stacked": [],
+  "osm": {
+   "id": "way/370875212",
+   "name": "Amasra Müzesi",
+   "lat": 41.7471405,
+   "lng": 32.3830871,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28220970",
+   "name": "Amasra Müzesi",
+   "lat": 41.746944444,
+   "lng": 32.383055555,
+   "s": 1,
+   "d": 22
+  },
+  "osm_wd_m": 22
+ },
+ {
+  "id": 5035,
+  "n": "Bilecik Müzesi",
+  "il": "Bilecik",
+  "lat": 40.01514,
+  "lng": 30.18165,
+  "stacked": [
+   "Bilecik Söğüt Ertuğrul Gazi Müzesi"
+  ],
+  "osm": null,
+  "wd": {
+   "id": "Q28220994",
+   "name": "Bilecik Müzesi",
+   "lat": 40.143611111,
+   "lng": 29.981944444,
+   "s": 1,
+   "d": 22198
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5036,
+  "n": "Bilecik Söğüt Ertuğrul Gazi Müzesi",
+  "il": "Bilecik",
+  "lat": 40.01514,
+  "lng": 30.18165,
+  "stacked": [
+   "Bilecik Müzesi"
+  ],
+  "osm": {
+   "id": "way/396743449",
+   "name": "Söğüt Ertuğrul Gazi Müzesi",
+   "lat": 40.0151426,
+   "lng": 30.1816553,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28220997",
+   "name": "Söğüt Ertuğrul Gazi Müzesi",
+   "lat": 40.015277777,
+   "lng": 30.181666666,
+   "s": 1,
+   "d": 15
+  },
+  "osm_wd_m": 15
+ },
+ {
+  "id": 5037,
+  "n": "Ahlat Selçuklu Mezarları",
+  "il": "Bitlis",
+  "lat": 38.74209,
+  "lng": 42.45803,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5038,
+  "n": "Bolu Müzesi",
+  "il": "Bolu",
+  "lat": 40.7333,
+  "lng": 31.60705,
+  "stacked": [],
+  "osm": {
+   "id": "way/598840585",
+   "name": "Bolu Müzesi",
+   "lat": 40.7333049,
+   "lng": 31.6070766,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q6037718",
+   "name": "Bolu Müzesi",
+   "lat": 40.733055555,
+   "lng": 31.606944444,
+   "s": 1,
+   "d": 29
+  },
+  "osm_wd_m": 30
+ },
+ {
+  "id": 5039,
+  "n": "Burdur Doğa Tarihi Müzesi",
+  "il": "Burdur",
+  "lat": 37.71411,
+  "lng": 30.28123,
+  "stacked": [],
+  "osm": {
+   "id": "node/5731766721",
+   "name": "Burdur Doga Tarihi Muzesi",
+   "lat": 37.7141115,
+   "lng": 30.2812305,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q109518867",
+   "name": "Burdur Doğa Tarihi Müzesi",
+   "lat": 37.7140274,
+   "lng": 30.2811127,
+   "s": 1,
+   "d": 14
+  },
+  "osm_wd_m": 14
+ },
+ {
+  "id": 5040,
+  "n": "Burdur Müzesi",
+  "il": "Burdur",
+  "lat": 37.71955,
+  "lng": 30.28588,
+  "stacked": [],
+  "osm": {
+   "id": "way/1195605141",
+   "name": "Burdur Muzesi",
+   "lat": 37.7195628,
+   "lng": 30.2859998,
+   "s": 1,
+   "d": 11
+  },
+  "wd": {
+   "id": "Q20988323",
+   "name": "Burdur Müzesi",
+   "lat": 37.7195,
+   "lng": 30.286,
+   "s": 1,
+   "d": 12
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5041,
+  "n": "Bursa Arkeoloji Müzesi",
+  "il": "Bursa",
+  "lat": 40.1959,
+  "lng": 29.0412,
+  "stacked": [],
+  "osm": {
+   "id": "node/2794515664",
+   "name": "Bursa Arkeoloji Müzesi",
+   "lat": 40.1958953,
+   "lng": 29.0411975,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q6082814",
+   "name": "Bursa Arkeoloji Müzesi",
+   "lat": 40.195833333,
+   "lng": 29.041111111,
+   "s": 1,
+   "d": 11
+  },
+  "osm_wd_m": 10
+ },
+ {
+  "id": 5042,
+  "n": "Bursa Atatürk Evi Müzesi",
+  "il": "Bursa",
+  "lat": 40.19513,
+  "lng": 29.03987,
+  "stacked": [],
+  "osm": {
+   "id": "node/2794515662",
+   "name": "Atatürk Müzesi",
+   "lat": 40.1951274,
+   "lng": 29.0398725,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q38251727",
+   "name": "Bursa Atatürk Müzesi",
+   "lat": 40.195111111,
+   "lng": 29.039805555,
+   "s": 1,
+   "d": 6
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5043,
+  "n": "Bursa Mudanya Mütareke Evi Müzesi",
+  "il": "Bursa",
+  "lat": 40.37972,
+  "lng": 28.88175,
+  "stacked": [],
+  "osm": {
+   "id": "way/463271712",
+   "name": "Mudanya Mütareke Evi",
+   "lat": 40.3797225,
+   "lng": 28.8817456,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6042901",
+   "name": "Mudanya Mütareke Evi",
+   "lat": 40.379722222,
+   "lng": 28.881666666,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5044,
+  "n": "Bursa Osmanlı Evi Müzesi",
+  "il": "Bursa",
+  "lat": 40.1914,
+  "lng": 29.04574,
+  "stacked": [],
+  "osm": {
+   "id": "node/1770612643",
+   "name": "Osmanlı Bankası Müzesi",
+   "lat": 41.0238356,
+   "lng": 28.9736169,
+   "s": 0.81,
+   "d": 92763
+  },
+  "wd": {
+   "id": "Q6025120",
+   "name": "Osmanlı Evi Müzesi",
+   "lat": 40.191457,
+   "lng": 29.045691,
+   "s": 1,
+   "d": 8
+  },
+  "osm_wd_m": 92756
+ },
+ {
+  "id": 5045,
+  "n": "Bursa Türk İslam Eserleri Müzesi",
+  "il": "Bursa",
+  "lat": 40.18158,
+  "lng": 29.07311,
+  "stacked": [],
+  "osm": {
+   "id": "way/407484818",
+   "name": "Türk İslam Eserleri Müzesi",
+   "lat": 40.1815711,
+   "lng": 29.0733117,
+   "s": 1,
+   "d": 17
+  },
+  "wd": {
+   "id": "Q6098147",
+   "name": "Türk-İslam Eserleri Müzesi",
+   "lat": 40.1816,
+   "lng": 29.0732,
+   "s": 1,
+   "d": 8
+  },
+  "osm_wd_m": 10
+ },
+ {
+  "id": 5046,
+  "n": "Bursa Yenişehir Şemaki Evi Müzesi",
+  "il": "Bursa",
+  "lat": 40.26217,
+  "lng": 29.65162,
+  "stacked": [],
+  "osm": {
+   "id": "way/508107264",
+   "name": "Şemaki Evi Müzesi",
+   "lat": 40.2621677,
+   "lng": 29.6516221,
+   "s": 0.5,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6021991",
+   "name": "Bursa Yenişehir Şemaki Evi Müzesi",
+   "lat": 40.262561,
+   "lng": 29.651528,
+   "s": 1,
+   "d": 44
+  },
+  "osm_wd_m": 44
+ },
+ {
+  "id": 5047,
+  "n": "Nilüfer Hatun İmareti Türk İslam Eserleri Müzesi",
+  "il": "Bursa",
+  "lat": 40.43028,
+  "lng": 29.72583,
+  "stacked": [],
+  "osm": {
+   "id": "node/11251594989",
+   "name": "Türk İslam Eserleri Müzesi",
+   "lat": 40.4302645,
+   "lng": 29.7258139,
+   "s": 0.5,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q6098147",
+   "name": "Türk-İslam Eserleri Müzesi",
+   "lat": 40.1816,
+   "lng": 29.0732,
+   "s": 0.5,
+   "d": 61865
+  },
+  "osm_wd_m": 61863
+ },
+ {
+  "id": 5048,
+  "n": "Bursa İznik Göl Bazilikası",
+  "il": "Bursa",
+  "lat": 40.44296,
+  "lng": 29.52703,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5049,
+  "n": "Çankırı Müzesi",
+  "il": "Çankırı",
+  "lat": 40.5998,
+  "lng": 33.61662,
+  "stacked": [],
+  "osm": {
+   "id": "way/303662236",
+   "name": "Çankırı Müzesi",
+   "lat": 40.5997938,
+   "lng": 33.616619,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q98690921",
+   "name": "Çankırı Müzesi",
+   "lat": 40.600208,
+   "lng": 33.616662,
+   "s": 1,
+   "d": 46
+  },
+  "osm_wd_m": 46
+ },
+ {
+  "id": 5050,
+  "n": "Çorum Boğazköy Müzesi",
+  "il": "Çorum",
+  "lat": 40.02528,
+  "lng": 34.60825,
+  "stacked": [],
+  "osm": {
+   "id": "way/1147521625",
+   "name": "Boğazköy Arkeoloji Müzesi",
+   "lat": 40.0252791,
+   "lng": 34.6082506,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q31188759",
+   "name": "Boğazköy Müzesi",
+   "lat": 40.0252571,
+   "lng": 34.6081772,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5051,
+  "n": "Çorum Müzesi",
+  "il": "Çorum",
+  "lat": 40.54105,
+  "lng": 34.9512,
+  "stacked": [],
+  "osm": {
+   "id": "way/100647354",
+   "name": "Çorum Müzesi",
+   "lat": 40.5410807,
+   "lng": 34.9511971,
+   "s": 1,
+   "d": 3
+  },
+  "wd": {
+   "id": "Q637119",
+   "name": "Çorum Müzesi",
+   "lat": 40.54111111,
+   "lng": 34.95111111,
+   "s": 1,
+   "d": 10
+  },
+  "osm_wd_m": 8
+ },
+ {
+  "id": 5052,
+  "n": "Denizli Atatürk ve Etnografya Müzesi",
+  "il": "Denizli",
+  "lat": 37.78301,
+  "lng": 29.08506,
+  "stacked": [],
+  "osm": {
+   "id": "node/4346936690",
+   "name": "Atatürk ve Etnografya Müzesi",
+   "lat": 37.7830105,
+   "lng": 29.0850584,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28221064",
+   "name": "Atatürk ve Etnografya Müzesi",
+   "lat": 37.782944444,
+   "lng": 29.085055555,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5053,
+  "n": "Denizli Hierapolis (Pamukkale) Arkeoloji Müzesi",
+  "il": "Denizli",
+  "lat": 37.92495,
+  "lng": 29.12456,
+  "stacked": [],
+  "osm": {
+   "id": "way/52287241",
+   "name": "Hierapolis Arkeoloji Müzesi",
+   "lat": 37.9249704,
+   "lng": 29.1245533,
+   "s": 0.5,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q116511018",
+   "name": "Pamukkale Arkeoloji Müzesi",
+   "lat": 37.925,
+   "lng": 29.124,
+   "s": 0.5,
+   "d": 49
+  },
+  "osm_wd_m": 49
+ },
+ {
+  "id": 5054,
+  "n": "Denizli Kent Müzesi",
+  "il": "Denizli",
+  "lat": 37.78186,
+  "lng": 29.08517,
+  "stacked": [],
+  "osm": {
+   "id": "way/519357353",
+   "name": "Denizli Kent Müzesi",
+   "lat": 37.7818712,
+   "lng": 29.0853133,
+   "s": 1,
+   "d": 13
+  },
+  "wd": {
+   "id": "Q132682113",
+   "name": "Denizli Kent Müzesi",
+   "lat": 37.7819061,
+   "lng": 29.0852623,
+   "s": 1,
+   "d": 10
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5055,
+  "n": "Diyarbakır Cahit Sıtkı Tarancı Evi Etnoğtafya Müzesi",
+  "il": "Diyarbakır",
+  "lat": 37.91323,
+  "lng": 40.23566,
+  "stacked": [],
+  "osm": {
+   "id": "node/8250864317",
+   "name": "Cahit Sıtkı Tarancı Müzesi",
+   "lat": 37.9132281,
+   "lng": 40.2356595,
+   "s": 0.75,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q30624100",
+   "name": "Cahit Sıtkı Tarancı Müzesi",
+   "lat": 37.91305556,
+   "lng": 40.23555556,
+   "s": 0.75,
+   "d": 21
+  },
+  "osm_wd_m": 21
+ },
+ {
+  "id": 5056,
+  "n": "Diyarbakır Arkeoloji Müzesi",
+  "il": "Diyarbakır",
+  "lat": 37.91548,
+  "lng": 40.24271,
+  "stacked": [],
+  "osm": {
+   "id": "node/8836322687",
+   "name": "Diyarbakır Arkeoloji Müzesi",
+   "lat": 37.9154829,
+   "lng": 40.2427061,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6997172",
+   "name": "Diyarbakır Arkeoloji Müzesi",
+   "lat": 37.915507822,
+   "lng": 40.242611281,
+   "s": 1,
+   "d": 9
+  },
+  "osm_wd_m": 9
+ },
+ {
+  "id": 5057,
+  "n": "Diyarbakır Atatürk Evi Müzesi",
+  "il": "Diyarbakır",
+  "lat": 37.91524,
+  "lng": 40.24246,
+  "stacked": [],
+  "osm": {
+   "id": "way/699975100",
+   "name": "Atatürk Müzesi",
+   "lat": 37.9152377,
+   "lng": 40.2424559,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q109521476",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 37.9152718,
+   "lng": 40.242363,
+   "s": 1,
+   "d": 9
+  },
+  "osm_wd_m": 9
+ },
+ {
+  "id": 5058,
+  "n": "Diyarbakır Ziya Gökalp Müzesi",
+  "il": "Diyarbakır",
+  "lat": 37.91042,
+  "lng": 40.23326,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q30624138",
+   "name": "Ziya Gökalp Müzesi",
+   "lat": 37.91138889,
+   "lng": 40.23416667,
+   "s": 1,
+   "d": 134
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5059,
+  "n": "Düzce Konuralp Müzesi",
+  "il": "Düzce",
+  "lat": 40.90365,
+  "lng": 31.15356,
+  "stacked": [],
+  "osm": {
+   "id": "node/2902366795",
+   "name": "Konuralp Müzesi",
+   "lat": 40.9036497,
+   "lng": 31.1535604,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6016369",
+   "name": "Konuralp Müzesi",
+   "lat": 40.903888888,
+   "lng": 31.153611111,
+   "s": 1,
+   "d": 27
+  },
+  "osm_wd_m": 27
+ },
+ {
+  "id": 5060,
+  "n": "Edirne Müzesi",
+  "il": "Edirne",
+  "lat": 41.67889,
+  "lng": 26.56077,
+  "stacked": [],
+  "osm": {
+   "id": "node/2181137651",
+   "name": "Edirne Müzesi",
+   "lat": 41.678894,
+   "lng": 26.5607674,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28220963",
+   "name": "Edirne Müzesi",
+   "lat": 41.678888888,
+   "lng": 26.560555555,
+   "s": 1,
+   "d": 18
+  },
+  "osm_wd_m": 18
+ },
+ {
+  "id": 5061,
+  "n": "Necmi İğe Evi Etnoğrafya Müzesi",
+  "il": "Edirne",
+  "lat": 41.68085,
+  "lng": 26.56196,
+  "stacked": [],
+  "osm": {
+   "id": "way/1434310306",
+   "name": "Necmi İğe Evi Etnografya Müzesi",
+   "lat": 41.6808496,
+   "lng": 26.5619563,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q131859942",
+   "name": "Necmi İğe Evi",
+   "lat": 41.6809158,
+   "lng": 26.5618954,
+   "s": 1,
+   "d": 9
+  },
+  "osm_wd_m": 9
+ },
+ {
+  "id": 5062,
+  "n": "Edirne Türk İslam Eserleri Müzesi",
+  "il": "Edirne",
+  "lat": 40.84962,
+  "lng": 26.63796,
+  "stacked": [],
+  "osm": {
+   "id": "node/5113500256",
+   "name": "Türk ve İslam Eserleri Müzesi",
+   "lat": 41.0062801,
+   "lng": 28.974915,
+   "s": 1,
+   "d": 197097
+  },
+  "wd": {
+   "id": "Q132681969",
+   "name": "Türk ve İslam Eserleri Müzesi, Edirne",
+   "lat": 41.6779747,
+   "lng": 26.5601349,
+   "s": 1,
+   "d": 92338
+  },
+  "osm_wd_m": 214974
+ },
+ {
+  "id": 5063,
+  "n": "Edirne Makedonya Kulesi",
+  "il": "Edirne",
+  "lat": 41.67745,
+  "lng": 26.55228,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5064,
+  "n": "Elazığ Müzesi",
+  "il": "Elazığ",
+  "lat": 38.67302,
+  "lng": 39.19011,
+  "stacked": [],
+  "osm": {
+   "id": "node/5232651308",
+   "name": "Elazığ Arkeoloji ve Etnografya Müzesi",
+   "lat": 38.673016,
+   "lng": 39.1901132,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28221154",
+   "name": "Elazığ Arkeoloji Ve Etnografya Müzesi",
+   "lat": 38.67301,
+   "lng": 39.19011,
+   "s": 1,
+   "d": 1
+  },
+  "osm_wd_m": 1
+ },
+ {
+  "id": 5065,
+  "n": "Erzurum Müzesi",
+  "il": "Erzurum",
+  "lat": 40.38568,
+  "lng": 40.5663,
+  "stacked": [],
+  "osm": {
+   "id": "way/1112955574",
+   "name": "Erzurum Müzesi",
+   "lat": 39.9034458,
+   "lng": 41.2775327,
+   "s": 1,
+   "d": 80808
+  },
+  "wd": {
+   "id": "Q109518426",
+   "name": "Erzurum Arkeoloji Müzesi",
+   "lat": 39.901432,
+   "lng": 41.266861,
+   "s": 1,
+   "d": 80283
+  },
+  "osm_wd_m": 937
+ },
+ {
+  "id": 5066,
+  "n": "Erzurum Atatürk Evi Müzesi",
+  "il": "Erzurum",
+  "lat": 39.89386,
+  "lng": 41.23061,
+  "stacked": [],
+  "osm": {
+   "id": "way/247789324",
+   "name": "Atatürk Müzesi",
+   "lat": 41.0249492,
+   "lng": 40.5154037,
+   "s": 1,
+   "d": 139569
+  },
+  "wd": {
+   "id": "Q109518466",
+   "name": "Erzurum Atatürk Evi Müzesi",
+   "lat": 39.9065933,
+   "lng": 41.2689171,
+   "s": 1,
+   "d": 3561
+  },
+  "osm_wd_m": 139740
+ },
+ {
+  "id": 5067,
+  "n": "Erzurum Türk İslam Eserleri ve Etnografya Müzesi",
+  "il": "Erzurum",
+  "lat": 39.611,
+  "lng": 40.98042,
+  "stacked": [],
+  "osm": {
+   "id": "way/1385328115",
+   "name": "İslam Eserleri Müzesi",
+   "lat": 39.6109986,
+   "lng": 40.9804223,
+   "s": 0.67,
+   "d": 0
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5068,
+  "n": "Eskişehir Eti Arkeoloji Müzesi",
+  "il": "Eskişehir",
+  "lat": 39.76578,
+  "lng": 30.51304,
+  "stacked": [],
+  "osm": {
+   "id": "way/273507558",
+   "name": "Eti Arkeoloji Müzesi",
+   "lat": 39.7657801,
+   "lng": 30.5132083,
+   "s": 1,
+   "d": 14
+  },
+  "wd": {
+   "id": "Q6078216",
+   "name": "Eskişehir Arkeoloji Müzesi",
+   "lat": 39.765923478,
+   "lng": 30.513284463,
+   "s": 1,
+   "d": 26
+  },
+  "osm_wd_m": 17
+ },
+ {
+  "id": 5069,
+  "n": "Gaziantep Arkeoloji Müzesi",
+  "il": "Gaziantep",
+  "lat": 37.05848,
+  "lng": 37.34206,
+  "stacked": [],
+  "osm": {
+   "id": "node/599901085",
+   "name": "Gaziantep Müzesi",
+   "lat": 37.0690278,
+   "lng": 37.3785605,
+   "s": 1,
+   "d": 3445
+  },
+  "wd": {
+   "id": "Q953442",
+   "name": "Gaziantep Arkeoloji Müzesi",
+   "lat": 37.068944444,
+   "lng": 37.378388888,
+   "s": 1,
+   "d": 3427
+  },
+  "osm_wd_m": 18
+ },
+ {
+  "id": 5070,
+  "n": "Gaziantep Zeugma Mozaik Müzesi",
+  "il": "Gaziantep",
+  "lat": 37.07558,
+  "lng": 37.38561,
+  "stacked": [],
+  "osm": {
+   "id": "way/322631331",
+   "name": "Zeugma Mozaik Müzesi",
+   "lat": 37.0756171,
+   "lng": 37.3859035,
+   "s": 1,
+   "d": 26
+  },
+  "wd": {
+   "id": "Q196982",
+   "name": "Zeugma Mozaik Müzesi",
+   "lat": 37.074881,
+   "lng": 37.386158,
+   "s": 1,
+   "d": 92
+  },
+  "osm_wd_m": 85
+ },
+ {
+  "id": 5071,
+  "n": "Giresun Müzesi",
+  "il": "Giresun",
+  "lat": 40.28874,
+  "lng": 38.42294,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q28136105",
+   "name": "Giresun Müzesi",
+   "lat": 40.919444444,
+   "lng": 38.393888888,
+   "s": 1,
+   "d": 70174
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5072,
+  "n": "Gümüşhane Müzesi",
+  "il": "Gümüşhane",
+  "lat": 40.46178,
+  "lng": 39.47573,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5073,
+  "n": "Hatay Arkeoloji Müzesi",
+  "il": "Hatay",
+  "lat": 36.22133,
+  "lng": 36.18348,
+  "stacked": [],
+  "osm": {
+   "id": "way/1039441368",
+   "name": "Hatay Arkeoloji Müzesi",
+   "lat": 36.2213602,
+   "lng": 36.1836824,
+   "s": 1,
+   "d": 18
+  },
+  "wd": {
+   "id": "Q636888",
+   "name": "Hatay Arkeoloji Müzesi",
+   "lat": 36.20194444,
+   "lng": 36.16,
+   "s": 1,
+   "d": 3014
+  },
+  "osm_wd_m": 3029
+ },
+ {
+  "id": 5074,
+  "n": "Isparta Müzesi",
+  "il": "Isparta",
+  "lat": 38.29812,
+  "lng": 31.17865,
+  "stacked": [
+   "Isparta Uluborlu Müzesi",
+   "Isparta Yalvaç Müzesi"
+  ],
+  "osm": null,
+  "wd": {
+   "id": "Q28221091",
+   "name": "Isparta Müzesi",
+   "lat": 37.770833,
+   "lng": 30.558333,
+   "s": 1,
+   "d": 79932
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5075,
+  "n": "Isparta Uluborlu Müzesi",
+  "il": "Isparta",
+  "lat": 38.29812,
+  "lng": 31.17865,
+  "stacked": [
+   "Isparta Müzesi",
+   "Isparta Yalvaç Müzesi"
+  ],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5076,
+  "n": "Isparta Yalvaç Müzesi",
+  "il": "Isparta",
+  "lat": 38.29812,
+  "lng": 31.17865,
+  "stacked": [
+   "Isparta Müzesi",
+   "Isparta Uluborlu Müzesi"
+  ],
+  "osm": {
+   "id": "way/1218266237",
+   "name": "Yalvaç Müzesi",
+   "lat": 38.2981147,
+   "lng": 31.1786473,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q56479502",
+   "name": "Yalvaç Müzesi",
+   "lat": 38.298041,
+   "lng": 31.178224,
+   "s": 1,
+   "d": 38
+  },
+  "osm_wd_m": 38
+ },
+ {
+  "id": 5077,
+  "n": "İstanbul Havalimanı Müzesi",
+  "il": "İstanbul",
+  "lat": 41.26132,
+  "lng": 28.74184,
+  "stacked": [],
+  "osm": {
+   "id": "node/8071687535",
+   "name": "İstanbul Havalimanı Müzesi",
+   "lat": 41.2613157,
+   "lng": 28.7418358,
+   "s": 1,
+   "d": 1
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5078,
+  "n": "İstanbul Büyük Saray Mozaikleri Müzesi",
+  "il": "İstanbul",
+  "lat": 41.00429,
+  "lng": 28.97743,
+  "stacked": [],
+  "osm": {
+   "id": "way/1153966162",
+   "name": "Büyük Saray Mozaikleri Müzesi",
+   "lat": 41.0042947,
+   "lng": 28.977433,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q2719230",
+   "name": "Büyük Saray Mozaikleri Müzesi",
+   "lat": 41.00444444,
+   "lng": 28.97666667,
+   "s": 1,
+   "d": 66
+  },
+  "osm_wd_m": 66
+ },
+ {
+  "id": 5079,
+  "n": "Galata Kulesi",
+  "il": "İstanbul",
+  "lat": 41.02564,
+  "lng": 28.97421,
+  "stacked": [],
+  "osm": {
+   "id": "node/3386270532",
+   "name": "Galatasaray Müzesi",
+   "lat": 41.0334816,
+   "lng": 28.9769398,
+   "s": 0.5,
+   "d": 902
+  },
+  "wd": {
+   "id": "Q91274",
+   "name": "Galata Kulesi",
+   "lat": 41.025632324,
+   "lng": 28.97415319,
+   "s": 1,
+   "d": 5
+  },
+  "osm_wd_m": 904
+ },
+ {
+  "id": 5080,
+  "n": "Kız Kulesi",
+  "il": "İstanbul",
+  "lat": 41.02114,
+  "lng": 29.00406,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5081,
+  "n": "Mehmet Akif Ersoy Hatıra Evi",
+  "il": "İstanbul",
+  "lat": 41.02787,
+  "lng": 28.78719,
+  "stacked": [],
+  "osm": {
+   "id": "node/5667688663",
+   "name": "Mehmet Akif Ersoy Kültür Sanat Merkezi ve Müzesi",
+   "lat": 41.0291297,
+   "lng": 28.8467586,
+   "s": 0.75,
+   "d": 4999
+  },
+  "wd": {
+   "id": "Q85972958",
+   "name": "Mehmet Akif Ersoy Şiir Müzesi",
+   "lat": 41.133703391,
+   "lng": 29.092796039,
+   "s": 0.75,
+   "d": 28189
+  },
+  "osm_wd_m": 23674
+ },
+ {
+  "id": 5082,
+  "n": "Hafıza 15 Temmuz Müzesi",
+  "il": "İstanbul",
+  "lat": 41.03718,
+  "lng": 29.04142,
+  "stacked": [],
+  "osm": {
+   "id": "way/1114859805",
+   "name": "Hafıza 15 Temmuz Müzesi",
+   "lat": 41.0371844,
+   "lng": 29.041552,
+   "s": 1,
+   "d": 11
+  },
+  "wd": {
+   "id": "Q112231038",
+   "name": "Hafıza 15 Temmuz",
+   "lat": 41.037111111,
+   "lng": 29.041444444,
+   "s": 1,
+   "d": 8
+  },
+  "osm_wd_m": 12
+ },
+ {
+  "id": 5083,
+  "n": "İstanbul Galata Mevlevihanesi Müzesi",
+  "il": "İstanbul",
+  "lat": 41.02801,
+  "lng": 28.97512,
+  "stacked": [],
+  "osm": {
+   "id": "way/165718178",
+   "name": "Galata Mevlevihanesi Müzesi",
+   "lat": 41.0280128,
+   "lng": 28.9751142,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q133093317",
+   "name": "Galata Mevlevihanesi Müzesi",
+   "lat": 41.028,
+   "lng": 28.9751,
+   "s": 1,
+   "d": 2
+  },
+  "osm_wd_m": 2
+ },
+ {
+  "id": 5084,
+  "n": "İstanbul Hisarlar Müzesi (Rumeli Hisarı)",
+  "il": "İstanbul",
+  "lat": 41.08472,
+  "lng": 29.05611,
+  "stacked": [],
+  "osm": {
+   "id": "relation/7318154",
+   "name": "Rumeli Hisarı",
+   "lat": 41.0849152,
+   "lng": 29.0560944,
+   "s": 1.13,
+   "d": 22
+  },
+  "wd": {
+   "id": "Q90801",
+   "name": "Rumeli Hisarı",
+   "lat": 41.084722222,
+   "lng": 29.056111111,
+   "s": 1.13,
+   "d": 0
+  },
+  "osm_wd_m": 22
+ },
+ {
+  "id": 5085,
+  "n": "İstanbul İslam Bilim ve Teknoloji Tarihi Müzesi",
+  "il": "İstanbul",
+  "lat": 41.01322,
+  "lng": 28.97897,
+  "stacked": [],
+  "osm": {
+   "id": "node/5113620695",
+   "name": "İslam bilim ve teknoloji tarihi müzesi",
+   "lat": 41.0132188,
+   "lng": 28.9789678,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q16850295",
+   "name": "İstanbul İslam, Bilim ve Teknoloji Müzesi",
+   "lat": 41.0138,
+   "lng": 28.9796,
+   "s": 0.75,
+   "d": 83
+  },
+  "osm_wd_m": 84
+ },
+ {
+  "id": 5086,
+  "n": "İstanbul Arkeoloji Müzesi- Eski Şark Eserleri Müzesi-Çinili Köşk",
+  "il": "İstanbul",
+  "lat": 41.01167,
+  "lng": 28.98139,
+  "stacked": [],
+  "osm": {
+   "id": "way/103339340",
+   "name": "Eski Şark Eserleri Müzesi",
+   "lat": 41.011393,
+   "lng": 28.9804023,
+   "s": 0.6,
+   "d": 88
+  },
+  "wd": {
+   "id": "Q99397898",
+   "name": "Eski Şark Eserleri Müzesi",
+   "lat": 41.0113182,
+   "lng": 28.9804363,
+   "s": 0.6,
+   "d": 89
+  },
+  "osm_wd_m": 9
+ },
+ {
+  "id": 5087,
+  "n": "İstanbul Adam Mickiewicz Müzesi",
+  "il": "İstanbul",
+  "lat": 41.03878,
+  "lng": 28.97715,
+  "stacked": [],
+  "osm": {
+   "id": "node/3254468506",
+   "name": "Adam Mickiewicz Müzesi",
+   "lat": 41.0387821,
+   "lng": 28.9771474,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q4679495",
+   "name": "Adam Mickiewicz Müzesi",
+   "lat": 41.038777,
+   "lng": 28.9771,
+   "s": 1,
+   "d": 4
+  },
+  "osm_wd_m": 4
+ },
+ {
+  "id": 5088,
+  "n": "İstanbul Türk ve İslam Eserleri Müzesi",
+  "il": "İstanbul",
+  "lat": 41.00628,
+  "lng": 28.97492,
+  "stacked": [],
+  "osm": {
+   "id": "node/5113500256",
+   "name": "Türk ve İslam Eserleri Müzesi",
+   "lat": 41.0062801,
+   "lng": 28.974915,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q525939",
+   "name": "Türk ve İslam Eserleri Müzesi",
+   "lat": 41.006278,
+   "lng": 28.974556,
+   "s": 1,
+   "d": 31
+  },
+  "osm_wd_m": 30
+ },
+ {
+  "id": 5089,
+  "n": "İstanbul Türbeler Müzesi",
+  "il": "İstanbul",
+  "lat": 41.02591,
+  "lng": 28.98281,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q109366855",
+   "name": "Akşemseddin Türbesi",
+   "lat": 40.3984489,
+   "lng": 30.7858047,
+   "s": 0.81,
+   "d": 167213
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5090,
+  "n": "Sinema Müzesi (Atlas 1948)",
+  "il": "İstanbul",
+  "lat": 41.03417,
+  "lng": 28.97944,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5091,
+  "n": "İzmir Bergama Müzesi",
+  "il": "İzmir",
+  "lat": 39.11633,
+  "lng": 27.17572,
+  "stacked": [],
+  "osm": {
+   "id": "way/377274260",
+   "name": "İzmir Bergama Müzesi",
+   "lat": 39.1164308,
+   "lng": 27.1757876,
+   "s": 1,
+   "d": 13
+  },
+  "wd": {
+   "id": "Q6052546",
+   "name": "Bergama Müzesi (İzmir)",
+   "lat": 39.11666667,
+   "lng": 27.17583333,
+   "s": 1,
+   "d": 39
+  },
+  "osm_wd_m": 27
+ },
+ {
+  "id": 5092,
+  "n": "İzmir Çeşme Müzesi",
+  "il": "İzmir",
+  "lat": 38.32354,
+  "lng": 26.3032,
+  "stacked": [],
+  "osm": {
+   "id": "node/2435585670",
+   "name": "Çeşme Müzesi",
+   "lat": 38.3235446,
+   "lng": 26.3031973,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28221105",
+   "name": "Çeşme Müzesi",
+   "lat": 38.323611111,
+   "lng": 26.303055555,
+   "s": 1,
+   "d": 15
+  },
+  "osm_wd_m": 14
+ },
+ {
+  "id": 5093,
+  "n": "İzmir Efes Müzesi",
+  "il": "İzmir",
+  "lat": 37.94899,
+  "lng": 27.36785,
+  "stacked": [],
+  "osm": {
+   "id": "node/785102629",
+   "name": "Selçuk Efes Müzesi",
+   "lat": 37.9489945,
+   "lng": 27.3678537,
+   "s": 0.81,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q1346784",
+   "name": "Efes Müzesi",
+   "lat": 37.948994,
+   "lng": 27.367854,
+   "s": 1,
+   "d": 1
+  },
+  "osm_wd_m": 0
+ },
+ {
+  "id": 5094,
+  "n": "İzmir Efes Yamaç Evler",
+  "il": "İzmir",
+  "lat": 38.49253,
+  "lng": 27.09093,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5095,
+  "n": "İzmir Arkeoloji Müzesi",
+  "il": "İzmir",
+  "lat": 38.41375,
+  "lng": 27.12848,
+  "stacked": [
+   "İzmir Tire Müzesi"
+  ],
+  "osm": {
+   "id": "node/4815186884",
+   "name": "İzmir Etnografya Müzesi",
+   "lat": 38.4137488,
+   "lng": 27.1284837,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6102072",
+   "name": "İzmir Etnografya Müzesi",
+   "lat": 38.413722222,
+   "lng": 27.1285,
+   "s": 1,
+   "d": 4
+  },
+  "osm_wd_m": 3
+ },
+ {
+  "id": 5096,
+  "n": "İzmir Kültür Sanat Fabrikası (Tarihi Alsancak Tekel Fabrikası Kültür ve Sanat Merkezi Müzeleri)",
+  "il": "İzmir",
+  "lat": 38.43639,
+  "lng": 27.14833,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5097,
+  "n": "İzmir Atatürk Müzesi",
+  "il": "İzmir",
+  "lat": 38.43569,
+  "lng": 27.14057,
+  "stacked": [],
+  "osm": {
+   "id": "node/4167431689",
+   "name": "Atatürk Müzesi",
+   "lat": 38.435693,
+   "lng": 27.1405674,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q24883371",
+   "name": "İzmir Atatürk Müzesi",
+   "lat": 38.435555555,
+   "lng": 27.140555555,
+   "s": 1,
+   "d": 15
+  },
+  "osm_wd_m": 15
+ },
+ {
+  "id": 5098,
+  "n": "İzmir Birgi Çakırağa Konağı",
+  "il": "İzmir",
+  "lat": 38.25602,
+  "lng": 28.06537,
+  "stacked": [],
+  "osm": {
+   "id": "way/1289268763",
+   "name": "Çakırağa Konağı",
+   "lat": 38.2559846,
+   "lng": 28.0653638,
+   "s": 0.67,
+   "d": 4
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5099,
+  "n": "İzmir Ödemiş Müzesi",
+  "il": "İzmir",
+  "lat": 38.22788,
+  "lng": 27.98881,
+  "stacked": [],
+  "osm": {
+   "id": "node/1256873528",
+   "name": "Ödemiş Müzesi",
+   "lat": 38.2278813,
+   "lng": 27.9888054,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28220992",
+   "name": "Ödemiş Müzesi",
+   "lat": 38.228055555,
+   "lng": 27.989166666,
+   "s": 1,
+   "d": 37
+  },
+  "osm_wd_m": 37
+ },
+ {
+  "id": 5100,
+  "n": "İzmir Tire Müzesi",
+  "il": "İzmir",
+  "lat": 38.41375,
+  "lng": 27.12848,
+  "stacked": [
+   "İzmir Arkeoloji Müzesi"
+  ],
+  "osm": null,
+  "wd": {
+   "id": "Q109530756",
+   "name": "Tire Müzesi",
+   "lat": 38.084945,
+   "lng": 27.730233,
+   "s": 1,
+   "d": 64015
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5101,
+  "n": "Kahramanmaraş Müzesi",
+  "il": "Kahramanmaraş",
+  "lat": 37.58883,
+  "lng": 36.92693,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q18410357",
+   "name": "Kahramanmaraş Arkeoloji Müzesi",
+   "lat": 37.573888888,
+   "lng": 36.926111111,
+   "s": 1,
+   "d": 1663
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5102,
+  "n": "Elbistan Şehir Müzesi",
+  "il": "Kahramanmaraş",
+  "lat": 38.20216,
+  "lng": 37.19062,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5103,
+  "n": "Karaman Müzesi",
+  "il": "Karaman",
+  "lat": 37.18256,
+  "lng": 33.21168,
+  "stacked": [],
+  "osm": {
+   "id": "way/998973655",
+   "name": "Karaman Müzesi",
+   "lat": 37.1825601,
+   "lng": 33.2116818,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28220988",
+   "name": "Karaman Müzesi",
+   "lat": 37.182583333,
+   "lng": 33.21175,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5104,
+  "n": "Ermenek Müzesi",
+  "il": "Karaman",
+  "lat": 36.6389,
+  "lng": 32.88887,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5105,
+  "n": "Kars Kafkas Cephesi Harp Tarihi Müzesi",
+  "il": "Kars",
+  "lat": 40.59098,
+  "lng": 43.09583,
+  "stacked": [],
+  "osm": {
+   "id": "way/1058901042",
+   "name": "Kafkas Cephesi Harp Tarihi Müzesi",
+   "lat": 40.590889,
+   "lng": 43.0957367,
+   "s": 1,
+   "d": 13
+  },
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5106,
+  "n": "Kars Müzesi",
+  "il": "Kars",
+  "lat": 40.61335,
+  "lng": 43.11011,
+  "stacked": [],
+  "osm": {
+   "id": "way/455450081",
+   "name": "Kars Müzesi̇",
+   "lat": 40.6133509,
+   "lng": 43.1101093,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6373388",
+   "name": "Kars Müzesi",
+   "lat": 40.613055555,
+   "lng": 43.11,
+   "s": 1,
+   "d": 34
+  },
+  "osm_wd_m": 34
+ },
+ {
+  "id": 5107,
+  "n": "Kastamonu Müzesi",
+  "il": "Kastamonu",
+  "lat": 41.37374,
+  "lng": 33.77572,
+  "stacked": [],
+  "osm": {
+   "id": "way/217743157",
+   "name": "Kastamonu Arkeoloji Müzesi",
+   "lat": 41.3736984,
+   "lng": 33.7757221,
+   "s": 1,
+   "d": 5
+  },
+  "wd": {
+   "id": "Q6075775",
+   "name": "Kastamonu Arkeoloji Müzesi",
+   "lat": 41.3737,
+   "lng": 33.775762,
+   "s": 1,
+   "d": 6
+  },
+  "osm_wd_m": 3
+ },
+ {
+  "id": 5108,
+  "n": "Safranbolu Müzesi",
+  "il": "Karabük",
+  "lat": 41.24614,
+  "lng": 32.69011,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q125465035",
+   "name": "Safranbolu Kent Tarih Müzesi",
+   "lat": 41.2455886,
+   "lng": 32.6904585,
+   "s": 0.72,
+   "d": 68
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5109,
+  "n": "Kayseri Arkeoloji Müzesi",
+  "il": "Kayseri",
+  "lat": 38.72106,
+  "lng": 35.48847,
+  "stacked": [],
+  "osm": {
+   "id": "node/12025416061",
+   "name": "Kayseri Arkeoloji Müzesi",
+   "lat": 38.7210638,
+   "lng": 35.4884747,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28136259",
+   "name": "Kayseri Arkeoloji Müzesi",
+   "lat": 38.721005148,
+   "lng": 35.4888142,
+   "s": 1,
+   "d": 30
+  },
+  "osm_wd_m": 30
+ },
+ {
+  "id": 5110,
+  "n": "Kayseri Atatürk Evi Müzesi",
+  "il": "Kayseri",
+  "lat": 38.71917,
+  "lng": 35.49043,
+  "stacked": [],
+  "osm": {
+   "id": "way/407744366",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 38.7191523,
+   "lng": 35.4904137,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q31193111",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 38.719083333,
+   "lng": 35.490416666,
+   "s": 1,
+   "d": 10
+  },
+  "osm_wd_m": 8
+ },
+ {
+  "id": 5111,
+  "n": "Kayseri Güpgüpoğlu Konağı Etnografya Müzesi",
+  "il": "Kayseri",
+  "lat": 38.71858,
+  "lng": 35.49112,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5112,
+  "n": "Kayseri Mimar Sinan Evi Müzesi",
+  "il": "Kayseri",
+  "lat": 38.81541,
+  "lng": 35.71425,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q132681889",
+   "name": "Mimar Sinan Evi Müzesi",
+   "lat": 38.8156128,
+   "lng": 35.7144012,
+   "s": 1,
+   "d": 26
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5113,
+  "n": "Kayseri Örenşehir Örenyer",
+  "il": "Kayseri",
+  "lat": 38.99686,
+  "lng": 36.65016,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5114,
+  "n": "Kırklareli Müzesi",
+  "il": "Kırklareli",
+  "lat": 41.73371,
+  "lng": 27.22483,
+  "stacked": [],
+  "osm": {
+   "id": "way/584248875",
+   "name": "Kırklareli Müzesi",
+   "lat": 41.7337075,
+   "lng": 27.2248335,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q20988467",
+   "name": "Kırklareli Müzesi",
+   "lat": 41.733611111,
+   "lng": 27.224722222,
+   "s": 1,
+   "d": 14
+  },
+  "osm_wd_m": 14
+ },
+ {
+  "id": 5115,
+  "n": "Kırşehir Kaman Kalehöyük Arkeoloji Müzesi",
+  "il": "Kırşehir",
+  "lat": 39.34568,
+  "lng": 33.79095,
+  "stacked": [
+   "Kırşehir Müzesi",
+   "Kırşehir Ahilik Müzesi"
+  ],
+  "osm": {
+   "id": "way/170316520",
+   "name": "Kalehöyük Arkeoloji Müzesi",
+   "lat": 39.3456999,
+   "lng": 33.7909518,
+   "s": 0.5,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q132681896",
+   "name": "Kaman Kalehöyük Arkeoloji Müzesi",
+   "lat": 39.34589,
+   "lng": 33.7913399,
+   "s": 1,
+   "d": 41
+  },
+  "osm_wd_m": 40
+ },
+ {
+  "id": 5116,
+  "n": "Kırşehir Müzesi",
+  "il": "Kırşehir",
+  "lat": 39.34568,
+  "lng": 33.79095,
+  "stacked": [
+   "Kırşehir Kaman Kalehöyük Arkeoloji Müzesi",
+   "Kırşehir Ahilik Müzesi"
+  ],
+  "osm": null,
+  "wd": {
+   "id": "Q28136202",
+   "name": "Kırşehir Müzesi",
+   "lat": 39.148611111,
+   "lng": 34.158611111,
+   "s": 1,
+   "d": 38504
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5117,
+  "n": "Kırşehir Ahilik Müzesi",
+  "il": "Kırşehir",
+  "lat": 39.34568,
+  "lng": 33.79095,
+  "stacked": [
+   "Kırşehir Kaman Kalehöyük Arkeoloji Müzesi",
+   "Kırşehir Müzesi"
+  ],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5118,
+  "n": "Atatürk, Redif ve Etnografya Müzesi",
+  "il": "Kocaeli",
+  "lat": 40.76401,
+  "lng": 29.92136,
+  "stacked": [],
+  "osm": {
+   "id": "way/1080801378",
+   "name": "Atatürk, Redif ve Etnografya Müzesi",
+   "lat": 40.7640136,
+   "lng": 29.9213553,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q3701681",
+   "name": "Atatürk Müzesi",
+   "lat": 41.056397,
+   "lng": 28.987212,
+   "s": 0.5,
+   "d": 84966
+  },
+  "osm_wd_m": 84966
+ },
+ {
+  "id": 5119,
+  "n": "Kocaeli Av Köşkü Saray Müzesi",
+  "il": "Kocaeli",
+  "lat": 40.7631,
+  "lng": 29.92061,
+  "stacked": [],
+  "osm": {
+   "id": "way/223406450",
+   "name": "Kasr-ı Hümayün Av Köşkü",
+   "lat": 40.763088,
+   "lng": 29.9206077,
+   "s": 0.54,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q6009286",
+   "name": "Av Köşkü Saray Müzesi",
+   "lat": 40.7631,
+   "lng": 29.920535,
+   "s": 1,
+   "d": 6
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5120,
+  "n": "Osman Hamdi Bey Müzesi",
+  "il": "Kocaeli",
+  "lat": 40.7695,
+  "lng": 29.42729,
+  "stacked": [],
+  "osm": {
+   "id": "way/457940156",
+   "name": "Osman Hamdi Bey Müzesi",
+   "lat": 40.7695086,
+   "lng": 29.4272324,
+   "s": 1,
+   "d": 5
+  },
+  "wd": {
+   "id": "Q106858914",
+   "name": "Osman Hamdi Bey Müzesi",
+   "lat": 40.769354,
+   "lng": 29.426793,
+   "s": 1,
+   "d": 45
+  },
+  "osm_wd_m": 41
+ },
+ {
+  "id": 5121,
+  "n": "Kocaeli Arkeoloji Müzesi",
+  "il": "Kocaeli",
+  "lat": 40.76255,
+  "lng": 29.91589,
+  "stacked": [],
+  "osm": {
+   "id": "way/737391255",
+   "name": "Kocaeli Etnografya ve Arkeoloji Müzesi",
+   "lat": 40.7625259,
+   "lng": 29.9158925,
+   "s": 1,
+   "d": 3
+  },
+  "wd": {
+   "id": "Q28197519",
+   "name": "Kocaeli Arkeoloji ve Etnografya Müzesi",
+   "lat": 40.7625,
+   "lng": 29.915833333,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5122,
+  "n": "Konya Akşehir Batı Cephesi Karargahı Müzesi",
+  "il": "Konya",
+  "lat": 38.35814,
+  "lng": 31.41509,
+  "stacked": [],
+  "osm": {
+   "id": "way/441675118",
+   "name": "Batı Cephesi Karargahı müzesi",
+   "lat": 38.358145,
+   "lng": 31.4150875,
+   "s": 0.75,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q109518626",
+   "name": "Batı Cephesi Karargahı Müzesi",
+   "lat": 38.358131996,
+   "lng": 31.41509474,
+   "s": 0.75,
+   "d": 1
+  },
+  "osm_wd_m": 2
+ },
+ {
+  "id": 5123,
+  "n": "Konya Akşehir N.hoca Ark.ve Etn.müzesi",
+  "il": "Konya",
+  "lat": 38.35676,
+  "lng": 31.41132,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5124,
+  "n": "Konya Akşehir Taş Eserler Müzesi",
+  "il": "Konya",
+  "lat": 38.3598,
+  "lng": 31.40944,
+  "stacked": [],
+  "osm": {
+   "id": "node/14159545217",
+   "name": "Taş Medrese Taş Eserler Müzesi",
+   "lat": 38.359798,
+   "lng": 31.4094431,
+   "s": 0.54,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q109518356",
+   "name": "Akşehir Taş Eserler Müzesi",
+   "lat": 38.35989,
+   "lng": 31.4092255,
+   "s": 1,
+   "d": 21
+  },
+  "osm_wd_m": 22
+ },
+ {
+  "id": 5125,
+  "n": "Konya Ereğli Müzesi",
+  "il": "Konya",
+  "lat": 37.51597,
+  "lng": 34.04771,
+  "stacked": [],
+  "osm": {
+   "id": "node/2654297042",
+   "name": "Ereğli Müzesi",
+   "lat": 37.5159669,
+   "lng": 34.0477119,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6016927",
+   "name": "Konya Ereğli Müzesi",
+   "lat": 37.51583,
+   "lng": 34.0473,
+   "s": 1,
+   "d": 39
+  },
+  "osm_wd_m": 39
+ },
+ {
+  "id": 5126,
+  "n": "Konya Arkeoloji Müzesi",
+  "il": "Konya",
+  "lat": 37.86794,
+  "lng": 32.49351,
+  "stacked": [],
+  "osm": {
+   "id": "way/366780475",
+   "name": "Konya Arkeoloji Müzesi",
+   "lat": 37.867928,
+   "lng": 32.4935124,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q20988472",
+   "name": "Konya Arkeoloji Müzesi",
+   "lat": 37.867972222,
+   "lng": 32.4935,
+   "s": 1,
+   "d": 4
+  },
+  "osm_wd_m": 5
+ },
+ {
+  "id": 5127,
+  "n": "Konya Atatürk Evi Müzesi",
+  "il": "Konya",
+  "lat": 37.87023,
+  "lng": 32.4877,
+  "stacked": [],
+  "osm": {
+   "id": "way/290648759",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 37.8702122,
+   "lng": 32.4877042,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q6081542",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 37.870222222,
+   "lng": 32.487694444,
+   "s": 1,
+   "d": 1
+  },
+  "osm_wd_m": 1
+ },
+ {
+  "id": 5128,
+  "n": "Konya Etnografya Müzesi",
+  "il": "Konya",
+  "lat": 37.8667,
+  "lng": 32.49168,
+  "stacked": [],
+  "osm": {
+   "id": "way/366780475",
+   "name": "Konya Arkeoloji Müzesi",
+   "lat": 37.867928,
+   "lng": 32.4935124,
+   "s": 1,
+   "d": 211
+  },
+  "wd": {
+   "id": "Q6078403",
+   "name": "Konya Etnografya Müzesi",
+   "lat": 37.86666667,
+   "lng": 32.49138889,
+   "s": 1,
+   "d": 26
+  },
+  "osm_wd_m": 233
+ },
+ {
+  "id": 5129,
+  "n": "Konya Mevlana Müzesi",
+  "il": "Konya",
+  "lat": 37.87096,
+  "lng": 32.50571,
+  "stacked": [],
+  "osm": {
+   "id": "relation/13763858",
+   "name": "Mevlâna Müzesi",
+   "lat": 37.87094,
+   "lng": 32.5052862,
+   "s": 1,
+   "d": 37
+  },
+  "wd": {
+   "id": "Q902957",
+   "name": "Mevlana Müzesi",
+   "lat": 37.87055556,
+   "lng": 32.50472222,
+   "s": 1,
+   "d": 98
+  },
+  "osm_wd_m": 65
+ },
+ {
+  "id": 5130,
+  "n": "Kütahya Kossouth Evi Müzesi",
+  "il": "Kütahya",
+  "lat": 39.41657,
+  "lng": 29.9737,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5131,
+  "n": "Kütahya Müzesi",
+  "il": "Kütahya",
+  "lat": 39.44371,
+  "lng": 30.0038,
+  "stacked": [],
+  "osm": {
+   "id": "node/3775135688",
+   "name": "Kütahya Arkeoloji Müzesi",
+   "lat": 39.4170381,
+   "lng": 29.9760834,
+   "s": 1,
+   "d": 3803
+  },
+  "wd": {
+   "id": "Q20471303",
+   "name": "Kütahya Arkeoloji Müzesi",
+   "lat": 39.417222222,
+   "lng": 29.976111111,
+   "s": 1,
+   "d": 3786
+  },
+  "osm_wd_m": 21
+ },
+ {
+  "id": 5132,
+  "n": "Malatya Atatürk Anı Evi ve Etnoğrafya Müzesi",
+  "il": "Malatya",
+  "lat": 38.34844,
+  "lng": 38.32546,
+  "stacked": [],
+  "osm": {
+   "id": "way/1146112786",
+   "name": "Gaziantep Atatürk Anı Müzesi",
+   "lat": 37.0614935,
+   "lng": 37.3771856,
+   "s": 0.89,
+   "d": 165641
+  },
+  "wd": {
+   "id": "Q131744262",
+   "name": "Atatürk Anı Müzesi",
+   "lat": 37.061473464,
+   "lng": 37.377334495,
+   "s": 1,
+   "d": 165636
+  },
+  "osm_wd_m": 13
+ },
+ {
+  "id": 5133,
+  "n": "Malatya Müzesi",
+  "il": "Malatya",
+  "lat": 38.34291,
+  "lng": 38.32471,
+  "stacked": [],
+  "osm": {
+   "id": "way/729254849",
+   "name": "Malatya Müzesi",
+   "lat": 38.3428785,
+   "lng": 38.3247025,
+   "s": 1,
+   "d": 4
+  },
+  "wd": {
+   "id": "Q18410359",
+   "name": "Malatya Müzesi",
+   "lat": 38.34277778,
+   "lng": 38.32444444,
+   "s": 1,
+   "d": 27
+  },
+  "osm_wd_m": 25
+ },
+ {
+  "id": 5134,
+  "n": "Manisa Müzesi",
+  "il": "Manisa",
+  "lat": 38.61488,
+  "lng": 27.4008,
+  "stacked": [],
+  "osm": {
+   "id": "relation/18387490",
+   "name": "Manisa Müzesi",
+   "lat": 38.6148454,
+   "lng": 27.4010631,
+   "s": 1,
+   "d": 23
+  },
+  "wd": {
+   "id": "Q4785413",
+   "name": "Manisa Müzesi",
+   "lat": 38.614753923,
+   "lng": 27.40077771,
+   "s": 1,
+   "d": 14
+  },
+  "osm_wd_m": 27
+ },
+ {
+  "id": 5135,
+  "n": "Mardin Müzesi",
+  "il": "Mardin",
+  "lat": 37.31378,
+  "lng": 40.73463,
+  "stacked": [],
+  "osm": {
+   "id": "node/11980754538",
+   "name": "Mardin Müzesi",
+   "lat": 37.313782,
+   "lng": 40.7346344,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28136311",
+   "name": "Mardin Müzesi",
+   "lat": 37.3135,
+   "lng": 40.734805555,
+   "s": 1,
+   "d": 35
+  },
+  "osm_wd_m": 35
+ },
+ {
+  "id": 5136,
+  "n": "Mersin Anamur Müzesi",
+  "il": "Mersin",
+  "lat": 36.06989,
+  "lng": 32.8658,
+  "stacked": [],
+  "osm": {
+   "id": "way/1116878741",
+   "name": "Anamur Müzesi",
+   "lat": 36.0699011,
+   "lng": 32.8658006,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28220948",
+   "name": "Anamur Müzesi",
+   "lat": 36.07,
+   "lng": 32.865833333,
+   "s": 1,
+   "d": 13
+  },
+  "osm_wd_m": 11
+ },
+ {
+  "id": 5137,
+  "n": "Mersin Atatürk Evi Müzesi",
+  "il": "Mersin",
+  "lat": 36.79505,
+  "lng": 34.6266,
+  "stacked": [],
+  "osm": {
+   "id": "way/473703078",
+   "name": "Mersin Atatürk Evi",
+   "lat": 36.7950456,
+   "lng": 34.6266205,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q4812885",
+   "name": "Mersin Atatürk Evi",
+   "lat": 36.8063,
+   "lng": 34.6203,
+   "s": 1,
+   "d": 1371
+  },
+  "osm_wd_m": 1372
+ },
+ {
+  "id": 5138,
+  "n": "Mersin Müzesi",
+  "il": "Mersin",
+  "lat": 36.78134,
+  "lng": 34.60011,
+  "stacked": [],
+  "osm": {
+   "id": "way/830804707",
+   "name": "Mersin Arkeoloji Müzesi",
+   "lat": 36.7814697,
+   "lng": 34.6012681,
+   "s": 1,
+   "d": 104
+  },
+  "wd": {
+   "id": "Q60785782",
+   "name": "Mersin Arkeoloji Müzesi",
+   "lat": 36.781388888,
+   "lng": 34.601388888,
+   "s": 1,
+   "d": 114
+  },
+  "osm_wd_m": 14
+ },
+ {
+  "id": 5139,
+  "n": "Mersin Silifke Müzesi",
+  "il": "Mersin",
+  "lat": 36.37351,
+  "lng": 33.94239,
+  "stacked": [],
+  "osm": {
+   "id": "node/1926010966",
+   "name": "Silifke Müzesi",
+   "lat": 36.373513,
+   "lng": 33.9423927,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q637053",
+   "name": "Silifke Müzesi",
+   "lat": 36.37361111,
+   "lng": 33.94222222,
+   "s": 1,
+   "d": 19
+  },
+  "osm_wd_m": 19
+ },
+ {
+  "id": 5140,
+  "n": "Mersin Silifke Atatürk Evi ve Etnografya Müzesi",
+  "il": "Mersin",
+  "lat": 36.37694,
+  "lng": 33.92806,
+  "stacked": [],
+  "osm": {
+   "id": "way/1009147922",
+   "name": "Silifke Müzesi",
+   "lat": 36.3735839,
+   "lng": 33.9423623,
+   "s": 0.5,
+   "d": 1334
+  },
+  "wd": {
+   "id": "Q6028559",
+   "name": "Silifke Atatürk Evi",
+   "lat": 36.376944444,
+   "lng": 33.928055555,
+   "s": 1,
+   "d": 1
+  },
+  "osm_wd_m": 1334
+ },
+ {
+  "id": 5141,
+  "n": "Mersin Silifke Cennet Cehennem Obrukları",
+  "il": "Mersin",
+  "lat": 36.45378,
+  "lng": 34.1059,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q474939",
+   "name": "Cennet ve Cehennem",
+   "lat": 36.4525,
+   "lng": 34.105555555,
+   "s": 0.5,
+   "d": 146
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5142,
+  "n": "Mersin Silifke Narlıkuyu Mozaik Müzesi",
+  "il": "Mersin",
+  "lat": 36.44399,
+  "lng": 34.11349,
+  "stacked": [],
+  "osm": {
+   "id": "way/1005778353",
+   "name": "Narlıkuyu Mozaik Müzesi",
+   "lat": 36.4439865,
+   "lng": 34.11349,
+   "s": 0.67,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q25476390",
+   "name": "Narlıkuyu Mozaik Müzesi",
+   "lat": 36.44388889,
+   "lng": 34.11333333,
+   "s": 0.67,
+   "d": 18
+  },
+  "osm_wd_m": 18
+ },
+ {
+  "id": 5143,
+  "n": "Mersin Tarsus St.paul Anıt Müzesi",
+  "il": "Mersin",
+  "lat": 36.91411,
+  "lng": 34.89778,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5144,
+  "n": "Mersin Tarsus St.paul Kuyusu",
+  "il": "Mersin",
+  "lat": 36.91914,
+  "lng": 34.89347,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5145,
+  "n": "Muğla Bodrum Sualtı Arkeoloji Müzesi",
+  "il": "Muğla",
+  "lat": 37.0318,
+  "lng": 27.42958,
+  "stacked": [],
+  "osm": {
+   "id": "node/4955303815",
+   "name": "Bodrum Sualtı Arkeoloji Müzesi",
+   "lat": 37.0317966,
+   "lng": 27.429581,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q132682098",
+   "name": "Bodrum Sualtı Arkeoloji Müzesi",
+   "lat": 37.032239,
+   "lng": 27.428599,
+   "s": 1,
+   "d": 100
+  },
+  "osm_wd_m": 100
+ },
+ {
+  "id": 5146,
+  "n": "Muğla Bodrum Zeki Müren Sanat Müzesi",
+  "il": "Muğla",
+  "lat": 37.03026,
+  "lng": 27.43973,
+  "stacked": [],
+  "osm": {
+   "id": "node/4942649709",
+   "name": "Zeki Müren Sanat Müzesi",
+   "lat": 37.0302623,
+   "lng": 27.4397318,
+   "s": 0.67,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q19737976",
+   "name": "Zeki Müren Sanat Müzesi",
+   "lat": 37.0302582,
+   "lng": 27.4398289,
+   "s": 0.67,
+   "d": 9
+  },
+  "osm_wd_m": 9
+ },
+ {
+  "id": 5147,
+  "n": "Muğla Fethiye Müzesi",
+  "il": "Muğla",
+  "lat": 36.623,
+  "lng": 29.11699,
+  "stacked": [],
+  "osm": {
+   "id": "way/1051235983",
+   "name": "Fethiye Müzesi",
+   "lat": 36.6229977,
+   "lng": 29.117181,
+   "s": 1,
+   "d": 17
+  },
+  "wd": {
+   "id": "Q109520332",
+   "name": "Fethiye Müzesi",
+   "lat": 36.62323,
+   "lng": 29.1171131,
+   "s": 1,
+   "d": 28
+  },
+  "osm_wd_m": 27
+ },
+ {
+  "id": 5148,
+  "n": "Muğla Marmaris Müzesi",
+  "il": "Muğla",
+  "lat": 36.85063,
+  "lng": 28.2743,
+  "stacked": [],
+  "osm": {
+   "id": "node/6532291920",
+   "name": "Marmaris Müzesi",
+   "lat": 36.8506284,
+   "lng": 28.274299,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q109521301",
+   "name": "Marmaris Müzesi",
+   "lat": 36.8506622,
+   "lng": 28.274374,
+   "s": 1,
+   "d": 7
+  },
+  "osm_wd_m": 8
+ },
+ {
+  "id": 5149,
+  "n": "Muğla Milas Taş Eserler Müzesi",
+  "il": "Muğla",
+  "lat": 37.3167,
+  "lng": 27.7833,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5150,
+  "n": "Muğla Milas İassos Balık Pazarı Müzesi",
+  "il": "Muğla",
+  "lat": 37.28178,
+  "lng": 27.5828,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5151,
+  "n": "Muğla Müzesi",
+  "il": "Muğla",
+  "lat": 37.21742,
+  "lng": 28.36856,
+  "stacked": [],
+  "osm": {
+   "id": "relation/9685368",
+   "name": "Muğla Müzesi",
+   "lat": 37.2174073,
+   "lng": 28.3683932,
+   "s": 1,
+   "d": 15
+  },
+  "wd": {
+   "id": "Q6053676",
+   "name": "Muğla Müzesi",
+   "lat": 37.217222222,
+   "lng": 28.368055555,
+   "s": 1,
+   "d": 50
+  },
+  "osm_wd_m": 36
+ },
+ {
+  "id": 5152,
+  "n": "Muş Malazgirt Müzesi",
+  "il": "Muş",
+  "lat": 39.14472,
+  "lng": 42.53917,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5153,
+  "n": "Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi",
+  "il": "Nevşehir",
+  "lat": 38.94158,
+  "lng": 34.55972,
+  "stacked": [
+   "Nevşehir Hacıbektaş Müzesi"
+  ],
+  "osm": null,
+  "wd": {
+   "id": "Q109520382",
+   "name": "Hacıbektaş Arkeoloji ve Etnografya Müzesi",
+   "lat": 38.941734,
+   "lng": 34.559956,
+   "s": 1,
+   "d": 27
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5154,
+  "n": "Nevşehir Hacıbektaş Atatürk Evi Müzesi",
+  "il": "Nevşehir",
+  "lat": 38.94304,
+  "lng": 34.56035,
+  "stacked": [],
+  "osm": {
+   "id": "node/3188509274",
+   "name": "Atatürk Evi",
+   "lat": 38.943036,
+   "lng": 34.5603451,
+   "s": 0.5,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q109520387",
+   "name": "Hacıbektaş Atatürk Evi Müzesi",
+   "lat": 38.942855,
+   "lng": 34.560753,
+   "s": 1,
+   "d": 40
+  },
+  "osm_wd_m": 41
+ },
+ {
+  "id": 5155,
+  "n": "Nevşehir Hacıbektaş Müzesi",
+  "il": "Nevşehir",
+  "lat": 38.94158,
+  "lng": 34.55972,
+  "stacked": [
+   "Nevşehir Hacıbektaş Arkeoloji ve Etnografya Müzesi"
+  ],
+  "osm": null,
+  "wd": {
+   "id": "Q109520382",
+   "name": "Hacıbektaş Arkeoloji ve Etnografya Müzesi",
+   "lat": 38.941734,
+   "lng": 34.559956,
+   "s": 1,
+   "d": 27
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5156,
+  "n": "Nevşehir Müzesi",
+  "il": "Nevşehir",
+  "lat": 38.62788,
+  "lng": 34.72516,
+  "stacked": [],
+  "osm": {
+   "id": "way/233586090",
+   "name": "Nevşehir Müzesi",
+   "lat": 38.6278368,
+   "lng": 34.7251567,
+   "s": 1,
+   "d": 5
+  },
+  "wd": {
+   "id": "Q28221127",
+   "name": "Nevşehir Müzesi",
+   "lat": 38.628055555,
+   "lng": 34.725,
+   "s": 1,
+   "d": 24
+  },
+  "osm_wd_m": 28
+ },
+ {
+  "id": 5157,
+  "n": "Nevşehir Ürgüp Müzesi",
+  "il": "Nevşehir",
+  "lat": 38.63209,
+  "lng": 34.91283,
+  "stacked": [],
+  "osm": {
+   "id": "way/133728196",
+   "name": "Ürgüp Müzesi",
+   "lat": 38.632109,
+   "lng": 34.912833,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q109530966",
+   "name": "Ürgüp Müzesi",
+   "lat": 38.6321,
+   "lng": 34.9128,
+   "s": 1,
+   "d": 3
+  },
+  "osm_wd_m": 3
+ },
+ {
+  "id": 5158,
+  "n": "Ordu Müzesi",
+  "il": "Ordu",
+  "lat": 41.13072,
+  "lng": 37.28335,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q28221100",
+   "name": "Ordu Etnografya Müzesi",
+   "lat": 40.982777777,
+   "lng": 37.875277777,
+   "s": 1,
+   "d": 52287
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5159,
+  "n": "Osmaniye Müzesi",
+  "il": "Osmaniye",
+  "lat": 37.05466,
+  "lng": 36.22308,
+  "stacked": [],
+  "osm": {
+   "id": "way/328237690",
+   "name": "Osmaniye Müzesi",
+   "lat": 37.0546573,
+   "lng": 36.2230297,
+   "s": 1,
+   "d": 4
+  },
+  "wd": {
+   "id": "Q28221558",
+   "name": "Osmaniye Kent Müzesi",
+   "lat": 37.073055555,
+   "lng": 36.246944444,
+   "s": 0.81,
+   "d": 2944
+  },
+  "osm_wd_m": 2948
+ },
+ {
+  "id": 5160,
+  "n": "Rize Atatürk Evi Müzesi",
+  "il": "Rize",
+  "lat": 41.0234,
+  "lng": 40.53415,
+  "stacked": [
+   "Rize Müzesi"
+  ],
+  "osm": {
+   "id": "way/1223946040",
+   "name": "Rize Atatürk Evi Müzesi",
+   "lat": 41.0233935,
+   "lng": 40.5341521,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q28221174",
+   "name": "Rize Atatürk Evi Müzesi",
+   "lat": 41.023391,
+   "lng": 40.534171,
+   "s": 1,
+   "d": 2
+  },
+  "osm_wd_m": 2
+ },
+ {
+  "id": 5161,
+  "n": "Rize Müzesi",
+  "il": "Rize",
+  "lat": 41.0234,
+  "lng": 40.53415,
+  "stacked": [
+   "Rize Atatürk Evi Müzesi"
+  ],
+  "osm": {
+   "id": "way/1223946040",
+   "name": "Rize Atatürk Evi Müzesi",
+   "lat": 41.0233935,
+   "lng": 40.5341521,
+   "s": 0.81,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q61076441",
+   "name": "Rize Müzesi",
+   "lat": 41.024427,
+   "lng": 40.515874,
+   "s": 1,
+   "d": 1537
+  },
+  "osm_wd_m": 1538
+ },
+ {
+  "id": 5162,
+  "n": "Sakarya Müzesi",
+  "il": "Sakarya",
+  "lat": 40.77715,
+  "lng": 30.40234,
+  "stacked": [],
+  "osm": {
+   "id": "node/1864630237",
+   "name": "Sakarya Şehitleri Ve Zafer Anıtı Müzesi",
+   "lat": 39.5878406,
+   "lng": 32.1312848,
+   "s": 0.66,
+   "d": 197633
+  },
+  "wd": {
+   "id": "Q28136525",
+   "name": "Sakarya Müzesi",
+   "lat": 40.773888888,
+   "lng": 30.401666666,
+   "s": 1,
+   "d": 367
+  },
+  "osm_wd_m": 197436
+ },
+ {
+  "id": 5163,
+  "n": "Samsun Bafra Müzesi",
+  "il": "Samsun",
+  "lat": 40.93294,
+  "lng": 35.89929,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q56439966",
+   "name": "Bafra Arkeoloji ve Etnografya Müzesi",
+   "lat": 41.5669094,
+   "lng": 35.8972196,
+   "s": 1,
+   "d": 70494
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5164,
+  "n": "Samsun Gazi Müzesi",
+  "il": "Samsun",
+  "lat": 41.29016,
+  "lng": 36.33239,
+  "stacked": [],
+  "osm": {
+   "id": "way/497867612",
+   "name": "Gazi Müzesi",
+   "lat": 41.2901672,
+   "lng": 36.3323887,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q6099676",
+   "name": "Gazi Müzesi",
+   "lat": 41.290156,
+   "lng": 36.332333,
+   "s": 1,
+   "d": 5
+  },
+  "osm_wd_m": 5
+ },
+ {
+  "id": 5165,
+  "n": "Samsun Müzesi",
+  "il": "Samsun",
+  "lat": 41.30685,
+  "lng": 36.33428,
+  "stacked": [],
+  "osm": {
+   "id": "way/1340524257",
+   "name": "Samsun Müzesi",
+   "lat": 41.3068484,
+   "lng": 36.3342847,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q6042955",
+   "name": "Samsun Müzesi",
+   "lat": 41.289739,
+   "lng": 36.333823,
+   "s": 1,
+   "d": 1903
+  },
+  "osm_wd_m": 1903
+ },
+ {
+  "id": 5166,
+  "n": "Sinop Arslantorunlar Etnografya Müzesi",
+  "il": "Sinop",
+  "lat": 42.02644,
+  "lng": 35.15282,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5167,
+  "n": "Sinop Müzesi",
+  "il": "Sinop",
+  "lat": 42.02768,
+  "lng": 35.15149,
+  "stacked": [],
+  "osm": {
+   "id": "node/2179955797",
+   "name": "Sinop Müzesi",
+   "lat": 42.0276823,
+   "lng": 35.1514872,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q28219932",
+   "name": "Sinop Arkeoloji Müzesi",
+   "lat": 42.0275,
+   "lng": 35.151666666,
+   "s": 1,
+   "d": 25
+  },
+  "osm_wd_m": 25
+ },
+ {
+  "id": 5168,
+  "n": "Sinop Tarihi Cezaevi",
+  "il": "Sinop",
+  "lat": 42.02461,
+  "lng": 35.14243,
+  "stacked": [],
+  "osm": {
+   "id": "relation/11763662",
+   "name": "Tarihî Sinop Cezaevi",
+   "lat": 42.0246313,
+   "lng": 35.1430036,
+   "s": 1,
+   "d": 47
+  },
+  "wd": {
+   "id": "Q7524921",
+   "name": "Tarihî Sinop Cezaevi",
+   "lat": 42.02444444,
+   "lng": 35.14305556,
+   "s": 1,
+   "d": 55
+  },
+  "osm_wd_m": 21
+ },
+ {
+  "id": 5169,
+  "n": "Sivas Arkeoloji Müzesi",
+  "il": "Sivas",
+  "lat": 39.75543,
+  "lng": 37.01101,
+  "stacked": [],
+  "osm": {
+   "id": "way/443114316",
+   "name": "Sivas Arkeoloji Müzesi",
+   "lat": 39.755389,
+   "lng": 37.0110479,
+   "s": 1,
+   "d": 6
+  },
+  "wd": {
+   "id": "Q66371383",
+   "name": "Sivas Arkeoloji Müzesi",
+   "lat": 39.755389,
+   "lng": 37.011528,
+   "s": 1,
+   "d": 45
+  },
+  "osm_wd_m": 41
+ },
+ {
+  "id": 5170,
+  "n": "Atatürk ve Kongre Müzesi",
+  "il": "Sivas",
+  "lat": 39.75004,
+  "lng": 37.01405,
+  "stacked": [],
+  "osm": {
+   "id": "relation/19145891",
+   "name": "Kongre Müzesi",
+   "lat": 39.7496672,
+   "lng": 37.0137795,
+   "s": 0.5,
+   "d": 47
+  },
+  "wd": {
+   "id": "Q28221137",
+   "name": "Sivas Atatürk ve Kongre Müzesi",
+   "lat": 39.7496758,
+   "lng": 37.01371,
+   "s": 1,
+   "d": 50
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5171,
+  "n": "Sivas Aşık Veysel Müzesi",
+  "il": "Sivas",
+  "lat": 39.76506,
+  "lng": 37.0286,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q109518435",
+   "name": "Aşık Veysel Müzesi",
+   "lat": 39.461029653,
+   "lng": 36.165266509,
+   "s": 1,
+   "d": 81314
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5172,
+  "n": "Şanlıurfa E Mozaik Müzesi",
+  "il": "Şanlıurfa",
+  "lat": 37.15091,
+  "lng": 38.7825,
+  "stacked": [],
+  "osm": {
+   "id": "way/193118073",
+   "name": "Haleplibahçe Mozaik Müzesi",
+   "lat": 37.1509415,
+   "lng": 38.782495,
+   "s": 0.81,
+   "d": 4
+  },
+  "wd": {
+   "id": "Q28136210",
+   "name": "Şanlıurfa Arkeoloji ve Mozaik Müzesi",
+   "lat": 37.153611111,
+   "lng": 38.781666666,
+   "s": 1,
+   "d": 309
+  },
+  "osm_wd_m": 306
+ },
+ {
+  "id": 5173,
+  "n": "Şanlıurfa Haleplibahçe Müzesi",
+  "il": "Şanlıurfa",
+  "lat": 37.15371,
+  "lng": 38.78233,
+  "stacked": [],
+  "osm": {
+   "id": "way/193118073",
+   "name": "Haleplibahçe Mozaik Müzesi",
+   "lat": 37.1509415,
+   "lng": 38.782495,
+   "s": 0.81,
+   "d": 308
+  },
+  "wd": {
+   "id": "Q109520896",
+   "name": "Haleplibahçe Mozaik Müzesi",
+   "lat": 37.1510201,
+   "lng": 38.7829971,
+   "s": 0.81,
+   "d": 305
+  },
+  "osm_wd_m": 45
+ },
+ {
+  "id": 5174,
+  "n": "Tekirdağ Muratlı Atatürk Evi Müzesi",
+  "il": "Tekirdağ",
+  "lat": 41.17102,
+  "lng": 27.49929,
+  "stacked": [],
+  "osm": {
+   "id": "way/1183800508",
+   "name": "Atatürk Evi Müzesi",
+   "lat": 40.9717933,
+   "lng": 28.7142712,
+   "s": 0.5,
+   "d": 104231
+  },
+  "wd": {
+   "id": "Q132681936",
+   "name": "Muratlı Atatürk Evi – Etnografya Müzesi",
+   "lat": 41.1710014,
+   "lng": 27.4993,
+   "s": 1,
+   "d": 2
+  },
+  "osm_wd_m": 104230
+ },
+ {
+  "id": 5175,
+  "n": "Tekirdağ Müzesi",
+  "il": "Tekirdağ",
+  "lat": 40.97579,
+  "lng": 27.51266,
+  "stacked": [],
+  "osm": {
+   "id": "way/614306141",
+   "name": "Tekirdağ Arkeoloji ve Etnografya Müzesi",
+   "lat": 40.9758023,
+   "lng": 27.5126783,
+   "s": 1,
+   "d": 2
+  },
+  "wd": {
+   "id": "Q20988528",
+   "name": "Tekirdağ Arkeoloji ve Etnografya Müzesi",
+   "lat": 40.975555555,
+   "lng": 27.5125,
+   "s": 1,
+   "d": 29
+  },
+  "osm_wd_m": 31
+ },
+ {
+  "id": 5176,
+  "n": "Tunceli Müzesi",
+  "il": "Tunceli",
+  "lat": 39.10443,
+  "lng": 39.54715,
+  "stacked": [],
+  "osm": {
+   "id": "relation/6680755",
+   "name": "Tunceli Müzesi",
+   "lat": 39.1044248,
+   "lng": 39.5474878,
+   "s": 1,
+   "d": 29
+  },
+  "wd": {
+   "id": "Q109530766",
+   "name": "Tunceli Müzesi",
+   "lat": 39.104229,
+   "lng": 39.5478096,
+   "s": 1,
+   "d": 61
+  },
+  "osm_wd_m": 35
+ },
+ {
+  "id": 5177,
+  "n": "Tokat Atatürk Evi ve Etnografya Müzesi",
+  "il": "Tokat",
+  "lat": 40.30699,
+  "lng": 36.55924,
+  "stacked": [
+   "Tokat Müzesi"
+  ],
+  "osm": {
+   "id": "way/746061610",
+   "name": "Tokat Atatürk Evi Müzesi",
+   "lat": 40.3069837,
+   "lng": 36.5592414,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q109518471",
+   "name": "Tokat Atatürk Evi ve Etnografya Müzesi",
+   "lat": 40.306938,
+   "lng": 36.5593,
+   "s": 1,
+   "d": 8
+  },
+  "osm_wd_m": 7
+ },
+ {
+  "id": 5178,
+  "n": "Tokat Latifoğlu Konağı",
+  "il": "Tokat",
+  "lat": 40.31398,
+  "lng": 36.55244,
+  "stacked": [],
+  "osm": null,
+  "wd": {
+   "id": "Q132682015",
+   "name": "Tokat Latifoğlu Konağı Müze Ev",
+   "lat": 40.311948,
+   "lng": 36.55211,
+   "s": 0.89,
+   "d": 228
+  },
+  "osm_wd_m": null
+ },
+ {
+  "id": 5179,
+  "n": "Tokat Müzesi",
+  "il": "Tokat",
+  "lat": 40.30699,
+  "lng": 36.55924,
+  "stacked": [
+   "Tokat Atatürk Evi ve Etnografya Müzesi"
+  ],
+  "osm": {
+   "id": "way/746061610",
+   "name": "Tokat Atatürk Evi Müzesi",
+   "lat": 40.3069837,
+   "lng": 36.5592414,
+   "s": 0.81,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q118957850",
+   "name": "Tokat Kültür Evi",
+   "lat": 40.315532,
+   "lng": 36.548617,
+   "s": 1,
+   "d": 1309
+  },
+  "osm_wd_m": 1310
+ },
+ {
+  "id": 5180,
+  "n": "Uşak Atatürk ve Etnografya Müzesi",
+  "il": "Uşak",
+  "lat": 38.68389,
+  "lng": 29.40278,
+  "stacked": [],
+  "osm": {
+   "id": "node/4346936690",
+   "name": "Atatürk ve Etnografya Müzesi",
+   "lat": 37.7830105,
+   "lng": 29.0850584,
+   "s": 1,
+   "d": 103946
+  },
+  "wd": {
+   "id": "Q109518476",
+   "name": "Uşak Atatürk ve Etnografya Müzesi",
+   "lat": 38.6838112,
+   "lng": 29.4026546,
+   "s": 1,
+   "d": 14
+  },
+  "osm_wd_m": 103935
+ },
+ {
+  "id": 5181,
+  "n": "Uşak Müzesi",
+  "il": "Uşak",
+  "lat": 38.66514,
+  "lng": 29.40732,
+  "stacked": [],
+  "osm": {
+   "id": "way/1038716853",
+   "name": "Uşak Arkeoloji Müzesi",
+   "lat": 38.6651424,
+   "lng": 29.4073196,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q7905542",
+   "name": "Uşak Arkeoloji Müzesi",
+   "lat": 38.674223,
+   "lng": 29.403398,
+   "s": 1,
+   "d": 1066
+  },
+  "osm_wd_m": 1066
+ },
+ {
+  "id": 5182,
+  "n": "Van Akdamar Anıt Müzesi",
+  "il": "Van",
+  "lat": 38.50394,
+  "lng": 43.34349,
+  "stacked": [
+   "Van Müzesi"
+  ],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5183,
+  "n": "Van Müzesi",
+  "il": "Van",
+  "lat": 38.50394,
+  "lng": 43.34349,
+  "stacked": [
+   "Van Akdamar Anıt Müzesi"
+  ],
+  "osm": {
+   "id": "way/895580700",
+   "name": "Van Müzesi",
+   "lat": 38.5039385,
+   "lng": 43.3436517,
+   "s": 1,
+   "d": 14
+  },
+  "wd": {
+   "id": "Q4103428",
+   "name": "Van Müzesi",
+   "lat": 38.504722222,
+   "lng": 43.341111111,
+   "s": 1,
+   "d": 225
+  },
+  "osm_wd_m": 238
+ },
+ {
+  "id": 5184,
+  "n": "Yalova Atatürk ve Çocuk Müzesi",
+  "il": "Yalova",
+  "lat": 40.65808,
+  "lng": 29.24788,
+  "stacked": [],
+  "osm": {
+   "id": "way/407461628",
+   "name": "Yalova Atatürk ve Çocuk Müzesi",
+   "lat": 40.6580756,
+   "lng": 29.2478827,
+   "s": 1,
+   "d": 1
+  },
+  "wd": {
+   "id": "Q132682131",
+   "name": "Atatürk ve Çocuk Müzesi",
+   "lat": 40.658073414,
+   "lng": 29.247816906,
+   "s": 1,
+   "d": 5
+  },
+  "osm_wd_m": 6
+ },
+ {
+  "id": 5185,
+  "n": "Kdz. Ereğli Müzesi",
+  "il": "Zonguldak",
+  "lat": 41.28211,
+  "lng": 31.41665,
+  "stacked": [],
+  "osm": null,
+  "wd": null,
+  "osm_wd_m": null
+ },
+ {
+  "id": 5186,
+  "n": "Maden Müzesi",
+  "il": "Zonguldak",
+  "lat": 41.44737,
+  "lng": 31.81471,
+  "stacked": [],
+  "osm": {
+   "id": "way/1303447544",
+   "name": "Zonguldak Maden Müzesi",
+   "lat": 41.4473675,
+   "lng": 31.814707,
+   "s": 1,
+   "d": 0
+  },
+  "wd": {
+   "id": "Q118958363",
+   "name": "Zonguldak Maden Müzesi",
+   "lat": 41.447444413,
+   "lng": 31.814599124,
+   "s": 1,
+   "d": 12
+  },
+  "osm_wd_m": 12
+ }
+]
