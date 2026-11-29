@@ -305,7 +305,7 @@ const doEV = process.env.EV === '1' || !prevEv;
 if (!doEV) console.log('Şarj/otopark verisi bu çalıştırmada yenilenmiyor (haftalık).');
 else try {
   const ALL = BASE.concat(FINAL).map(s => [s.id, s.lat, s.lng]);
-  const st = await overpass('[out:json][timeout:110];area["ISO3166-1"="TR"][admin_level=2]->.tr;nwr["amenity"="charging_station"](area.tr);out center tags;');
+  const st = await overpass('[out:json][timeout:110];nwr["amenity"="charging_station"](35.7,25.5,42.2,44.9);out center tags;');
   const SC = { type2: 't2', type2_combo: 'c2', chademo: 'ch', type1: 't1', type1_combo: 'c1', type2_cable: 't2k', schuko: 'sc', tesla_supercharger: 'ts' };
   const nrm = s => String(s || '').toLocaleLowerCase('tr').replace(/[^a-z0-9çğıöşü]/g, '');
   let rows = st.elements.map(e => {
@@ -320,9 +320,9 @@ else try {
   const merged = [];
   for (const r of rows) { const key = nrm(r.op || r.name); const m = merged.find(o => hav([o.la, o.lo], [r.la, r.lo]) < 40 && nrm(o.op || o.name) === key); if (m) { m.cap += r.cap; if (!m.sk) m.sk = r.sk; if (!m.name) m.name = r.name; continue; } merged.push({ ...r }); }
   const park = {};
-  for (let i = 0; i < ALL.length; i += 120) {
-    const chunk = ALL.slice(i, i + 120);
-    const pj = await overpass('[out:json][timeout:110];(' + chunk.map(([, la, lo]) => `nwr["amenity"="parking"](around:500,${la},${lo});`).join('') + ');out center tags;');
+  for (let i = 0; i < ALL.length; i += 60) {
+    const chunk = ALL.slice(i, i + 60);
+    const pj = await overpass('[out:json][timeout:90];(' + chunk.map(([, la, lo]) => `nwr["amenity"="parking"](around:500,${la},${lo});`).join('') + ');out center tags;');
     const pk = pj.elements.map(e => ({ la: e.lat ?? e.center?.lat, lo: e.lon ?? e.center?.lon, t: e.tags || {} })).filter(p => p.la != null && p.t.access !== 'private');
     for (const [id, la, lo] of chunk) {
       const near = pk.map(p => ({ p, d: hav([la, lo], [p.la, p.lo]) })).filter(x => x.d <= 500).sort((a, b) => a.d - b.d);
