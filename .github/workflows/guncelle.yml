@@ -1,7 +1,7 @@
 name: Veriyi güncelle
 
 # Her gün: Bakanlık ücret/durum listesi ve Vikipedi antik kent listesi.
-# Pazartesi (ve elle çalıştırınca): OpenStreetMap şarj istasyonu ve otopark verisi de.
+# Pazartesi ve elle çalıştırınca: OpenStreetMap şarj istasyonu ve otopark verisi de (en fazla 15 dk).
 on:
   schedule:
     - cron: "41 2 * * *"
@@ -28,7 +28,7 @@ jobs:
           node-version: 22
       - name: Veriyi derle
         run: |
-          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ]; then export EV=1; fi
+          if { [ "$(date -u +%u)" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; } || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then export EV=1; fi
           node scripts/build.mjs
       - name: Değişiklikleri işle
         run: |

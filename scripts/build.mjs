@@ -309,12 +309,14 @@ const readJSON = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } c
 const prevSites = readJSON(`${DIST}/sites.json`), prevEv = readJSON(`${DIST}/ev.json`), prevVer = readJSON(`${DIST}/version.json`) || {};
 if (!FINAL) FINAL = prevSites ? prevSites.ek : [];
 const MIRRORS = ['https://overpass-api.de/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
-async function overpass(q) {
+const EV_DEADLINE = Date.now() + 15 * 60 * 1000; /* Overpass için en fazla 15 dakika */
+async function overpass(q, rounds = 2) {
   let last;
-  for (let round = 0; round < 2; round++) {
+  for (let round = 0; round < rounds; round++) {
     for (const m of MIRRORS) {
+      if (Date.now() > EV_DEADLINE) throw new Error('Overpass süre sınırı doldu');
       try {
-        const r = await fetch(m, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(120000) });
+        const r = await fetch(m, { method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(90000) });
         if (r.ok) { const j = await r.json(); if (j.elements) return j; }
         last = m + ' HTTP ' + r.status;
       } catch (e) { last = m + ' ' + e.message; }
@@ -346,7 +348,9 @@ else try {
   const park = {};
   for (let i = 0; i < ALL.length; i += 60) {
     const chunk = ALL.slice(i, i + 60);
-    const pj = await overpass('[out:json][timeout:90];(' + chunk.map(([, la, lo]) => `nwr["amenity"="parking"](around:500,${la},${lo});`).join('') + ');out center tags;');
+    let pj;
+    try { pj = await overpass('[out:json][timeout:80];(' + chunk.map(([, la, lo]) => `nwr["amenity"="parking"](around:500,${la},${lo});`).join('') + ');out center tags;', 1); }
+    catch (e) { console.warn('Otopark parçası atlandı, eski veri korunuyor:', e.message); for (const [id] of chunk) if (prevEv && prevEv.p && prevEv.p[id]) park[id] = prevEv.p[id]; continue; }
     const pk = pj.elements.map(e => ({ la: e.lat ?? e.center?.lat, lo: e.lon ?? e.center?.lon, t: e.tags || {} })).filter(p => p.la != null && p.t.access !== 'private');
     for (const [id, la, lo] of chunk) {
       const near = pk.map(p => ({ p, d: hav([la, lo], [p.la, p.lo]) })).filter(x => x.d <= 500).sort((a, b) => a.d - b.d);
