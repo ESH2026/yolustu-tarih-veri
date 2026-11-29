@@ -12,7 +12,7 @@
 | `veri/bakanlik.json` | Bakanlık listesinin ana kaydı (Google yer kimliği, elle eklenen notlar). |
 | `DEGISIKLIKLER.md` | Her güncellemede neyin değiştiği. |
 
-Yer alanları: `id`, `n` ad, `il`, `ilce`, `lat`, `lng`, `c` tür (`antik`, `kaya`, `kale`, `hoyuk`, `diger`), `u` giriş (`MüzeKart` / `Ücretsiz`; Vikipedi kaynaklılarda boş), `k` not (kapalı, konum yaklaşık vb.), `w` İngilizce Vikipedi maddesi, `tw` Türkçe Vikipedi maddesi, `q` Vikiveri kimliği, `pid` Google yer kimliği, `src: "w"` Vikipedi kaynaklı.
+Yer alanları: `id`, `n` ad, `il`, `ilce`, `lat`, `lng`, `c` tür (`antik`, `kaya`, `kale`, `hoyuk`, `diger`), `u` giriş (`MüzeKart` / `Ücretsiz`; Vikipedi kaynaklılarda boş), `k` not (kapalı, konum yaklaşık vb.), `w` İngilizce Vikipedi maddesi, `tw` Türkçe Vikipedi maddesi, `q` Vikiveri kimliği, `pid` Google yer kimliği, `src: "w"` Vikipedi kaynaklı, `img` Wikimedia Commons görselinin yolu (küçük resim: `https://upload.wikimedia.org/wikipedia/commons/thumb/<img>/250px-<dosya adı>`; yazar ve lisans Commons sayfasında).
 
 ## Güncelleme
 
@@ -22,5 +22,6 @@ Yer alanları: `id`, `n` ad, `il`, `ilce`, `lat`, `lng`, `c` tür (`antik`, `kay
 
 - Bakanlık listesi: T.C. Kültür ve Turizm Bakanlığı, DÖSİMM.
 - Antik kent listesi ve koordinatlar: Vikipedi (CC BY-SA 4.0) ve Vikiveri (CC0).
+- Görseller: Wikimedia Commons; her görselin yazarı ve lisansı kendi Commons sayfasındadır (uygulamada yer ayrıntısında gösterilir).
 - Şarj istasyonları ve otoparklar: © OpenStreetMap katkıcıları, [ODbL 1.0](https://www.openstreetmap.org/copyright). `dist/ev.json` ODbL ile paylaşılır.
 - Konumlar yer yer yaklaşıktır; gitmeden önce Google Haritalar'da kontrol edin.
