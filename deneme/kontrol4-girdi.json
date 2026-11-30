@@ -1,0 +1,1044 @@
+[
+{
+"id": 8533,
+"n": "Ertuğrul Gazi Türbesi",
+"il": "Bilecik",
+"q": [
+"Ertuğrul Gazi Türbesi"
+],
+"eski": [
+40.01583,
+30.18111
+],
+"yeni": [
+40.01583,
+30.18111
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8534,
+"n": "Bozcaada Kalesi",
+"il": "Çanakkale",
+"q": [
+"Bozcaada Kalesi"
+],
+"eski": [
+39.83694,
+26.07194
+],
+"yeni": [
+39.83694,
+26.07194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8535,
+"n": "Çanakkale Şehitler Abidesi ve Tarihi Yarımada",
+"il": "Çanakkale",
+"q": [
+"Çanakkale Şehitler Abidesi ve Tarihi Yarımada",
+"Çanakkale Şehitler Abidesi",
+"Yarımada"
+],
+"eski": [
+40.05028,
+26.21806
+],
+"yeni": [
+40.05083,
+26.21861
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8536,
+"n": "Sokullu Mehmet Paşa Külliyesi",
+"il": "Kırklareli",
+"q": [
+"Sokullu Mehmet Paşa Külliyesi"
+],
+"eski": [
+41.40556,
+27.35694
+],
+"yeni": [
+41.40556,
+27.35694
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8537,
+"n": "Taraklı Tarihi Evleri ve Yunus Paşa Camii",
+"il": "Sakarya",
+"q": [
+"Taraklı Tarihi Evleri ve Yunus Paşa Camii",
+"Taraklı Tarihi Evleri",
+"Yunus Paşa Camii"
+],
+"eski": [
+40.3975,
+30.49306
+],
+"yeni": [
+40.3975,
+30.49306
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8538,
+"n": "Rakoczi Müzesi",
+"il": "Tekirdağ",
+"q": [
+"Rakoczi Müzesi"
+],
+"eski": [
+40.97639,
+27.51278
+],
+"yeni": [
+40.97639,
+27.51278
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8539,
+"n": "Rüstem Paşa Camii",
+"il": "Tekirdağ",
+"q": [
+"Rüstem Paşa Camii"
+],
+"eski": [
+40.97806,
+27.515
+],
+"yeni": [
+40.97806,
+27.515
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8540,
+"n": "Yürüyen Köşk",
+"il": "Yalova",
+"q": [
+"Yürüyen Köşk"
+],
+"eski": [
+40.66306,
+29.28694
+],
+"yeni": [
+40.66318,
+29.28698
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8541,
+"n": "Afyon Ulu Camii",
+"il": "Afyonkarahisar",
+"q": [
+"Afyon Ulu Camii"
+],
+"eski": [
+38.75556,
+30.53056
+],
+"yeni": [
+38.75556,
+30.53056
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8542,
+"n": "Frig Vadisi ve Ayazini Kaya Yerleşimi",
+"il": "Afyonkarahisar",
+"q": [
+"Frig Vadisi ve Ayazini Kaya Yerleşimi",
+"Frig Vadisi",
+"Ayazini Kaya Yerleşimi"
+],
+"eski": [
+39.04889,
+30.48306
+],
+"yeni": [
+39.04885,
+30.48315
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8543,
+"n": "Eski Doğanbey Köyü (Domatia)",
+"il": "Aydın",
+"q": [
+"Eski Doğanbey Köyü",
+"Domatia"
+],
+"eski": [
+37.65139,
+27.14361
+],
+"yeni": [
+37.65139,
+27.14361
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8544,
+"n": "Öküz Mehmet Paşa Kervansarayı",
+"il": "Aydın",
+"q": [
+"Öküz Mehmet Paşa Kervansarayı"
+],
+"eski": [
+37.86111,
+27.25722
+],
+"yeni": [
+37.86111,
+27.25722
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8545,
+"n": "Colossae Antik Kenti",
+"il": "Denizli",
+"q": [
+"Colossae Antik Kenti"
+],
+"eski": [
+37.78694,
+29.26194
+],
+"yeni": [
+37.78694,
+29.26194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8546,
+"n": "Hanabat Kervansarayı (Çardak Han)",
+"il": "Denizli",
+"q": [
+"Hanabat Kervansarayı",
+"Çardak Han"
+],
+"eski": [
+37.82361,
+29.66694
+],
+"yeni": [
+37.82361,
+29.66694
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8547,
+"n": "Birgi Tarihi Köyü ve Aydınoğlu Mehmet Bey Camii",
+"il": "İzmir",
+"q": [
+"Birgi Tarihi Köyü ve Aydınoğlu Mehmet Bey Camii",
+"Birgi Tarihi Köyü",
+"Aydınoğlu Mehmet Bey Camii"
+],
+"eski": [
+38.25639,
+28.065
+],
+"yeni": [
+38.25639,
+28.065
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8548,
+"n": "Tarihi Kula Evleri ve Yunus Emre Türbesi",
+"il": "Manisa",
+"q": [
+"Kula Evleri ve Yunus Emre Türbesi",
+"Kula Evleri",
+"Yunus Emre Türbesi"
+],
+"eski": [
+38.54583,
+28.64722
+],
+"yeni": [
+38.54583,
+28.64722
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8549,
+"n": "Clandras Köprüsü",
+"il": "Uşak",
+"q": [
+"Clandras Köprüsü"
+],
+"eski": [
+38.43167,
+29.40361
+],
+"yeni": [
+38.43167,
+29.40361
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8550,
+"n": "Yivli Minare Camii ve Külliyesi",
+"il": "Antalya",
+"q": [
+"Yivli Minare Camii ve Külliyesi",
+"Yivli Minare Camii",
+"Külliyesi"
+],
+"eski": [
+36.88639,
+30.70444
+],
+"yeni": [
+36.88639,
+30.70444
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8551,
+"n": "Susuz Han Kervansarayı",
+"il": "Burdur",
+"q": [
+"Susuz Han Kervansarayı"
+],
+"eski": [
+37.3925,
+30.58556
+],
+"yeni": [
+37.3925,
+30.58556
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8552,
+"n": "St. Pierre Anıt Müzesi (Sen Piyer Kilisesi)",
+"il": "Hatay",
+"q": [
+"St. Pierre Anıt Müzesi",
+"Sen Piyer Kilisesi"
+],
+"eski": [
+36.20917,
+36.17806
+],
+"yeni": [
+36.20917,
+36.17806
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8553,
+"n": "Haruniye Kalesi",
+"il": "Osmaniye",
+"q": [
+"Haruniye Kalesi"
+],
+"eski": [
+37.28972,
+36.48056
+],
+"yeni": [
+37.2725,
+36.49444
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8554,
+"n": "Sultanhanı Kervansarayı",
+"il": "Aksaray",
+"q": [
+"Sultanhanı Kervansarayı"
+],
+"eski": [
+38.2475,
+33.5475
+],
+"yeni": [
+38.2475,
+33.5475
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8555,
+"n": "Hamamönü Tarihi Evleri ve Karacabey Hamamı",
+"il": "Ankara",
+"q": [
+"Hamamönü Tarihi Evleri ve Karacabey Hamamı",
+"Hamamönü Tarihi Evleri",
+"Karacabey Hamamı"
+],
+"eski": [
+39.93222,
+32.86611
+],
+"yeni": [
+39.93222,
+32.86611
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8556,
+"n": "Taş Mescit (Cemaleddin Ferruh Darüşşifası)",
+"il": "Çankırı",
+"q": [
+"Taş Mescit",
+"Cemaleddin Ferruh Darüşşifası"
+],
+"eski": [
+40.60278,
+33.61528
+],
+"yeni": [
+40.60278,
+33.61528
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8557,
+"n": "Çankırı Tuz Mağarası (Hitit Kaya Tuzu Galerisi)",
+"il": "Çankırı",
+"q": [
+"Çankırı Tuz Mağarası",
+"Hitit Kaya Tuzu Galerisi"
+],
+"eski": [
+40.55611,
+33.76694
+],
+"yeni": [
+40.55611,
+33.76694
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8558,
+"n": "Odunpazarı Tarihi Evleri ve Kurşunlu Külliyesi",
+"il": "Eskişehir",
+"q": [
+"Odunpazarı Tarihi Evleri ve Kurşunlu Külliyesi",
+"Odunpazarı Tarihi Evleri",
+"Kurşunlu Külliyesi"
+],
+"eski": [
+39.76417,
+30.525
+],
+"yeni": [
+39.76417,
+30.525
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8560,
+"n": "Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)",
+"il": "Kayseri",
+"q": [
+"Gevher Nesibe Şifahanesi",
+"Selçuklu Uygarlığı Müzesi"
+],
+"eski": [
+38.72444,
+35.48528
+],
+"yeni": [
+38.72445,
+35.48535
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8561,
+"n": "Hunat Hatun Külliyesi ve Kayseri Kalesi",
+"il": "Kayseri",
+"q": [
+"Hunat Hatun Külliyesi ve Kayseri Kalesi",
+"Hunat Hatun Külliyesi",
+"Kayseri Kalesi"
+],
+"eski": [
+38.72111,
+35.49028
+],
+"yeni": [
+38.72111,
+35.49028
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8562,
+"n": "Çeşnigir Köprüsü",
+"il": "Kırıkkale",
+"q": [
+"Çeşnigir Köprüsü"
+],
+"eski": [
+39.58806,
+33.43806
+],
+"yeni": [
+39.58806,
+33.43806
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8563,
+"n": "Alaeddin Camii ve Niğde Kalesi",
+"il": "Niğde",
+"q": [
+"Alaeddin Camii ve Niğde Kalesi",
+"Alaeddin Camii",
+"Niğde Kalesi"
+],
+"eski": [
+37.96806,
+34.67806
+],
+"yeni": [
+37.96806,
+34.67806
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8564,
+"n": "II. Bayezid Külliyesi (Amasya)",
+"il": "Amasya",
+"q": [
+"II. Bayezid Külliyesi"
+],
+"eski": [
+40.65028,
+35.82667
+],
+"yeni": [
+40.65028,
+35.82667
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8565,
+"n": "Tibeti Kilisesi",
+"il": "Artvin",
+"q": [
+"Tibeti Kilisesi"
+],
+"eski": [
+41.21639,
+42.34556
+],
+"yeni": [
+41.21639,
+42.34556
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8566,
+"n": "İşhan Kilisesi (İşhan Manastırı)",
+"il": "Artvin",
+"q": [
+"İşhan Kilisesi",
+"İşhan Manastırı"
+],
+"eski": [
+40.78194,
+41.67806
+],
+"yeni": [
+40.78528,
+41.67861
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8567,
+"n": "Göynük Tarihi Evleri, Zafer Kulesi ve Akşemseddin Türbesi",
+"il": "Bolu",
+"q": [
+"Göynük Tarihi Evleri, Zafer Kulesi ve Akşemseddin Türbesi",
+"Göynük Tarihi Evleri",
+"Zafer Kulesi",
+"Akşemseddin Türbesi"
+],
+"eski": [
+40.39944,
+30.78694
+],
+"yeni": [
+40.39944,
+30.78694
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8568,
+"n": "Ceneviz Kalesi (Akçakoca)",
+"il": "Düzce",
+"q": [
+"Ceneviz Kalesi",
+"Akçakoca"
+],
+"eski": [
+41.08472,
+31.09306
+],
+"yeni": [
+41.08472,
+31.09306
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8569,
+"n": "Prusias ad Hypium Antik Kenti (Konuralp Antik Tiyatro)",
+"il": "Düzce",
+"q": [
+"Prusias ad Hypium Antik Kenti",
+"Konuralp Antik Tiyatro"
+],
+"eski": [
+40.90528,
+31.14806
+],
+"yeni": [
+40.90528,
+31.14806
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8570,
+"n": "Meryem Ana Manastırı (Şebinkarahisar)",
+"il": "Giresun",
+"q": [
+"Meryem Ana Manastırı",
+"Şebinkarahisar"
+],
+"eski": [
+40.25806,
+38.43194
+],
+"yeni": [
+40.25833,
+38.43167
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8571,
+"n": "Safranbolu Tarihi Çarşısı, Cinci Han ve Hıdırlık Tepesi",
+"il": "Karabük",
+"q": [
+"Safranbolu Tarihi Çarşısı, Cinci Han ve Hıdırlık Tepesi",
+"Safranbolu Tarihi Çarşısı",
+"Cinci Han",
+"Hıdırlık Tepesi"
+],
+"eski": [
+41.24583,
+32.69361
+],
+"yeni": [
+41.24583,
+32.69361
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8572,
+"n": "İncekaya Su Kemeri",
+"il": "Karabük",
+"q": [
+"İncekaya Su Kemeri"
+],
+"eski": [
+41.2775,
+32.68194
+],
+"yeni": [
+41.2775,
+32.68194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8573,
+"n": "Ünye Kalesi",
+"il": "Ordu",
+"q": [
+"Ünye Kalesi"
+],
+"eski": [
+41.10194,
+37.24306
+],
+"yeni": [
+41.10194,
+37.24306
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8574,
+"n": "Şenyuva (Çinçiva) Tarihi Taş Kemer Köprüsü",
+"il": "Rize",
+"q": [
+"Şenyuva Tarihi Taş Kemer Köprüsü",
+"Çinçiva"
+],
+"eski": [
+40.99472,
+40.96194
+],
+"yeni": [
+40.99472,
+40.96194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8575,
+"n": "Gökmedrese (Pervane Darüşşifası) ve Taşhan",
+"il": "Tokat",
+"q": [
+"Gökmedrese ve Taşhan",
+"Pervane Darüşşifası",
+"Gökmedrese",
+"Taşhan"
+],
+"eski": [
+40.31694,
+36.55194
+],
+"yeni": [
+40.31694,
+36.55194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8576,
+"n": "Atatürk Köşkü (Soğuksu)",
+"il": "Trabzon",
+"q": [
+"Atatürk Köşkü",
+"Soğuksu"
+],
+"eski": [
+40.98694,
+39.69472
+],
+"yeni": [
+40.98694,
+39.69472
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8577,
+"n": "Ahmed-i Hani Türbesi ve Urartu Kalesi",
+"il": "Ağrı",
+"q": [
+"Ahmed-i Hani Türbesi ve Urartu Kalesi",
+"Ahmed-i Hani Türbesi",
+"Urartu Kalesi"
+],
+"eski": [
+39.52194,
+44.1325
+],
+"yeni": [
+39.52194,
+44.1325
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8578,
+"n": "Şeytan Kalesi",
+"il": "Ardahan",
+"q": [
+"Şeytan Kalesi"
+],
+"eski": [
+41.15361,
+43.15194
+],
+"yeni": [
+41.15361,
+43.15194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8579,
+"n": "Zağ Mağaraları",
+"il": "Bingöl",
+"q": [
+"Zağ Mağaraları"
+],
+"eski": [
+38.89556,
+40.95806
+],
+"yeni": [
+38.89861,
+40.96194
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8580,
+"n": "Ahlat Selçuklu Meydan Mezarlığı",
+"il": "Bitlis",
+"q": [
+"Ahlat Selçuklu Meydan Mezarlığı"
+],
+"eski": [
+38.75806,
+42.49556
+],
+"yeni": [
+38.75806,
+42.49556
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8581,
+"n": "Öşvank Kilisesi (Öşkvank Manastırı)",
+"il": "Erzurum",
+"q": [
+"Öşvank Kilisesi",
+"Öşkvank Manastırı"
+],
+"eski": [
+40.61528,
+41.54694
+],
+"yeni": [
+40.61528,
+41.54694
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8582,
+"n": "Meydan Medresesi",
+"il": "Hakkari",
+"q": [
+"Meydan Medresesi"
+],
+"eski": [
+37.57361,
+43.73694
+],
+"yeni": [
+37.57639,
+43.73972
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8583,
+"n": "Koç Başlı Mezar Taşları Açık Hava Müzesi",
+"il": "Iğdır",
+"q": [
+"Koç Başlı Mezar Taşları Açık Hava Müzesi"
+],
+"eski": [
+39.97694,
+44.17806
+],
+"yeni": [
+39.97694,
+44.17806
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8584,
+"n": "Tuzluca Tuz Mağaraları",
+"il": "Iğdır",
+"q": [
+"Tuzluca Tuz Mağaraları"
+],
+"eski": [
+40.04306,
+43.65194
+],
+"yeni": [
+40.04583,
+43.65528
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8585,
+"n": "Fethiye Camii (Aleksandr Nevski Katedrali) ve Taş Köprü",
+"il": "Kars",
+"q": [
+"Fethiye Camii ve Taş Köprü",
+"Aleksandr Nevski Katedrali",
+"Fethiye Camii",
+"Taş Köprü"
+],
+"eski": [
+40.60694,
+43.09361
+],
+"yeni": [
+40.60694,
+43.09361
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8586,
+"n": "Murat Köprüsü (Tarihi Murat Köprüsü)",
+"il": "Muş",
+"q": [
+"Murat Köprüsü"
+],
+"eski": [
+38.80306,
+41.48806
+],
+"yeni": [
+38.80306,
+41.48806
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8587,
+"n": "Hüsrev Paşa Camii ve Kaya Çelebi Camii",
+"il": "Van",
+"q": [
+"Hüsrev Paşa Camii ve Kaya Çelebi Camii",
+"Hüsrev Paşa Camii",
+"Kaya Çelebi Camii"
+],
+"eski": [
+38.50194,
+43.34194
+],
+"yeni": [
+38.50194,
+43.34194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8589,
+"n": "Diyarbakır Surları, Hevsel Bahçeleri ve On Gözlü Köprü",
+"il": "Diyarbakır",
+"q": [
+"Diyarbakır Surları, Hevsel Bahçeleri ve On Gözlü Köprü",
+"Diyarbakır Surları",
+"Hevsel Bahçeleri",
+"On Gözlü Köprü"
+],
+"eski": [
+37.88722,
+40.22806
+],
+"yeni": [
+37.88722,
+40.22806
+],
+"kontrol": "Yanlış"
+},
+{
+"id": 8590,
+"n": "Tarihi Bakırcılar Çarşısı ve Bey Mahallesi",
+"il": "Gaziantep",
+"q": [
+"Bakırcılar Çarşısı ve Bey Mahallesi",
+"Bakırcılar Çarşısı",
+"Bey Mahallesi"
+],
+"eski": [
+37.06306,
+37.38194
+],
+"yeni": [
+37.06306,
+37.38194
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8591,
+"n": "Deyrulzafaran Manastırı",
+"il": "Mardin",
+"q": [
+"Deyrulzafaran Manastırı"
+],
+"eski": [
+37.3125,
+40.79361
+],
+"yeni": [
+37.3125,
+40.79361
+],
+"kontrol": "Doğru"
+},
+{
+"id": 8592,
+"n": "Zinciriye Medresesi ve Kasımiye Medresesi",
+"il": "Mardin",
+"q": [
+"Zinciriye Medresesi ve Kasımiye Medresesi",
+"Zinciriye Medresesi",
+"Kasımiye Medresesi"
+],
+"eski": [
+37.31361,
+40.73528
+],
+"yeni": [
+37.31361,
+40.73528
+],
+"kontrol": "Doğru"
+}
+]
