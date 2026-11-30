@@ -587,5 +587,6 @@
 {"id":8590,"n":"Tarihi Bakırcılar Çarşısı ve Bey Mahallesi","il":"Gaziantep","ilce":"Şahinbey","lat":37.06225,"lng":37.386421,"c":"ek","src":"dog","wt":"Bey Mahallesi, Şahinbey","kk":"Konum OpenStreetMap (tourism/attraction) noktasına taşındı (eski noktadan 408 m)"},
 {"id":8591,"n":"Deyrulzafaran Manastırı","il":"Mardin","ilce":"Artuklu","lat":37.299443,"lng":40.792831,"c":"ek","src":"dog","q":"Q1776325","w":"Mor Hananyo Monastery","wt":"Deyrüzzaferân Manastırı","kk":"Konum OpenStreetMap (amenity/place_of_worship) noktasına taşındı (eski noktadan 1454 m)"},
 {"id":8592,"n":"Zinciriye Medresesi ve Kasımiye Medresesi","il":"Mardin","ilce":"Artuklu","lat":37.31423,"lng":40.739883,"c":"ek","src":"dog","q":"Q97321202","wt":"Zinciriye Medresesi","kk":"Konum OpenStreetMap (building/yes) noktasına taşındı (eski noktadan 413 m)"},
-{"id":8593,"n":"Karaca Mağarası","il":"Gümüşhane","ilce":"Torul","lat":40.545,"lng":39.40306,"c":"ek","src":"dog","q":"Q4810702","wt":"Karaca Mağarası","kk":"Konum doğrulandı: OSM mağara girişi 80 m, Wikidata 92 m"}
+{"id":8593,"n":"Karaca Mağarası","il":"Gümüşhane","ilce":"Torul","lat":40.545,"lng":39.40306,"c":"ek","src":"dog","q":"Q4810702","wt":"Karaca Mağarası","kk":"Konum doğrulandı: OSM mağara girişi 80 m, Wikidata 92 m"},
+{"id":8594,"n":"Alikinos Kilisesi (Kromni Vadisi)","il":"Gümüşhane","ilce":"Merkez","lat":40.557864,"lng":39.593602,"c":"ek","src":"dog","q":"Q131526538","kk":"Konum Wikidata Q131526538; OSM Düzlüce mahallesi 142 m (kullanıcının verdiği adresle uyumlu)"}
 ]
