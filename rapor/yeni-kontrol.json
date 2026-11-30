@@ -1,0 +1,3770 @@
+[
+ {
+  "il": "Balıkesir",
+  "ilce": "Altıeylül",
+  "n": "Zağnos Paşa Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.64892,
+  "lng": 27.88194,
+  "wiki": "Zağnos Paşa Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Zağnos_Paşa_Camii",
+  "not_": "1461 yapımı külliye",
+  "title": "Zağnos Paşa Camii",
+  "wd": {
+   "q": "Q6043606",
+   "d": 193,
+   "lat": 39.64861111,
+   "lng": 27.87972222,
+   "en": "Zagan Pasha Mosque"
+  },
+  "osm": null,
+  "revIl": "Balıkesir",
+  "revIlce": "Karesi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5031,
+    "n": "Balıkesir Kuva-Yi Milliye Müzesi",
+    "d": 398
+   }
+  ]
+ },
+ {
+  "il": "Balıkesir",
+  "ilce": "Ayvalık",
+  "n": "Şeytan Sofrası ve Taksiyarhis Kilisesi Çevresi",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.31985,
+  "lng": 26.69512,
+  "wiki": "Ayvalık",
+  "wl": "https://tr.wikipedia.org/wiki/Ayvalık",
+  "not_": "Tarihi Rum mimarisi",
+  "title": "Ayvalık",
+  "wd": {
+   "q": "Q793383",
+   "d": 549,
+   "lat": 39.316666666667,
+   "lng": 26.7,
+   "en": "Ayvalık"
+  },
+  "osm": null,
+  "revIl": "Balıkesir",
+  "revIlce": "Ayvalık",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5032,
+    "n": "Balıkesir Taksiyarhis Anıt Müzesi",
+    "d": 22
+   }
+  ]
+ },
+ {
+  "il": "Bilecik",
+  "ilce": "Söğüt",
+  "n": "Ertuğrul Gazi Türbesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.01583,
+  "lng": 30.18111,
+  "wiki": "Ertuğrul Gazi Türbesi",
+  "wl": "https://tr.wikipedia.org/wiki/Ertuğrul_Gazi_Türbesi",
+  "not_": "13. yüzyıl sonu anıt mezar",
+  "title": "Ertuğrul Gazi Türbesi",
+  "wd": {
+   "q": "Q6085562",
+   "d": 1085,
+   "lat": 40.0255,
+   "lng": 30.1794,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Bilecik",
+  "revIlce": "Söğüt",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5036,
+    "n": "Bilecik Söğüt Ertuğrul Gazi Müzesi",
+    "d": 89
+   }
+  ]
+ },
+ {
+  "il": "Bilecik",
+  "ilce": "Merkez",
+  "n": "Şeyh Edebali Türbesi ve Orhan Gazi Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.14194,
+  "lng": 29.98861,
+  "wiki": "Şeyh Edebali Türbesi",
+  "wl": "https://tr.wikipedia.org/wiki/Şeyh_Edebali_Türbesi",
+  "not_": "Osmanlı kuruluş dönemi külliyesi",
+  "title": "Şeyh Edebali Türbesi",
+  "wd": {
+   "q": "Q6027628",
+   "d": 189,
+   "lat": 40.14361111111111,
+   "lng": 29.988194444444446,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Bilecik",
+  "revIlce": "İstiklal Mahallesi",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bursa",
+  "ilce": "Cumalıkızık",
+  "n": "Cumalıkızık Tarihi Köyü",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.17556,
+  "lng": 29.1725,
+  "wiki": "Cumalıkızık",
+  "wl": "https://tr.wikipedia.org/wiki/Cumalıkızık",
+  "not_": "UNESCO Dünya Mirası erken Osmanlı köyü",
+  "title": "Cumalıkızık",
+  "wd": {
+   "q": "Q1897419",
+   "d": 42,
+   "lat": 40.1752128,
+   "lng": 29.1726885,
+   "en": "Cumalıkızık"
+  },
+  "osm": null,
+  "revIl": "Bursa",
+  "revIlce": "Yıldırım",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bursa",
+  "ilce": "Osmangazi",
+  "n": "Koza Han",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.18444,
+  "lng": 29.06389,
+  "wiki": "Koza Han",
+  "wl": "https://tr.wikipedia.org/wiki/Koza_Han",
+  "not_": "1491 yapımı II. Bayezid dönemi hanı",
+  "title": "Koza Han",
+  "wd": {
+   "q": "Q6055245",
+   "d": 33,
+   "lat": 40.184333,
+   "lng": 29.063528,
+   "en": "Koza Han"
+  },
+  "osm": null,
+  "revIl": "Bursa",
+  "revIlce": "Osmangazi",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bursa",
+  "ilce": "Osmangazi",
+  "n": "Ulu Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.18389,
+  "lng": 29.06167,
+  "wiki": "Bursa Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Bursa_Ulu_Camii",
+  "not_": "1399 yapımı 20 kubbeli cami",
+  "title": "Bursa Ulu Camii",
+  "wd": {
+   "q": "Q32339",
+   "d": 23,
+   "lat": 40.183888888889,
+   "lng": 29.061944444444,
+   "en": "Grand Mosque of Bursa"
+  },
+  "osm": null,
+  "revIl": "Bursa",
+  "revIlce": "Osmangazi",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bursa",
+  "ilce": "Yıldırım",
+  "n": "Yeşil Camii ve Yeşil Türbe",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.18139,
+  "lng": 29.07472,
+  "wiki": "Yeşil Cami (Bursa)",
+  "wl": "https://tr.wikipedia.org/wiki/Yeşil_Cami_(Bursa)",
+  "not_": "1419 yapımı Çelebi Mehmed külliyesi",
+  "title": "Yeşil Cami (Bursa)",
+  "wd": {
+   "q": "Q1549086",
+   "d": 90,
+   "lat": 40.18219444444444,
+   "lng": 29.07461111111111,
+   "en": "Green Mosque, Bursa"
+  },
+  "osm": null,
+  "revIl": "Bursa",
+  "revIlce": "Yıldırım",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5045,
+    "n": "Bursa Türk İslam Eserleri Müzesi",
+    "d": 138
+   }
+  ]
+ },
+ {
+  "il": "Bursa",
+  "ilce": "İznik",
+  "n": "İznik Ayasofya Camii (Orhan Camii)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.42917,
+  "lng": 29.71972,
+  "wiki": "Ayasofya (İznik)",
+  "wl": "https://tr.wikipedia.org/wiki/Ayasofya_(İznik)",
+  "not_": "7. Ekümenik Konsil'e ev sahipliği yapan yapı",
+  "title": "Ayasofya (İznik)",
+  "wd": {
+   "q": "Q4430013",
+   "d": 38,
+   "lat": 40.4292,
+   "lng": 29.72017,
+   "en": "Hagia Sophia, İznik"
+  },
+  "osm": null,
+  "revIl": "Bursa",
+  "revIlce": "İznik",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 46,
+    "n": "İznik Roma Tiyatrosu",
+    "d": 378
+   }
+  ]
+ },
+ {
+  "il": "Çanakkale",
+  "ilce": "Bozcaada",
+  "n": "Bozcaada Kalesi",
+  "kat": "Kale",
+  "lat": 39.83694,
+  "lng": 26.07194,
+  "wiki": "Bozcaada Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Bozcaada_Kalesi",
+  "not_": "Venedik ve Osmanlı dönemi sahil kalesi",
+  "title": "Bozcaada Kalesi",
+  "wd": {
+   "q": "Q6050068",
+   "d": 603,
+   "lat": 39.83333333,
+   "lng": 26.06666667,
+   "en": "Bozcaada Castle"
+  },
+  "osm": null,
+  "revIl": "Çanakkale",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Çanakkale",
+  "ilce": "Eceabat",
+  "n": "Çanakkale Şehitler Abidesi ve Tarihi Yarımada",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.05028,
+  "lng": 26.21806,
+  "wiki": "Çanakkale Şehitleri Abidesi",
+  "wl": "https://tr.wikipedia.org/wiki/Çanakkale_Şehitleri_Abidesi",
+  "not_": "Gelibolu Tarihi Alanı",
+  "title": "Çanakkale Şehitleri Abidesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Çanakkale",
+  "revIlce": "Eceabat",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Edirne",
+  "ilce": "Merkez",
+  "n": "II. Bayezid Külliyesi Sağlık Müzesi",
+  "kat": "Müze",
+  "lat": 41.68583,
+  "lng": 26.54361,
+  "wiki": "II. Bayezid Külliyesi",
+  "wl": "https://tr.wikipedia.org/wiki/II._Bayezid_Külliyesi",
+  "not_": "1488 yapımı tarihi darüşşifa",
+  "title": "II. Bayezid Külliyesi",
+  "wd": {
+   "q": "Q6055477",
+   "d": 41,
+   "lat": 41.685861111111,
+   "lng": 26.544105555556,
+   "en": "Complex of Sultan Bayezid II"
+  },
+  "osm": null,
+  "revIl": "Edirne",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Edirne",
+  "ilce": "Merkez",
+  "n": "Meriç Köprüsü (Mecidiye Köprüsü)",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.66333,
+  "lng": 26.55194,
+  "wiki": "Meriç Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Meriç_Köprüsü",
+  "not_": "1847 yapımı tarihi taş köprü",
+  "title": "Meriç Köprüsü",
+  "wd": {
+   "q": "Q6015752",
+   "d": 33,
+   "lat": 41.663535,
+   "lng": 26.552228,
+   "en": "Meriç Bridge"
+  },
+  "osm": null,
+  "revIl": "Edirne",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Edirne",
+  "ilce": "Merkez",
+  "n": "Selimiye Camii ve Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.67806,
+  "lng": 26.55944,
+  "wiki": "Selimiye Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Selimiye_Camii",
+  "not_": "UNESCO Dünya Mirası, Mimar Sinan'ın ustalık eseri",
+  "title": "Selimiye Camii",
+  "wd": {
+   "q": "Q184534",
+   "d": 1,
+   "lat": 41.678056,
+   "lng": 26.559444,
+   "en": "Selimiye Mosque, Edirne"
+  },
+  "osm": null,
+  "revIl": "Edirne",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5060,
+    "n": "Edirne Müzesi",
+    "d": 144
+   },
+   {
+    "id": 5061,
+    "n": "Necmi İğe Evi Etnoğrafya Müzesi",
+    "d": 374
+   }
+  ]
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Ayasofya-i Kebir Cami-i Şerifi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.00861,
+  "lng": 28.98,
+  "wiki": "Ayasofya",
+  "wl": "https://tr.wikipedia.org/wiki/Ayasofya",
+  "not_": "Üst galeri ziyaretçilere ücretli, 537 yapımı anıt",
+  "title": "Ayasofya",
+  "wd": {
+   "q": "Q12506",
+   "d": 31,
+   "lat": 41.00833333333333,
+   "lng": 28.98,
+   "en": "Hagia Sophia"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5086,
+    "n": "İstanbul Arkeoloji Müzesi- Eski Şark Eserleri Müzesi-Çinili Köşk",
+    "d": 360
+   }
+  ]
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Beşiktaş",
+  "n": "Dolmabahçe Sarayı",
+  "kat": "Müze",
+  "lat": 41.03917,
+  "lng": 29.00056,
+  "wiki": "Dolmabahçe Sarayı",
+  "wl": "https://tr.wikipedia.org/wiki/Dolmabahçe_Sarayı",
+  "not_": "1856 yapımı Osmanlı sarayı",
+  "title": "Dolmabahçe Sarayı",
+  "wd": {
+   "q": "Q274141",
+   "d": 98,
+   "lat": 41.039444444444,
+   "lng": 29.001666666667,
+   "en": "Dolmabahçe Palace"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Beşiktaş",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Kapalıçarşı",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.01068,
+  "lng": 28.96807,
+  "wiki": "Kapalıçarşı",
+  "wl": "https://tr.wikipedia.org/wiki/Kapalıçarşı",
+  "not_": "1461 yapımı dünyanın en eski kapalı çarşılarından",
+  "title": "Kapalıçarşı",
+  "wd": {
+   "q": "Q505954",
+   "d": 16,
+   "lat": 41.010580555556,
+   "lng": 28.967933333333,
+   "en": "Grand Bazaar, Istanbul"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Kariye Camii (Chora)",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.03139,
+  "lng": 28.93917,
+  "wiki": "Kariye Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Kariye_Camii",
+  "not_": "Bizans dönemi mozaik ve freskleriyle ünlü yapı",
+  "title": "Kariye Camii",
+  "wd": {
+   "q": "Q849489",
+   "d": 31,
+   "lat": 41.031111,
+   "lng": 28.939167,
+   "en": "The Chora"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Sultanahmet Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.00541,
+  "lng": 28.97681,
+  "wiki": "Sultanahmet Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Sultanahmet_Camii",
+  "not_": "1616 yapımı 6 minareli külliye",
+  "title": "Sultanahmet Camii",
+  "wd": {
+   "q": "Q80541",
+   "d": 3,
+   "lat": 41.0053851,
+   "lng": 28.9768247,
+   "en": "Blue Mosque, Istanbul"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5078,
+    "n": "İstanbul Büyük Saray Mozaikleri Müzesi",
+    "d": 135
+   },
+   {
+    "id": 5088,
+    "n": "İstanbul Türk ve İslam Eserleri Müzesi",
+    "d": 186
+   }
+  ]
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Süleymaniye Camii ve Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.01611,
+  "lng": 28.96389,
+  "wiki": "Süleymaniye Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Süleymaniye_Camii",
+  "not_": "1557 yapımı Mimar Sinan eseri",
+  "title": "Süleymaniye Camii",
+  "wd": {
+   "q": "Q178643",
+   "d": 0,
+   "lat": 41.016111111111,
+   "lng": 28.963888888889,
+   "en": "Süleymaniye Mosque"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Topkapı Sarayı Müzesi",
+  "kat": "Müze",
+  "lat": 41.01152,
+  "lng": 28.98338,
+  "wiki": "Topkapı Sarayı",
+  "wl": "https://tr.wikipedia.org/wiki/Topkapı_Sarayı",
+  "not_": "Osmanlı İmparatorluğu yönetim merkezi",
+  "title": "Topkapı Sarayı",
+  "wd": {
+   "q": "Q170495",
+   "d": 173,
+   "lat": 41.013,
+   "lng": 28.984,
+   "en": "Topkapı Palace"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5086,
+    "n": "İstanbul Arkeoloji Müzesi- Eski Şark Eserleri Müzesi-Çinili Köşk",
+    "d": 168
+   }
+  ]
+ },
+ {
+  "il": "İstanbul",
+  "ilce": "Fatih",
+  "n": "Yerebatan Sarnıcı",
+  "kat": "Müze",
+  "lat": 41.00839,
+  "lng": 28.97788,
+  "wiki": "Yerebatan Sarnıcı",
+  "wl": "https://tr.wikipedia.org/wiki/Yerebatan_Sarnıcı",
+  "not_": "I. Justinianus dönemi yeraltı su sarnıcı",
+  "title": "Yerebatan Sarnıcı",
+  "wd": {
+   "q": "Q216511",
+   "d": 4,
+   "lat": 41.0084038,
+   "lng": 28.9779209,
+   "en": "Basilica Cistern"
+  },
+  "osm": null,
+  "revIl": "İstanbul",
+  "revIlce": "Fatih",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5088,
+    "n": "İstanbul Türk ve İslam Eserleri Müzesi",
+    "d": 342
+   }
+  ]
+ },
+ {
+  "il": "Kırklareli",
+  "ilce": "Lüleburgaz",
+  "n": "Sokullu Mehmet Paşa Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.40556,
+  "lng": 27.35694,
+  "wiki": "Sokullu Mehmed Paşa Külliyesi (Lüleburgaz)",
+  "wl": "https://tr.wikipedia.org/wiki/Sokullu_Mehmed_Paşa_Külliyesi_(Lüleburgaz)",
+  "not_": "1569 yapımı Mimar Sinan eseri",
+  "title": "Sokullu Mehmed Paşa Külliyesi (Lüleburgaz)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Kırklareli",
+  "revIlce": "Lüleburgaz",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8298,
+    "n": "Lüleburgaz Kalesi",
+    "d": 856
+   }
+  ]
+ },
+ {
+  "il": "Kırklareli",
+  "ilce": "Vize",
+  "n": "Vize Küçük Ayasofya Camii (Gazi Süleyman Paşa)",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.5725,
+  "lng": 27.76694,
+  "wiki": "Gazi Süleyman Paşa Camii (Vize)",
+  "wl": "https://tr.wikipedia.org/wiki/Gazi_Süleyman_Paşa_Camii_(Vize)",
+  "not_": "6. yüzyıl Bizans bazilikası",
+  "title": "Gazi Süleyman Paşa Camii (Vize)",
+  "wd": {
+   "q": "Q52790862",
+   "d": 434,
+   "lat": 41.5764,
+   "lng": 27.7672,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Kırklareli",
+  "revIlce": "Vize",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8288,
+    "n": "Vize Kalesi",
+    "d": 525
+   }
+  ]
+ },
+ {
+  "il": "Kocaeli",
+  "ilce": "İzmit",
+  "n": "Saat Kulesi ve Kasr-ı Hümayun",
+  "kat": "Müze",
+  "lat": 40.76306,
+  "lng": 29.92056,
+  "wiki": "İzmit Saat Kulesi",
+  "wl": "https://tr.wikipedia.org/wiki/İzmit_Saat_Kulesi",
+  "not_": "1901 yapımı saat kulesi ve Abdülaziz av köşkü",
+  "title": "İzmit Saat Kulesi",
+  "wd": {
+   "q": "Q8080275",
+   "d": 85,
+   "lat": 40.76280555555556,
+   "lng": 29.91961111111111,
+   "en": "İzmit Clock Tower"
+  },
+  "osm": null,
+  "revIl": "Kocaeli",
+  "revIlce": "İzmit",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5119,
+    "n": "Kocaeli Av Köşkü Saray Müzesi",
+    "d": 6
+   },
+   {
+    "id": 5118,
+    "n": "Atatürk, Redif ve Etnografya Müzesi",
+    "d": 125
+   },
+   {
+    "id": 5121,
+    "n": "Kocaeli Arkeoloji Müzesi",
+    "d": 397
+   }
+  ]
+ },
+ {
+  "il": "Kocaeli",
+  "ilce": "Gebze",
+  "n": "Çoban Mustafa Paşa Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.79944,
+  "lng": 29.43167,
+  "wiki": "Çoban Mustafa Paşa Külliyesi",
+  "wl": "https://tr.wikipedia.org/wiki/Çoban_Mustafa_Paşa_Külliyesi",
+  "not_": "1523 yapımı Osmanlı külliyesi",
+  "title": "Çoban Mustafa Paşa Külliyesi",
+  "wd": {
+   "q": "Q25475745",
+   "d": 64,
+   "lat": 40.80001712552067,
+   "lng": 29.431698752586435,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Kocaeli",
+  "revIlce": "Gebze",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Sakarya",
+  "ilce": "Adapazarı",
+  "n": "Justinianus Köprüsü (Beşköprü)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.73694,
+  "lng": 30.37278,
+  "wiki": "Justinianus Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Justinianus_Köprüsü",
+  "not_": "562 yapımı 365 metre uzunluğunda Bizans köprüsü",
+  "title": "Justinianus Köprüsü",
+  "wd": {
+   "q": "Q144629",
+   "d": 47,
+   "lat": 40.73736,
+   "lng": 30.37276,
+   "en": "Sangarius Bridge"
+  },
+  "osm": null,
+  "revIl": "Sakarya",
+  "revIlce": "Serdivan",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Sakarya",
+  "ilce": "Taraklı",
+  "n": "Taraklı Tarihi Evleri ve Yunus Paşa Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.3975,
+  "lng": 30.49306,
+  "wiki": "Yunus Paşa Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Yunus_Paşa_Camii",
+  "not_": "1517 yapımı Mimar Sinan eseri cami ve tarihi sivil mimari",
+  "title": "Yunus Paşa Camii",
+  "wd": null,
+  "osm": null,
+  "revIl": "Sakarya",
+  "revIlce": "Taraklı",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Tekirdağ",
+  "ilce": "Süleymanpaşa",
+  "n": "Rakoczi Müzesi",
+  "kat": "Müze",
+  "lat": 40.97639,
+  "lng": 27.51278,
+  "wiki": "Rakoczi Müzesi",
+  "wl": "https://tr.wikipedia.org/wiki/Rakoczi_Müzesi",
+  "not_": "Macar prensi II. Ferenc Rákóczi'nin yaşadığı tarihi konak",
+  "title": "Rakoczi Müzesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Tekirdağ",
+  "revIlce": "Süleymanpaşa",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5175,
+    "n": "Tekirdağ Müzesi",
+    "d": 67
+   }
+  ]
+ },
+ {
+  "il": "Tekirdağ",
+  "ilce": "Süleymanpaşa",
+  "n": "Rüstem Paşa Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.97806,
+  "lng": 27.515,
+  "wiki": "Rüstem Paşa Camii (Tekirdağ)",
+  "wl": "https://tr.wikipedia.org/wiki/Rüstem_Paşa_Camii_(Tekirdağ)",
+  "not_": "1553 yapımı Mimar Sinan eseri",
+  "title": "Rüstem Paşa Camii (Tekirdağ)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Tekirdağ",
+  "revIlce": "Süleymanpaşa",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5175,
+    "n": "Tekirdağ Müzesi",
+    "d": 320
+   }
+  ]
+ },
+ {
+  "il": "Yalova",
+  "ilce": "Termal",
+  "n": "Tarihi Termal Kaplıcaları ve Kurşunlu Hamam",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.60583,
+  "lng": 29.17306,
+  "wiki": "Termal, Yalova",
+  "wl": "https://tr.wikipedia.org/wiki/Termal,_Yalova",
+  "not_": "Bizans ve Osmanlı dönemi kaplıca yapıları",
+  "title": "Termal, Yalova",
+  "wd": {
+   "q": "Q2601948",
+   "d": 132,
+   "lat": 40.605277777778,
+   "lng": 29.174444444444,
+   "en": "Termal"
+  },
+  "osm": null,
+  "revIl": "Yalova",
+  "revIlce": "Termal",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Yalova",
+  "ilce": "Termal",
+  "n": "Yürüyen Köşk",
+  "kat": "Müze",
+  "lat": 40.66306,
+  "lng": 29.28694,
+  "wiki": "Yürüyen Köşk",
+  "wl": "https://tr.wikipedia.org/wiki/Yürüyen_Köşk",
+  "not_": "1929 yapımı Atatürk'ün tarihi köşkü",
+  "title": "Yürüyen Köşk",
+  "wd": {
+   "q": "Q21288238",
+   "d": 938,
+   "lat": 40.66484269619434,
+   "lng": 29.297806689791223,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Yalova",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Afyonkarahisar",
+  "ilce": "Merkez",
+  "n": "Afyon Ulu Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.75556,
+  "lng": 30.53056,
+  "wiki": "Afyon Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Afyon_Ulu_Camii",
+  "not_": "1272 yapımı 40 ahşap direkli Selçuklu camii",
+  "title": "Afyon Ulu Camii",
+  "wd": null,
+  "osm": null,
+  "revIl": "Afyonkarahisar",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Afyonkarahisar",
+  "ilce": "Merkez",
+  "n": "Afyonkarahisar Kalesi",
+  "kat": "Kale",
+  "lat": 38.75806,
+  "lng": 30.53194,
+  "wiki": "Afyonkarahisar Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Afyonkarahisar_Kalesi",
+  "not_": "MÖ 1350 Hitit dönemine uzanan kaya kalesi",
+  "title": "Afyonkarahisar Kalesi",
+  "wd": {
+   "q": "Q1014726",
+   "d": 157,
+   "lat": 38.75666667,
+   "lng": 30.53166667,
+   "en": "Afyonkarahisar Castle"
+  },
+  "osm": null,
+  "revIl": "Afyonkarahisar",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Afyonkarahisar",
+  "ilce": "İhsaniye",
+  "n": "Frig Vadisi ve Ayazini Kaya Yerleşimi",
+  "kat": "Antik kent / ören yeri",
+  "lat": 39.04889,
+  "lng": 30.48306,
+  "wiki": "Ayazini",
+  "wl": "https://tr.wikipedia.org/wiki/Ayazini",
+  "not_": "Frig, Roma ve Bizans kaya anıtları",
+  "title": "Ayazini",
+  "wd": {
+   "q": "Q792833",
+   "d": 8844,
+   "lat": 39.013888888888886,
+   "lng": 30.575,
+   "en": "Ayazini, İhsaniye"
+  },
+  "osm": null,
+  "revIl": "Afyonkarahisar",
+  "revIlce": "İhsaniye",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Aydın",
+  "ilce": "Söke",
+  "n": "Eski Doğanbey Köyü (Domatia)",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.65139,
+  "lng": 27.14361,
+  "wiki": "Doğanbey, Söke",
+  "wl": "https://tr.wikipedia.org/wiki/Doğanbey,_Söke",
+  "not_": "Dilek Yarımadası eteklerinde tarihi taş Rum köyü",
+  "title": "Doğanbey, Söke",
+  "wd": {
+   "q": "Q4824211",
+   "d": 4902,
+   "lat": 37.61861111,
+   "lng": 27.18083333,
+   "en": "Doğanbey, Söke"
+  },
+  "osm": null,
+  "revIl": "Aydın",
+  "revIlce": "Söke",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Aydın",
+  "ilce": "Kuşadası",
+  "n": "Öküz Mehmet Paşa Kervansarayı",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.86111,
+  "lng": 27.25722,
+  "wiki": "Öküz Mehmet Paşa Kervansarayı",
+  "wl": "https://tr.wikipedia.org/wiki/Öküz_Mehmet_Paşa_Kervansarayı",
+  "not_": "1618 yapımı kale görünümlü Osmanlı kervansarayı",
+  "title": "Öküz Mehmet Paşa Kervansarayı",
+  "wd": null,
+  "osm": null,
+  "revIl": "Aydın",
+  "revIlce": "Kuşadası",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Denizli",
+  "ilce": "Honaz",
+  "n": "Colossae Antik Kenti",
+  "kat": "Antik kent / ören yeri",
+  "lat": 37.78694,
+  "lng": 29.26194,
+  "wiki": "Colossae",
+  "wl": "https://tr.wikipedia.org/wiki/Colossae",
+  "not_": "Antik Frigya ve erken Hristiyanlık merkezi",
+  "title": "Colossae",
+  "wd": null,
+  "osm": null,
+  "revIl": "Denizli",
+  "revIlce": "Honaz",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Denizli",
+  "ilce": "Çardak",
+  "n": "Hanabat Kervansarayı (Çardak Han)",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.82361,
+  "lng": 29.66694,
+  "wiki": "Çardak Hanı",
+  "wl": "https://tr.wikipedia.org/wiki/Çardak_Hanı",
+  "not_": "1230 yapımı Anadolu Selçuklu kervansarayı",
+  "title": "Çardak Hanı",
+  "wd": null,
+  "osm": null,
+  "revIl": "Denizli",
+  "revIlce": "Çardak",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "İzmir",
+  "ilce": "Ödemiş",
+  "n": "Birgi Tarihi Köyü ve Aydınoğlu Mehmet Bey Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.25639,
+  "lng": 28.065,
+  "wiki": "Birgi",
+  "wl": "https://tr.wikipedia.org/wiki/Birgi",
+  "not_": "1312 yapımı beylikler dönemi başkent dokusu",
+  "title": "Birgi",
+  "wd": {
+   "q": "Q3640316",
+   "d": null,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "İzmir",
+  "revIlce": "Ödemiş",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5098,
+    "n": "İzmir Birgi Çakırağa Konağı",
+    "d": 52
+   }
+  ]
+ },
+ {
+  "il": "İzmir",
+  "ilce": "Selçuk",
+  "n": "İsa Bey Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.9525,
+  "lng": 27.36556,
+  "wiki": "İsa Bey Camii",
+  "wl": "https://tr.wikipedia.org/wiki/İsa_Bey_Camii",
+  "not_": "1375 yapımı Aydınoğulları Beyliği camii",
+  "title": "İsa Bey Camii",
+  "wd": {
+   "q": "Q1673689",
+   "d": 39,
+   "lat": 37.952222222222,
+   "lng": 27.365833333333,
+   "en": "İsa Bey Mosque"
+  },
+  "osm": null,
+  "revIl": "İzmir",
+  "revIlce": "Selçuk",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 138,
+    "n": "Ayasuluk - St. Jean Ören Yeri",
+    "d": 137
+   }
+  ]
+ },
+ {
+  "il": "İzmir",
+  "ilce": "Konak",
+  "n": "İzmir Tarihi Kemeraltı Çarşısı ve Kızlarağası Hanı",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.41944,
+  "lng": 27.13361,
+  "wiki": "Kızlarağası Hanı",
+  "wl": "https://tr.wikipedia.org/wiki/Kızlarağası_Hanı",
+  "not_": "1744 yapımı tarihi han ve çarşı dokusu",
+  "title": "Kızlarağası Hanı",
+  "wd": {
+   "q": "Q6091380",
+   "d": 222,
+   "lat": 38.42138888888889,
+   "lng": 27.133055555555554,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "İzmir",
+  "revIlce": "Konak",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "İzmir",
+  "ilce": "Selçuk",
+  "n": "Şirince Tarihi Köyü",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.94389,
+  "lng": 27.43528,
+  "wiki": "Şirince",
+  "wl": "https://tr.wikipedia.org/wiki/Şirince",
+  "not_": "19. yüzyıl Rum taş evleri ve kiliseleri",
+  "title": "Şirince",
+  "wd": {
+   "q": "Q4116807",
+   "d": 340,
+   "lat": 37.94138889,
+   "lng": 27.43305556,
+   "en": "Şirince"
+  },
+  "osm": null,
+  "revIl": "İzmir",
+  "revIlce": "Selçuk",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Kütahya",
+  "ilce": "Merkez",
+  "n": "Dönenler Mevlevihanesi ve Ulu Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.41889,
+  "lng": 29.97694,
+  "wiki": "Kütahya Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Kütahya_Ulu_Camii",
+  "not_": "14. yüzyıl Germiyanoğulları mirası",
+  "title": "Kütahya Ulu Camii",
+  "wd": {
+   "q": "Q20470665",
+   "d": 214,
+   "lat": 39.4172401,
+   "lng": 29.9756603,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Kütahya",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5131,
+    "n": "Kütahya Müzesi",
+    "d": 219
+   },
+   {
+    "id": 5130,
+    "n": "Kütahya Kossouth Evi Müzesi",
+    "d": 379
+   }
+  ]
+ },
+ {
+  "il": "Kütahya",
+  "ilce": "Merkez",
+  "n": "Kütahya Kalesi",
+  "kat": "Kale",
+  "lat": 39.42056,
+  "lng": 29.97083,
+  "wiki": "Kütahya Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Kütahya_Kalesi",
+  "not_": "Bizans, Germiyan ve Osmanlı dönemi 72 burçlu kale",
+  "title": "Kütahya Kalesi",
+  "wd": {
+   "q": "Q6022256",
+   "d": 157,
+   "lat": 39.419472222222225,
+   "lng": 29.969666666666665,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Kütahya",
+  "revIlce": "Maruf Mahallesi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5130,
+    "n": "Kütahya Kossouth Evi Müzesi",
+    "d": 508
+   },
+   {
+    "id": 5131,
+    "n": "Kütahya Müzesi",
+    "d": 597
+   }
+  ]
+ },
+ {
+  "il": "Manisa",
+  "ilce": "Şehzadeler",
+  "n": "Muradiye Camii ve Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.61056,
+  "lng": 27.42833,
+  "wiki": "Muradiye Camii (Manisa)",
+  "wl": "https://tr.wikipedia.org/wiki/Muradiye_Camii_(Manisa)",
+  "not_": "1586 yapımı Mimar Sinan projeli külliye",
+  "title": "Muradiye Camii (Manisa)",
+  "wd": {
+   "q": "Q17011687",
+   "d": 97,
+   "lat": 38.60986111111111,
+   "lng": 27.429,
+   "en": "Muradiye Mosque, Manisa"
+  },
+  "osm": null,
+  "revIl": "Manisa",
+  "revIlce": "Şehzadeler",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5134,
+    "n": "Manisa Müzesi",
+    "d": 2440
+   }
+  ]
+ },
+ {
+  "il": "Manisa",
+  "ilce": "Kula",
+  "n": "Tarihi Kula Evleri ve Yunus Emre Türbesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.54583,
+  "lng": 28.64722,
+  "wiki": "Kula, Manisa",
+  "wl": "https://tr.wikipedia.org/wiki/Kula,_Manisa",
+  "not_": "18-19. yüzyıl sivil Osmanlı mimarisi",
+  "title": "Kula, Manisa",
+  "wd": null,
+  "osm": null,
+  "revIl": "Manisa",
+  "revIlce": "Kula",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Muğla",
+  "ilce": "Bodrum",
+  "n": "Halikarnas Mozolesi Anıt Müzesi",
+  "kat": "Müze",
+  "lat": 37.03778,
+  "lng": 27.42417,
+  "wiki": "Halikarnas Mozolesi",
+  "wl": "https://tr.wikipedia.org/wiki/Halikarnas_Mozolesi",
+  "not_": "Dünyanın Yedi Harikasından biri",
+  "title": "Halikarnas Mozolesi",
+  "wd": {
+   "q": "Q45368",
+   "d": 19,
+   "lat": 37.037942,
+   "lng": 27.424097,
+   "en": "Mausoleum at Halicarnassus"
+  },
+  "osm": null,
+  "revIl": "Muğla",
+  "revIlce": "Bodrum",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 90,
+    "n": "Bodrum Antik Tiyatrosu",
+    "d": 334
+   }
+  ]
+ },
+ {
+  "il": "Muğla",
+  "ilce": "Milas",
+  "n": "İlyas Bey Külliyesi (Balat)",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.52194,
+  "lng": 27.2775,
+  "wiki": "İlyas Bey Külliyesi",
+  "wl": "https://tr.wikipedia.org/wiki/İlyas_Bey_Külliyesi",
+  "not_": "1404 yapımı Menteşeoğulları mermer camii",
+  "title": "İlyas Bey Külliyesi",
+  "wd": {
+   "q": "Q61073064",
+   "d": 492,
+   "lat": 37.526361111111115,
+   "lng": 27.277805555555556,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Aydın",
+  "revIlce": "Didim",
+  "ilOk": false,
+  "tekrar": []
+ },
+ {
+  "il": "Uşak",
+  "ilce": "Ulubey",
+  "n": "Blaundus Antik Kenti",
+  "kat": "Antik kent / ören yeri",
+  "lat": 38.35694,
+  "lng": 29.21083,
+  "wiki": "Blaundus",
+  "wl": "https://tr.wikipedia.org/wiki/Blaundus",
+  "not_": "Büyük İskender dönemi garnizon kenti",
+  "title": "Blaundus",
+  "wd": null,
+  "osm": null,
+  "revIl": "Uşak",
+  "revIlce": "Ulubey",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 125,
+    "n": "Blaundos Ören Yeri",
+    "d": 162
+   }
+  ]
+ },
+ {
+  "il": "Uşak",
+  "ilce": "Ulubey",
+  "n": "Clandras Köprüsü",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.43167,
+  "lng": 29.40361,
+  "wiki": "Clandras Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Clandras_Köprüsü",
+  "not_": "Frigya dönemine tarihlenen tarihi kemer köprü",
+  "title": "Clandras Köprüsü",
+  "wd": {
+   "q": "Q6036371",
+   "d": 7552,
+   "lat": 38.40785,
+   "lng": 29.48479,
+   "en": "Cilandiras Bridge"
+  },
+  "osm": null,
+  "revIl": "Uşak",
+  "revIlce": "Ulubey",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Adana",
+  "ilce": "Seyhan",
+  "n": "Adana Ulu Camii ve Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.985,
+  "lng": 35.33083,
+  "wiki": "Adana Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Adana_Ulu_Camii",
+  "not_": "16. yüzyıl Ramazanoğulları eseri",
+  "title": "Adana Ulu Camii",
+  "wd": {
+   "q": "Q4022219",
+   "d": 0,
+   "lat": 36.985,
+   "lng": 35.330833,
+   "en": "Great Mosque of Adana"
+  },
+  "osm": null,
+  "revIl": "Adana",
+  "revIlce": "Seyhan",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Adana",
+  "ilce": "Seyhan",
+  "n": "Taşköprü",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.98639,
+  "lng": 35.335,
+  "wiki": "Taşköprü (Adana)",
+  "wl": "https://tr.wikipedia.org/wiki/Taşköprü_(Adana)",
+  "not_": "Roma İmparatoru Hadrianus dönemi tarihi taş köprü",
+  "title": "Taşköprü (Adana)",
+  "wd": {
+   "q": "Q1438450",
+   "d": 16,
+   "lat": 36.98628,
+   "lng": 35.33512,
+   "en": "Stone Bridge (Adana)"
+  },
+  "osm": null,
+  "revIl": "Adana",
+  "revIlce": "Seyhan",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5002,
+    "n": "Adana Atatürk Evi Müzesi",
+    "d": 378
+   }
+  ]
+ },
+ {
+  "il": "Adana",
+  "ilce": "Karaisalı",
+  "n": "Varda Köprüsü (Alman Köprüsü)",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.24306,
+  "lng": 34.97694,
+  "wiki": "Varda Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Varda_Köprüsü",
+  "not_": "1912 yapımı 99 metre yüksekliğinde tarihi demiryolu viyadüğü",
+  "title": "Varda Köprüsü",
+  "wd": {
+   "q": "Q1522793",
+   "d": 40,
+   "lat": 37.2434,
+   "lng": 34.97678,
+   "en": "Varda Viaduct"
+  },
+  "osm": null,
+  "revIl": "Adana",
+  "revIlce": "Karaisalı",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "n": "Kaleiçi ve Hadrian Kapısı (Üçkapılar)",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.88528,
+  "lng": 30.70861,
+  "wiki": "Hadrian Kapısı",
+  "wl": "https://tr.wikipedia.org/wiki/Hadrian_Kapısı",
+  "not_": "MS 130 Roma İmparatoru Hadrianus onuruna yapılan kapı",
+  "title": "Hadrian Kapısı",
+  "wd": {
+   "q": "Q1283114",
+   "d": 23,
+   "lat": 36.88531,
+   "lng": 30.70835,
+   "en": "Hadrian's Gate"
+  },
+  "osm": null,
+  "revIl": "Antalya",
+  "revIlce": "Muratpaşa",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "n": "Yivli Minare Camii ve Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.88639,
+  "lng": 30.70444,
+  "wiki": "Yivli Minare Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Yivli_Minare_Camii",
+  "not_": "13. yüzyıl Anadolu Selçuklu eseri",
+  "title": "Yivli Minare Camii",
+  "wd": null,
+  "osm": null,
+  "revIl": "Antalya",
+  "revIlce": "Muratpaşa",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5023,
+    "n": "Mevlevihane Müzesi",
+    "d": 62
+   },
+   {
+    "id": 5019,
+    "n": "Antalya Etnografya Müzesi",
+    "d": 348
+   }
+  ]
+ },
+ {
+  "il": "Burdur",
+  "ilce": "Bucak",
+  "n": "Susuz Han Kervansarayı",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.3925,
+  "lng": 30.58556,
+  "wiki": "Susuz Han",
+  "wl": "https://tr.wikipedia.org/wiki/Susuz_Han",
+  "not_": "13. yüzyıl Anadolu Selçuklu sultan hanı",
+  "title": "Susuz Han",
+  "wd": null,
+  "osm": null,
+  "revIl": "Burdur",
+  "revIlce": "Bucak",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Hatay",
+  "ilce": "Antakya",
+  "n": "Habib-i Neccar Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.20167,
+  "lng": 36.16528,
+  "wiki": "Habib-i Neccar Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Habib-i_Neccar_Camii",
+  "not_": "Anadolu'nun ilk camilerinden kabul edilen tarihi yapı",
+  "title": "Habib-i Neccar Camii",
+  "wd": {
+   "q": "Q6064113",
+   "d": 32,
+   "lat": 36.2016763,
+   "lng": 36.1656367,
+   "en": "Habib-i Nejjar Mosque"
+  },
+  "osm": null,
+  "revIl": "Hatay",
+  "revIlce": "Antakya",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Hatay",
+  "ilce": "Antakya",
+  "n": "St. Pierre Anıt Müzesi (Sen Piyer Kilisesi)",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 36.20917,
+  "lng": 36.17806,
+  "wiki": "Sen Piyer Kilisesi",
+  "wl": "https://tr.wikipedia.org/wiki/Sen_Piyer_Kilisesi",
+  "not_": "Hristiyanlığın ilk mağara kiliselerinden biri",
+  "title": "Sen Piyer Kilisesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Hatay",
+  "revIlce": "Antakya",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Isparta",
+  "ilce": "Eğirdir",
+  "n": "Eğirdir Kalesi ve Dündar Bey Medresesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.87583,
+  "lng": 30.85194,
+  "wiki": "Dündar Bey Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Dündar_Bey_Medresesi",
+  "not_": "13. yüzyıl Selçuklu/Hamidoğulları yapıları",
+  "title": "Dündar Bey Medresesi",
+  "wd": {
+   "q": "Q66622443",
+   "d": 148,
+   "lat": 37.875,
+   "lng": 30.8506184,
+   "en": "Dündar Bey Medrese"
+  },
+  "osm": null,
+  "revIl": "Isparta",
+  "revIlce": "Eğirdir",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8164,
+    "n": "Eğirdir Kalesi",
+    "d": 104
+   }
+  ]
+ },
+ {
+  "il": "Isparta",
+  "ilce": "Yalvaç",
+  "n": "Pisidia Antiokheia Antik Kenti",
+  "kat": "Antik kent / ören yeri",
+  "lat": 38.30556,
+  "lng": 31.18972,
+  "wiki": "Pisidia Antiokheia",
+  "wl": "https://tr.wikipedia.org/wiki/Pisidia_Antiokheia",
+  "not_": "St. Paul'ün ilk vaazını verdiği antik kent",
+  "title": "Pisidia Antiokheia",
+  "wd": null,
+  "osm": null,
+  "revIl": "Isparta",
+  "revIlce": "Yalvaç",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 63,
+    "n": "Pisidia Antiokheia Ören Yeri",
+    "d": 304
+   }
+  ]
+ },
+ {
+  "il": "Kahramanmaraş",
+  "ilce": "Onikişubat",
+  "n": "Germenicia Antik Kenti Mozaikleri",
+  "kat": "Antik kent / ören yeri",
+  "lat": 37.59361,
+  "lng": 36.94167,
+  "wiki": "Germenicia",
+  "wl": "https://tr.wikipedia.org/wiki/Germenicia",
+  "not_": "Roma dönemi taban mozaikleri alanı",
+  "title": "Germenicia",
+  "wd": null,
+  "osm": null,
+  "revIl": "Kahramanmaraş",
+  "revIlce": "Dulkadiroğlu",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Kahramanmaraş",
+  "ilce": "Dulkadiroğlu",
+  "n": "Kahramanmaraş Ulu Camii ve Taş Medrese",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.58444,
+  "lng": 36.92556,
+  "wiki": "Kahramanmaraş Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Kahramanmaraş_Ulu_Camii",
+  "not_": "15. yüzyıl Dulkadiroğulları Beyliği yapıları",
+  "title": "Kahramanmaraş Ulu Camii",
+  "wd": {
+   "q": "Q48843322",
+   "d": 102,
+   "lat": 37.584722222222226,
+   "lng": 36.92666666666666,
+   "en": "Grand Mosque of Marash"
+  },
+  "osm": null,
+  "revIl": "Kahramanmaraş",
+  "revIlce": "Onikişubat",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5101,
+    "n": "Kahramanmaraş Müzesi",
+    "d": 1174
+   }
+  ]
+ },
+ {
+  "il": "Mersin",
+  "ilce": "Silifke",
+  "n": "Cennet ve Cehennem Obrukları / Astım Mağarası",
+  "kat": "Antik kent / ören yeri",
+  "lat": 36.45194,
+  "lng": 34.10611,
+  "wiki": "Cennet ve Cehennem Çökükleri",
+  "wl": "https://tr.wikipedia.org/wiki/Cennet_ve_Cehennem_Çökükleri",
+  "not_": "Meryem Ana Kilisesi ve Zeus Tapınağı kalıntıları",
+  "title": "Cennet ve Cehennem Çökükleri",
+  "wd": {
+   "q": "Q474939",
+   "d": 80,
+   "lat": 36.4525,
+   "lng": 34.105555555556,
+   "en": "Cennet and Cehennem"
+  },
+  "osm": null,
+  "revIl": "Mersin",
+  "revIlce": "Silifke",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Mersin",
+  "ilce": "Erdemli",
+  "n": "Kızkalesi (Deniz Kalesi)",
+  "kat": "Kale",
+  "lat": 36.45667,
+  "lng": 34.14806,
+  "wiki": "Kızkalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Kızkalesi",
+  "not_": "12. yüzyıl kıyıdan 200 m açıktaki ada kalesi",
+  "title": "Kızkalesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Mersin",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 83,
+    "n": "Kızkalesi",
+    "d": 16
+   }
+  ]
+ },
+ {
+  "il": "Mersin",
+  "ilce": "Tarsus",
+  "n": "St. Paul Kuyusu ve Tarihi Tarsus Evleri",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.91861,
+  "lng": 34.89667,
+  "wiki": "Aziz Pavlus Kuyusu",
+  "wl": "https://tr.wikipedia.org/wiki/Aziz_Pavlus_Kuyusu",
+  "not_": "UNESCO geçici listesindeki tarihi alan",
+  "title": "Aziz Pavlus Kuyusu",
+  "wd": null,
+  "osm": null,
+  "revIl": "Mersin",
+  "revIlce": "Tarsus",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 86,
+    "n": "Tarsus St. Paul Kuyusu",
+    "d": 279
+   }
+  ]
+ },
+ {
+  "il": "Osmaniye",
+  "ilce": "Düziçi",
+  "n": "Haruniye Kalesi",
+  "kat": "Kale",
+  "lat": 37.28972,
+  "lng": 36.48056,
+  "wiki": "Haruniye Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Haruniye_Kalesi",
+  "not_": "786 yılında Harun Reşid döneminde inşa edilen kale",
+  "title": "Haruniye Kalesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Osmaniye",
+  "revIlce": "Düziçi",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Osmaniye",
+  "ilce": "Kadirli",
+  "n": "Karatepe-Aslantaş Açık Hava Müzesi",
+  "kat": "Antik kent / ören yeri",
+  "lat": 37.29528,
+  "lng": 36.25333,
+  "wiki": "Karatepe-Aslantaş Açık Hava Müzesi",
+  "wl": "https://tr.wikipedia.org/wiki/Karatepe-Aslantaş_Açık_Hava_Müzesi",
+  "not_": "Geç Hitit kalesi ve çift dilli yazıtlar",
+  "title": "Karatepe-Aslantaş Açık Hava Müzesi",
+  "wd": {
+   "q": "Q24914998",
+   "d": 622,
+   "lat": 37.30022,
+   "lng": 36.25004,
+   "en": "Karatepe-Aslantaş Open-Air Museum"
+  },
+  "osm": null,
+  "revIl": "Osmaniye",
+  "revIlce": "Kadirli",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 121,
+    "n": "Karatepe-Aslantaş Müzesi ve Ören Yeri",
+    "d": 127
+   }
+  ]
+ },
+ {
+  "il": "Aksaray",
+  "ilce": "Güzelyurt",
+  "n": "Ihlara Vadisi Ören Yeri ve Kaya Kiliseleri",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 38.25333,
+  "lng": 34.30361,
+  "wiki": "Ihlara Vadisi",
+  "wl": "https://tr.wikipedia.org/wiki/Ihlara_Vadisi",
+  "not_": "14 km kanyon boyunca freskli Bizans kiliseleri",
+  "title": "Ihlara Vadisi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Aksaray",
+  "revIlce": "Güzelyurt",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 9,
+    "n": "Ihlara Vadisi",
+    "d": 1666
+   }
+  ]
+ },
+ {
+  "il": "Aksaray",
+  "ilce": "Sultanhanı",
+  "n": "Sultanhanı Kervansarayı",
+  "kat": "Müze",
+  "lat": 38.2475,
+  "lng": 33.5475,
+  "wiki": "Sultanhanı",
+  "wl": "https://tr.wikipedia.org/wiki/Sultanhanı",
+  "not_": "1229 yapımı Anadolu'nun en büyük Selçuklu kervansarayı",
+  "title": "Sultanhanı",
+  "wd": null,
+  "osm": null,
+  "revIl": "Aksaray",
+  "revIlce": "Sultanhanı",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Ankara",
+  "ilce": "Altındağ",
+  "n": "Arslanhane Camii (Ahi Şerafettin)",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.93694,
+  "lng": 32.865,
+  "wiki": "Arslanhane Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Arslanhane_Camii",
+  "not_": "UNESCO Dünya Mirası ahşap direkli Selçuklu camii",
+  "title": "Arslanhane Camii",
+  "wd": {
+   "q": "Q6033876",
+   "d": 39,
+   "lat": 39.93666667,
+   "lng": 32.86527778,
+   "en": "Aslanhane Mosque"
+  },
+  "osm": null,
+  "revIl": "Ankara",
+  "revIlce": "Altındağ",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5010,
+    "n": "Ankara Anadolu Medeniyetleri Müzesi",
+    "d": 298
+   }
+  ]
+ },
+ {
+  "il": "Ankara",
+  "ilce": "Altındağ",
+  "n": "Hacı Bayram-ı Veli Camii ve Augustus Tapınağı",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.94444,
+  "lng": 32.85778,
+  "wiki": "Hacı Bayram Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Hacı_Bayram_Camii",
+  "not_": "Roma tapınağı ile bitişik 15. yüzyıl külliyesi",
+  "title": "Hacı Bayram Camii",
+  "wd": {
+   "q": "Q769575",
+   "d": 1,
+   "lat": 39.94444444,
+   "lng": 32.85777778,
+   "en": "Hacı Bayram Mosque"
+  },
+  "osm": null,
+  "revIl": "Ankara",
+  "revIlce": "Altındağ",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Ankara",
+  "ilce": "Altındağ",
+  "n": "Hamamönü Tarihi Evleri ve Karacabey Hamamı",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.93222,
+  "lng": 32.86611,
+  "wiki": "Hamamönü",
+  "wl": "https://tr.wikipedia.org/wiki/Hamamönü",
+  "not_": "19. yüzyıl Ankara sivil mimarisi",
+  "title": "Hamamönü",
+  "wd": null,
+  "osm": null,
+  "revIl": "Ankara",
+  "revIlce": "Altındağ",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Çankırı",
+  "ilce": "Merkez",
+  "n": "Taş Mescit (Cemaleddin Ferruh Darüşşifası)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.60278,
+  "lng": 33.61528,
+  "wiki": "Taş Mescit (Çankırı)",
+  "wl": "https://tr.wikipedia.org/wiki/Taş_Mescit_(Çankırı)",
+  "not_": "1235 yapımı Selçuklu şifahanesi",
+  "title": "Taş Mescit (Çankırı)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Çankırı",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5049,
+    "n": "Çankırı Müzesi",
+    "d": 350
+   },
+   {
+    "id": 8326,
+    "n": "Çankırı Kalesi",
+    "d": 611
+   }
+  ]
+ },
+ {
+  "il": "Çankırı",
+  "ilce": "Merkez",
+  "n": "Çankırı Tuz Mağarası (Hitit Kaya Tuzu Galerisi)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.55611,
+  "lng": 33.76694,
+  "wiki": "Çankırı Tuz Mağarası",
+  "wl": "https://tr.wikipedia.org/wiki/Çankırı_Tuz_Mağarası",
+  "not_": "5000 yıllık tarihi tuz madeni galerileri",
+  "title": "Çankırı Tuz Mağarası",
+  "wd": null,
+  "osm": null,
+  "revIl": "Çankırı",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Eskişehir",
+  "ilce": "Odunpazarı",
+  "n": "Odunpazarı Tarihi Evleri ve Kurşunlu Külliyesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.76417,
+  "lng": 30.525,
+  "wiki": "Kurşunlu Camii ve Külliyesi (Eskişehir)",
+  "wl": "https://tr.wikipedia.org/wiki/Kurşunlu_Camii_ve_Külliyesi_(Eskişehir)",
+  "not_": "1525 yapımı Osmanlı külliyesi ve tarihi konaklar",
+  "title": "Kurşunlu Camii ve Külliyesi (Eskişehir)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Eskişehir",
+  "revIlce": "Odunpazarı",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Karaman",
+  "ilce": "Merkez",
+  "n": "Binbirkilise (Madenşehri Ören Yeri)",
+  "kat": "Antik kent / ören yeri",
+  "lat": 37.43694,
+  "lng": 33.15306,
+  "wiki": "Binbirkilise",
+  "wl": "https://tr.wikipedia.org/wiki/Binbirkilise",
+  "not_": "Karadağ eteklerinde erken Bizans kilise kalıntıları",
+  "title": "Binbirkilise",
+  "wd": {
+   "q": "Q863532",
+   "d": 3233,
+   "lat": 37.43134023341851,
+   "lng": 33.117134806373,
+   "en": "Binbirkilise"
+  },
+  "osm": null,
+  "revIl": "Karaman",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Karaman",
+  "ilce": "Merkez",
+  "n": "Hatuniye Medresesi ve Karaman Kalesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.18167,
+  "lng": 33.21167,
+  "wiki": "Hatuniye Medresesi (Karaman)",
+  "wl": "https://tr.wikipedia.org/wiki/Hatuniye_Medresesi_(Karaman)",
+  "not_": "1382 yapımı Karamanoğulları eseri",
+  "title": "Hatuniye Medresesi (Karaman)",
+  "wd": {
+   "q": "Q6018254",
+   "d": 143,
+   "lat": 37.1829376,
+   "lng": 33.21138,
+   "en": "Hatuniye Medrese"
+  },
+  "osm": null,
+  "revIl": "Karaman",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5103,
+    "n": "Karaman Müzesi",
+    "d": 99
+   }
+  ]
+ },
+ {
+  "il": "Kayseri",
+  "ilce": "Melikgazi",
+  "n": "Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)",
+  "kat": "Müze",
+  "lat": 38.72444,
+  "lng": 35.48528,
+  "wiki": "Gevher Nesibe Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Gevher_Nesibe_Medresesi",
+  "not_": "1206 yapımı dünyanın ilk tıp medreselerinden",
+  "title": "Gevher Nesibe Medresesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Kayseri",
+  "revIlce": "Kocasinan",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Kayseri",
+  "ilce": "Melikgazi",
+  "n": "Hunat Hatun Külliyesi ve Kayseri Kalesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.72111,
+  "lng": 35.49028,
+  "wiki": "Hunat Hatun Külliyesi",
+  "wl": "https://tr.wikipedia.org/wiki/Hunat_Hatun_Külliyesi",
+  "not_": "1238 yapımı Anadolu Selçuklu külliyesi",
+  "title": "Hunat Hatun Külliyesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Kayseri",
+  "revIlce": "Melikgazi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5109,
+    "n": "Kayseri Arkeoloji Müzesi",
+    "d": 157
+   },
+   {
+    "id": 5110,
+    "n": "Kayseri Atatürk Evi Müzesi",
+    "d": 216
+   },
+   {
+    "id": 5111,
+    "n": "Kayseri Güpgüpoğlu Konağı Etnografya Müzesi",
+    "d": 291
+   }
+  ]
+ },
+ {
+  "il": "Kırıkkale",
+  "ilce": "Keskin",
+  "n": "Çeşnigir Köprüsü",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.58806,
+  "lng": 33.43806,
+  "wiki": "Çeşnigir Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Çeşnigir_Köprüsü",
+  "not_": "13. yüzyıl Selçuklu dönemi Kızılırmak taş köprüsü",
+  "title": "Çeşnigir Köprüsü",
+  "wd": {
+   "q": "Q19613355",
+   "d": 1092,
+   "lat": 39.58086,
+   "lng": 33.42939,
+   "en": "Çeşnigir Bridge"
+  },
+  "osm": null,
+  "revIl": "Kırıkkale",
+  "revIlce": "Keskin",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Kırşehir",
+  "ilce": "Merkez",
+  "n": "Cacabey Medresesi (Gökbilim Medresesi)",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.14639,
+  "lng": 34.16056,
+  "wiki": "Cacabey Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Cacabey_Medresesi",
+  "not_": "1272 yapımı astronomi gözlemevi medresesi",
+  "title": "Cacabey Medresesi",
+  "wd": {
+   "q": "Q31188403",
+   "d": 152,
+   "lat": 39.1451645,
+   "lng": 34.1613464,
+   "en": "Cacabey Medrese"
+  },
+  "osm": null,
+  "revIl": "Kırşehir",
+  "revIlce": "Ahievran Mahallesi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5117,
+    "n": "Kırşehir Ahilik Müzesi",
+    "d": 253
+   },
+   {
+    "id": 5116,
+    "n": "Kırşehir Müzesi",
+    "d": 299
+   }
+  ]
+ },
+ {
+  "il": "Konya",
+  "ilce": "Beyşehir",
+  "n": "Eşrefoğlu Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.68333,
+  "lng": 31.71917,
+  "wiki": "Eşrefoğlu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Eşrefoğlu_Camii",
+  "not_": "UNESCO Dünya Mirası ahşap direkli ve çini mihraplı cami",
+  "title": "Eşrefoğlu Camii",
+  "wd": {
+   "q": "Q2494934",
+   "d": 49,
+   "lat": 37.6832,
+   "lng": 31.7197,
+   "en": "Eşrefoğlu Mosque"
+  },
+  "osm": null,
+  "revIl": "Konya",
+  "revIlce": "Beyşehir",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Konya",
+  "ilce": "Selçuklu",
+  "n": "Karatay Medresesi (Çini Eserler Müzesi)",
+  "kat": "Müze",
+  "lat": 37.87444,
+  "lng": 32.49278,
+  "wiki": "Karatay Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Karatay_Medresesi",
+  "not_": "1251 yapımı Selçuklu çini sanatı müzesi",
+  "title": "Karatay Medresesi",
+  "wd": {
+   "q": "Q12060961",
+   "d": 66,
+   "lat": 37.8750305,
+   "lng": 32.492897,
+   "en": "Karatay Medrese"
+  },
+  "osm": null,
+  "revIl": "Konya",
+  "revIlce": "Selçuklu",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Konya",
+  "ilce": "Karatay",
+  "n": "İnce Minareli Medrese (Taş ve Ahşap Eserler Müzesi)",
+  "kat": "Müze",
+  "lat": 37.87278,
+  "lng": 32.48972,
+  "wiki": "İnce Minareli Medrese",
+  "wl": "https://tr.wikipedia.org/wiki/İnce_Minareli_Medrese",
+  "not_": "1264 yapımı Selçuklu taç kapı şaheseri",
+  "title": "İnce Minareli Medrese",
+  "wd": {
+   "q": "Q4287964",
+   "d": 42,
+   "lat": 37.872822,
+   "lng": 32.490195,
+   "en": "İnce Minareli Medrese"
+  },
+  "osm": null,
+  "revIl": "Konya",
+  "revIlce": "Selçuklu",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5127,
+    "n": "Konya Atatürk Evi Müzesi",
+    "d": 334
+   }
+  ]
+ },
+ {
+  "il": "Nevşehir",
+  "ilce": "Avanos",
+  "n": "Sarıhan Kervansarayı",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.71306,
+  "lng": 34.91361,
+  "wiki": "Sarıhan Kervansarayı",
+  "wl": "https://tr.wikipedia.org/wiki/Sarıhan_Kervansarayı",
+  "not_": "1249 yapımı II. İzzeddin Keykavus kervansarayı",
+  "title": "Sarıhan Kervansarayı",
+  "wd": {
+   "q": "Q2225271",
+   "d": 438,
+   "lat": 38.71166667,
+   "lng": 34.90888889,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Nevşehir",
+  "revIlce": "Ürgüp",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Nevşehir",
+  "ilce": "Ürgüp",
+  "n": "Ürgüp Tarihi Taş Konakları ve Temenni Tepesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.63056,
+  "lng": 34.91194,
+  "wiki": "Ürgüp",
+  "wl": "https://tr.wikipedia.org/wiki/Ürgüp",
+  "not_": "Kapadokya sivil mimari dokusu",
+  "title": "Ürgüp",
+  "wd": {
+   "q": "Q335010",
+   "d": 124,
+   "lat": 38.629444444444,
+   "lng": 34.911944444444,
+   "en": "Ürgüp"
+  },
+  "osm": null,
+  "revIl": "Nevşehir",
+  "revIlce": "Ürgüp İlçe Merkezi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5157,
+    "n": "Nevşehir Ürgüp Müzesi",
+    "d": 187
+   }
+  ]
+ },
+ {
+  "il": "Niğde",
+  "ilce": "Merkez",
+  "n": "Alaeddin Camii ve Niğde Kalesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.96806,
+  "lng": 34.67806,
+  "wiki": "Niğde Alâeddin Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Niğde_Alâeddin_Camii",
+  "not_": "1223 yapımı Selçuklu camii ve tarihi kale",
+  "title": "Niğde Alâeddin Camii",
+  "wd": null,
+  "osm": null,
+  "revIl": "Niğde",
+  "revIlce": "Kale Mahallesi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8236,
+    "n": "Niğde Kalesi",
+    "d": 125
+   }
+  ]
+ },
+ {
+  "il": "Niğde",
+  "ilce": "Merkez",
+  "n": "Gümüşler Manastırı Ören Yeri",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 37.99778,
+  "lng": 34.77361,
+  "wiki": "Gümüşler Manastırı",
+  "wl": "https://tr.wikipedia.org/wiki/Gümüşler_Manastırı",
+  "not_": "Gülümseyen Meryem Ana freski ile ünlü kaya manastırı",
+  "title": "Gümüşler Manastırı",
+  "wd": {
+   "q": "Q19611369",
+   "d": 153,
+   "lat": 37.998344,
+   "lng": 34.7720182,
+   "en": "Gümüşler Monastery"
+  },
+  "osm": null,
+  "revIl": "Niğde",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 120,
+    "n": "Gümüşler Manastırı ve Yeraltı Şehri",
+    "d": 128
+   }
+  ]
+ },
+ {
+  "il": "Sivas",
+  "ilce": "Divriği",
+  "n": "Divriği Ulu Camii ve Darüşşifası",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.37389,
+  "lng": 38.12389,
+  "wiki": "Divriği Ulu Camii ve Darüşşifası",
+  "wl": "https://tr.wikipedia.org/wiki/Divriği_Ulu_Camii_ve_Darüşşifası",
+  "not_": "UNESCO Dünya Mirası 1228 yapımı taş işçiliği şaheseri",
+  "title": "Divriği Ulu Camii ve Darüşşifası",
+  "wd": {
+   "q": "Q581641",
+   "d": 357,
+   "lat": 39.371222222222,
+   "lng": 38.121583333333,
+   "en": "Divriği Great Mosque and Hospital"
+  },
+  "osm": null,
+  "revIl": "Sivas",
+  "revIlce": "Divriği",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8324,
+    "n": "Divriği Kalesi",
+    "d": 172
+   }
+  ]
+ },
+ {
+  "il": "Sivas",
+  "ilce": "Merkez",
+  "n": "Çifte Minareli Medrese ve Şifaiye Medresesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.74833,
+  "lng": 37.01472,
+  "wiki": "Çifte Minareli Medrese (Sivas)",
+  "wl": "https://tr.wikipedia.org/wiki/Çifte_Minareli_Medrese_(Sivas)",
+  "not_": "1271 ve 1217 yapımı Selçuklu anıtları",
+  "title": "Çifte Minareli Medrese (Sivas)",
+  "wd": {
+   "q": "Q6032200",
+   "d": 39,
+   "lat": 39.748362,
+   "lng": 37.014271,
+   "en": "Çifte Minareli Medrese, Sivas"
+  },
+  "osm": null,
+  "revIl": "Sivas",
+  "revIlce": "Sivas Merkez",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5170,
+    "n": "Atatürk ve Kongre Müzesi",
+    "d": 199
+   }
+  ]
+ },
+ {
+  "il": "Yozgat",
+  "ilce": "Merkez",
+  "n": "Çapanoğlu Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.82111,
+  "lng": 34.80806,
+  "wiki": "Çapanoğlu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Çapanoğlu_Camii",
+  "not_": "1779 yapımı Osmanlı barok/ampir üslubu cami",
+  "title": "Çapanoğlu Camii",
+  "wd": {
+   "q": "Q16256444",
+   "d": 221,
+   "lat": 39.82180555555556,
+   "lng": 34.805638888888886,
+   "en": "Çapanoğlu Mosque"
+  },
+  "osm": null,
+  "revIl": "Yozgat",
+  "revIlce": "Yozgat Merkez",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Amasya",
+  "ilce": "Merkez",
+  "n": "Amasya Kral Kaya Mezarları ve Harşena Kalesi",
+  "kat": "Antik kent / ören yeri",
+  "lat": 40.65472,
+  "lng": 35.83056,
+  "wiki": "Kral Kaya Mezarları",
+  "wl": "https://tr.wikipedia.org/wiki/Kral_Kaya_Mezarları",
+  "not_": "Pontus krallarına ait anıtsal kaya mezarları",
+  "title": "Kral Kaya Mezarları",
+  "wd": {
+   "q": "Q6022363",
+   "d": 125,
+   "lat": 40.6536008,
+   "lng": 35.8304152,
+   "en": "Tombs of the kings of Pontus"
+  },
+  "osm": null,
+  "revIl": "Amasya",
+  "revIlce": "Amasya",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5009,
+    "n": "Amasya Hazeranlar Konağı",
+    "d": 278
+   },
+   {
+    "id": 5008,
+    "n": "Amasya Müzesi",
+    "d": 760
+   }
+  ]
+ },
+ {
+  "il": "Amasya",
+  "ilce": "Merkez",
+  "n": "II. Bayezid Külliyesi (Amasya)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.65028,
+  "lng": 35.82667,
+  "wiki": "II. Bayezid Külliyesi (Amasya)",
+  "wl": "https://tr.wikipedia.org/wiki/II._Bayezid_Külliyesi_(Amasya)",
+  "not_": "1486 yapımı Yeşilırmak kıyısındaki külliye",
+  "title": "II. Bayezid Külliyesi (Amasya)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Amasya",
+  "revIlce": "Amasya",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5008,
+    "n": "Amasya Müzesi",
+    "d": 184
+   },
+   {
+    "id": 5009,
+    "n": "Amasya Hazeranlar Konağı",
+    "d": 345
+   }
+  ]
+ },
+ {
+  "il": "Artvin",
+  "ilce": "Şavşat",
+  "n": "Tibeti Kilisesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.21639,
+  "lng": 42.34556,
+  "wiki": "Tibeti Kilisesi",
+  "wl": "https://tr.wikipedia.org/wiki/Tibeti_Kilisesi",
+  "not_": "899-914 yılları arasında inşa edilen Bagratlı kilisesi",
+  "title": "Tibeti Kilisesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Artvin",
+  "revIlce": "Şavşat",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Artvin",
+  "ilce": "Yusufeli",
+  "n": "İşhan Kilisesi (İşhan Manastırı)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.78194,
+  "lng": 41.67806,
+  "wiki": "İşhan Manastırı",
+  "wl": "https://tr.wikipedia.org/wiki/İşhan_Manastırı",
+  "not_": "9-11. yüzyıl Tao-Klarceti manastır kompleksi",
+  "title": "İşhan Manastırı",
+  "wd": {
+   "q": "Q3653191",
+   "d": 5817,
+   "lat": 40.78565,
+   "lng": 41.74698,
+   "en": "Ishkhani"
+  },
+  "osm": null,
+  "revIl": "Artvin",
+  "revIlce": "Yusufeli",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bartın",
+  "ilce": "Amasra",
+  "n": "Amasra Kalesi ve Kemere Köprüsü",
+  "kat": "Kale",
+  "lat": 41.74944,
+  "lng": 32.38528,
+  "wiki": "Amasra Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Amasra_Kalesi",
+  "not_": "UNESCO geçici listesindeki Ceneviz/Bizans kalesi",
+  "title": "Amasra Kalesi",
+  "wd": {
+   "q": "Q6008450",
+   "d": 119,
+   "lat": 41.749722222222,
+   "lng": 32.386666666667,
+   "en": "Amasra Fortress"
+  },
+  "osm": null,
+  "revIl": "Bartın",
+  "revIlce": "Amasra",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5034,
+    "n": "Bartın Amasra Müzesi",
+    "d": 314
+   }
+  ]
+ },
+ {
+  "il": "Bayburt",
+  "ilce": "Aydıntepe",
+  "n": "Aydıntepe Yeraltı Şehri",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 40.38639,
+  "lng": 40.14806,
+  "wiki": "Aydıntepe Yeraltı Şehri",
+  "wl": "https://tr.wikipedia.org/wiki/Aydıntepe_Yeraltı_Şehri",
+  "not_": "Tüf kayaya oyulmuş tarihi yeraltı yerleşimi",
+  "title": "Aydıntepe Yeraltı Şehri",
+  "wd": {
+   "q": "Q28219863",
+   "d": 302,
+   "lat": 40.388333333333335,
+   "lng": 40.150555555555556,
+   "en": "Aydıntepe underground City"
+  },
+  "osm": null,
+  "revIl": "Bayburt",
+  "revIlce": "Aydıntepe",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bolu",
+  "ilce": "Göynük",
+  "n": "Göynük Tarihi Evleri, Zafer Kulesi ve Akşemseddin Türbesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.39944,
+  "lng": 30.78694,
+  "wiki": "Akşemseddin Türbesi",
+  "wl": "https://tr.wikipedia.org/wiki/Akşemseddin_Türbesi",
+  "not_": "Osmanlı sivil mimarisi ve 1464 yapımı türbe",
+  "title": "Akşemseddin Türbesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Bolu",
+  "revIlce": "Göynük",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bolu",
+  "ilce": "Mudurnu",
+  "n": "Mudurnu Tarihi Evleri ve Yıldırım Bayezid Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.46611,
+  "lng": 31.21167,
+  "wiki": "Mudurnu",
+  "wl": "https://tr.wikipedia.org/wiki/Mudurnu",
+  "not_": "1382 yapımı erken Osmanlı kubbeli camii",
+  "title": "Mudurnu",
+  "wd": {
+   "q": "Q967446",
+   "d": 427,
+   "lat": 40.466666666667,
+   "lng": 31.216666666667,
+   "en": "Mudurnu"
+  },
+  "osm": null,
+  "revIl": "Bolu",
+  "revIlce": "Mudurnu",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Düzce",
+  "ilce": "Akçakoca",
+  "n": "Ceneviz Kalesi (Akçakoca)",
+  "kat": "Kale",
+  "lat": 41.08472,
+  "lng": 31.09306,
+  "wiki": "Ceneviz Kalesi (Akçakoca)",
+  "wl": "https://tr.wikipedia.org/wiki/Ceneviz_Kalesi_(Akçakoca)",
+  "not_": "UNESCO geçici listesindeki Ceneviz ticaret kalesi",
+  "title": "Ceneviz Kalesi (Akçakoca)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Düzce",
+  "revIlce": "Akçakoca",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Düzce",
+  "ilce": "Merkez",
+  "n": "Prusias ad Hypium Antik Kenti (Konuralp Antik Tiyatro)",
+  "kat": "Antik kent / ören yeri",
+  "lat": 40.90528,
+  "lng": 31.14806,
+  "wiki": "Prusias ad Hypium",
+  "wl": "https://tr.wikipedia.org/wiki/Prusias_ad_Hypium",
+  "not_": "Batı Karadeniz'in ayakta kalan tek antik tiyatrosu",
+  "title": "Prusias ad Hypium",
+  "wd": null,
+  "osm": null,
+  "revIl": "Düzce",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Giresun",
+  "ilce": "Şebinkarahisar",
+  "n": "Meryem Ana Manastırı (Şebinkarahisar)",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 40.25806,
+  "lng": 38.43194,
+  "wiki": "Meryem Ana Manastırı (Şebinkarahisar)",
+  "wl": "https://tr.wikipedia.org/wiki/Meryem_Ana_Manastırı_(Şebinkarahisar)",
+  "not_": "Sarp kayalıklara oyulmuş tarihi manastır",
+  "title": "Meryem Ana Manastırı (Şebinkarahisar)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Giresun",
+  "revIlce": "Şebinkarahisar",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Gümüşhane",
+  "ilce": "Torul",
+  "n": "Karaca Mağarası ve Kromni Vadisi Tarihi Kiliseleri",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.62583,
+  "lng": 39.49056,
+  "wiki": "Krom Vadisi",
+  "wl": "https://tr.wikipedia.org/wiki/Krom_Vadisi",
+  "not_": "Tarihi madenci yerleşimi ve taş kiliseler",
+  "title": "Krom Vadisi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Trabzon",
+  "revIlce": "Maçka",
+  "ilOk": false,
+  "tekrar": []
+ },
+ {
+  "il": "Karabük",
+  "ilce": "Safranbolu",
+  "n": "Safranbolu Tarihi Çarşısı, Cinci Han ve Hıdırlık Tepesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.24583,
+  "lng": 32.69361,
+  "wiki": "Safranbolu",
+  "wl": "https://tr.wikipedia.org/wiki/Safranbolu",
+  "not_": "UNESCO Dünya Mirası Osmanlı kent dokusu",
+  "title": "Safranbolu",
+  "wd": {
+   "q": "Q192501",
+   "d": 956,
+   "lat": 41.249388888889,
+   "lng": 32.6832,
+   "en": "Safranbolu"
+  },
+  "osm": null,
+  "revIl": "Karabük",
+  "revIlce": "Safranbolu",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5108,
+    "n": "Safranbolu Müzesi",
+    "d": 295
+   }
+  ]
+ },
+ {
+  "il": "Karabük",
+  "ilce": "Safranbolu",
+  "n": "İncekaya Su Kemeri",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.2775,
+  "lng": 32.68194,
+  "wiki": "İncekaya Su Kemeri",
+  "wl": "https://tr.wikipedia.org/wiki/İncekaya_Su_Kemeri",
+  "not_": "Sadrazam İzzet Mehmet Paşa dönemi 18. yüzyıl su kemeri",
+  "title": "İncekaya Su Kemeri",
+  "wd": {
+   "q": "Q39060309",
+   "d": 589,
+   "lat": 41.282249,
+   "lng": 32.6850557,
+   "en": "İncekaya Aqueduct"
+  },
+  "osm": null,
+  "revIl": "Karabük",
+  "revIlce": "Safranbolu",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Kastamonu",
+  "ilce": "Merkez",
+  "n": "Kastamonu Kalesi ve Nasrullah Külliyesi",
+  "kat": "Kale",
+  "lat": 41.37556,
+  "lng": 33.77056,
+  "wiki": "Kastamonu Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Kastamonu_Kalesi",
+  "not_": "12. yüzyıl Komnenos kalesi ve 1506 yapımı cami",
+  "title": "Kastamonu Kalesi",
+  "wd": {
+   "q": "Q28220008",
+   "d": 142,
+   "lat": 41.37444444,
+   "lng": 33.76972222,
+   "en": "Kastamonu Castle"
+  },
+  "osm": null,
+  "revIl": "Kastamonu",
+  "revIlce": "Atabeygazi Mahallesi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5107,
+    "n": "Kastamonu Müzesi",
+    "d": 476
+   }
+  ]
+ },
+ {
+  "il": "Kastamonu",
+  "ilce": "Kasaba",
+  "n": "Mahmut Bey Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.47944,
+  "lng": 33.68806,
+  "wiki": "Mahmut Bey Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Mahmut_Bey_Camii",
+  "not_": "UNESCO Dünya Mirası çivisiz ahşap cami (1366)",
+  "title": "Mahmut Bey Camii",
+  "wd": {
+   "q": "Q21526534",
+   "d": 121,
+   "lat": 41.480531,
+   "lng": 33.688017,
+   "en": "Mahmut Bey Mosque"
+  },
+  "osm": null,
+  "revIl": "Kastamonu",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Ordu",
+  "ilce": "Ünye",
+  "n": "Ünye Kalesi",
+  "kat": "Kale",
+  "lat": 41.10194,
+  "lng": 37.24306,
+  "wiki": "Ünye Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Ünye_Kalesi",
+  "not_": "2500 yıllık kaya mezarlı ve dehlizli kale",
+  "title": "Ünye Kalesi",
+  "wd": {
+   "q": "Q118151562",
+   "d": 586,
+   "lat": 41.09719444444445,
+   "lng": 37.240027777777776,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Ordu",
+  "revIlce": "Ünye",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Rize",
+  "ilce": "Çamlıhemşin",
+  "n": "Şenyuva (Çinçiva) Tarihi Taş Kemer Köprüsü",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.99472,
+  "lng": 40.96194,
+  "wiki": "Şenyuva Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Şenyuva_Köprüsü",
+  "not_": "1696 yapımı Fırtına Deresi üzerindeki tarihi köprü",
+  "title": "Şenyuva Köprüsü",
+  "wd": {
+   "q": "Q61076454",
+   "d": 1141,
+   "lat": 40.9974908067,
+   "lng": 40.9750244021,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Rize",
+  "revIlce": "Çamlıhemşin",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Samsun",
+  "ilce": "Vezirköprü",
+  "n": "Vezirköprü Tarihi Bedesteni ve Fazıl Ahmet Paşa Medresesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.14361,
+  "lng": 35.45694,
+  "wiki": "Vezirköprü",
+  "wl": "https://tr.wikipedia.org/wiki/Vezirköprü",
+  "not_": "17. yüzyıl Köprülü dönemi tarihi yapıları",
+  "title": "Vezirköprü",
+  "wd": {
+   "q": "Q2086353",
+   "d": 186,
+   "lat": 41.143611111111,
+   "lng": 35.454722222222,
+   "en": "Vezirköprü"
+  },
+  "osm": null,
+  "revIl": "Samsun",
+  "revIlce": "Vezirköprü",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Sinop",
+  "ilce": "Merkez",
+  "n": "Alaeddin Camii ve Pervane Medresesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 42.02694,
+  "lng": 35.14944,
+  "wiki": "Pervane Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Pervane_Medresesi",
+  "not_": "13. yüzyıl Anadolu Selçuklu eserleri",
+  "title": "Pervane Medresesi",
+  "wd": {
+   "q": "Q6001208",
+   "d": 93,
+   "lat": 42.02693,
+   "lng": 35.14831,
+   "en": "Pervane Medrese"
+  },
+  "osm": null,
+  "revIl": "Sinop",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5167,
+    "n": "Sinop Müzesi",
+    "d": 188
+   },
+   {
+    "id": 5166,
+    "n": "Sinop Arslantorunlar Etnografya Müzesi",
+    "d": 285
+   }
+  ]
+ },
+ {
+  "il": "Tokat",
+  "ilce": "Merkez",
+  "n": "Gökmedrese (Pervane Darüşşifası) ve Taşhan",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.31694,
+  "lng": 36.55194,
+  "wiki": "Gökmedrese (Tokat)",
+  "wl": "https://tr.wikipedia.org/wiki/Gökmedrese_(Tokat)",
+  "not_": "1277 yapımı Selçuklu medresesi ve Osmanlı hanı",
+  "title": "Gökmedrese (Tokat)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Tokat",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5178,
+    "n": "Tokat Latifoğlu Konağı",
+    "d": 332
+   },
+   {
+    "id": 5179,
+    "n": "Tokat Müzesi",
+    "d": 464
+   }
+  ]
+ },
+ {
+  "il": "Tokat",
+  "ilce": "Niksar",
+  "n": "Yağıbasan Medresesi (Niksar)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.59194,
+  "lng": 36.95194,
+  "wiki": "Yağıbasan Medresesi (Niksar)",
+  "wl": "https://tr.wikipedia.org/wiki/Yağıbasan_Medresesi_(Niksar)",
+  "not_": "1157 yapımı Anadolu'nun ilk medreselerinden",
+  "title": "Yağıbasan Medresesi (Niksar)",
+  "wd": {
+   "q": "Q113701299",
+   "d": 94,
+   "lat": 40.591388888888886,
+   "lng": 36.952777777777776,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Tokat",
+  "revIlce": "Niksar",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Trabzon",
+  "ilce": "Ortahisar",
+  "n": "Atatürk Köşkü (Soğuksu)",
+  "kat": "Müze",
+  "lat": 40.98694,
+  "lng": 39.69472,
+  "wiki": "Atatürk Köşkü (Trabzon)",
+  "wl": "https://tr.wikipedia.org/wiki/Atatürk_Köşkü_(Trabzon)",
+  "not_": "20. yüzyıl başı tarihi köşk",
+  "title": "Atatürk Köşkü (Trabzon)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Trabzon",
+  "revIlce": "Ortahisar",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Trabzon",
+  "ilce": "Ortahisar",
+  "n": "Trabzon Ayasofya Camii (Müzesi)",
+  "kat": "Diğer tarihi alan",
+  "lat": 41.00333,
+  "lng": 39.69611,
+  "wiki": "Ayasofya (Trabzon)",
+  "wl": "https://tr.wikipedia.org/wiki/Ayasofya_(Trabzon)",
+  "not_": "13. yüzyıl Trabzon İmparatorluğu freskli kilisesi",
+  "title": "Ayasofya (Trabzon)",
+  "wd": {
+   "q": "Q1568666",
+   "d": 0,
+   "lat": 41.003333333333,
+   "lng": 39.696111111111,
+   "en": "Hagia Sophia, Trabzon"
+  },
+  "osm": null,
+  "revIl": "Trabzon",
+  "revIlce": "Ortahisar",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Ağrı",
+  "ilce": "Doğubayazıt",
+  "n": "Ahmed-i Hani Türbesi ve Urartu Kalesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.52194,
+  "lng": 44.1325,
+  "wiki": "Ahmed-i Hani Türbesi",
+  "wl": "https://tr.wikipedia.org/wiki/Ahmed-i_Hani_Türbesi",
+  "not_": "İshak Paşa Sarayı sırtlarındaki tarihi türbe ve kale",
+  "title": "Ahmed-i Hani Türbesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Ağrı",
+  "revIlce": "Doğubayazıt",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5006,
+    "n": "Ağrı İshakpaşa Sarayı",
+    "d": 297
+   }
+  ]
+ },
+ {
+  "il": "Ardahan",
+  "ilce": "Çıldır",
+  "n": "Şeytan Kalesi",
+  "kat": "Kale",
+  "lat": 41.15361,
+  "lng": 43.15194,
+  "wiki": "Şeytan Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Şeytan_Kalesi",
+  "not_": "Karaçay Kanyonu üzerindeki Urartu dönemi kalesi",
+  "title": "Şeytan Kalesi",
+  "wd": {
+   "q": "Q12870139",
+   "d": 1729,
+   "lat": 41.1541,
+   "lng": 43.1313,
+   "en": "Şeytan Castle"
+  },
+  "osm": null,
+  "revIl": "Ardahan",
+  "revIlce": "Çıldır",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bingöl",
+  "ilce": "Solhan",
+  "n": "Zağ Mağaraları",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 38.89556,
+  "lng": 40.95806,
+  "wiki": "Zağ Mağaraları",
+  "wl": "https://tr.wikipedia.org/wiki/Zağ_Mağaraları",
+  "not_": "Murat Nehri vadisinde çok katlı kaya yerleşimi",
+  "title": "Zağ Mağaraları",
+  "wd": null,
+  "osm": null,
+  "revIl": "Bingöl",
+  "revIlce": "Solhan",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bitlis",
+  "ilce": "Ahlat",
+  "n": "Ahlat Selçuklu Meydan Mezarlığı",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.75806,
+  "lng": 42.49556,
+  "wiki": "Ahlat Selçuklu Mezarlığı",
+  "wl": "https://tr.wikipedia.org/wiki/Ahlat_Selçuklu_Mezarlığı",
+  "not_": "UNESCO geçici listesindeki anıtsal şahideli mezar taşları",
+  "title": "Ahlat Selçuklu Mezarlığı",
+  "wd": {
+   "q": "Q19610409",
+   "d": 3706,
+   "lat": 38.7425195,
+   "lng": 42.4577594,
+   "en": "Tombstones of Ahlat"
+  },
+  "osm": null,
+  "revIl": "Bitlis",
+  "revIlce": "Ahlat",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Bitlis",
+  "ilce": "Merkez",
+  "n": "Bitlis Kalesi ve İhlasiye Medresesi",
+  "kat": "Kale",
+  "lat": 38.40139,
+  "lng": 42.10806,
+  "wiki": "Bitlis Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Bitlis_Kalesi",
+  "not_": "Büyük İskender dönemine uzanan kale ve Selçuklu medresesi",
+  "title": "Bitlis Kalesi",
+  "wd": {
+   "q": "Q6052467",
+   "d": 49,
+   "lat": 38.40152777777778,
+   "lng": 42.107527777777776,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Bitlis",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8162,
+    "n": "Bitlis Kalesi",
+    "d": 58
+   }
+  ]
+ },
+ {
+  "il": "Elazığ",
+  "ilce": "Merkez",
+  "n": "Harput Kalesi (Süt Kalesi) ve Harput Ulu Camii",
+  "kat": "Kale",
+  "lat": 38.70444,
+  "lng": 39.25694,
+  "wiki": "Harput Kalesi",
+  "wl": "https://tr.wikipedia.org/wiki/Harput_Kalesi",
+  "not_": "Urartu kalesi ve eğik minareli Artuklu camii",
+  "title": "Harput Kalesi",
+  "wd": {
+   "q": "Q6017381",
+   "d": 122,
+   "lat": 38.7034,
+   "lng": 39.2574,
+   "en": "Harput Castle"
+  },
+  "osm": null,
+  "revIl": "Elazığ",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 52,
+    "n": "Harput Kalesi",
+    "d": 47
+   }
+  ]
+ },
+ {
+  "il": "Erzincan",
+  "ilce": "Kemaliye",
+  "n": "Kemaliye (Eğin) Tarihi Evleri ve Karanlık Kanyon",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.26194,
+  "lng": 38.49694,
+  "wiki": "Kemaliye",
+  "wl": "https://tr.wikipedia.org/wiki/Kemaliye",
+  "not_": "UNESCO geçici listesindeki ahşap/taş sivil mimari",
+  "title": "Kemaliye",
+  "wd": {
+   "q": "Q1000823",
+   "d": 125,
+   "lat": 39.260833333333,
+   "lng": 38.496666666667,
+   "en": "Kemaliye"
+  },
+  "osm": null,
+  "revIl": "Erzincan",
+  "revIlce": "Kemaliye",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Erzurum",
+  "ilce": "Yakutiye",
+  "n": "Yakutiye Medresesi ve Üç Kümbetler",
+  "kat": "Müze",
+  "lat": 39.90667,
+  "lng": 41.27222,
+  "wiki": "Yakutiye Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Yakutiye_Medresesi",
+  "not_": "1310 yapımı medrese ve Saltuklu anıt mezarları",
+  "title": "Yakutiye Medresesi",
+  "wd": {
+   "q": "Q15818405",
+   "d": 34,
+   "lat": 39.906395,
+   "lng": 41.272049,
+   "en": "Yakutiye Medrese"
+  },
+  "osm": null,
+  "revIl": "Erzurum",
+  "revIlce": "Yakutiye",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5066,
+    "n": "Erzurum Atatürk Evi Müzesi",
+    "d": 282
+   }
+  ]
+ },
+ {
+  "il": "Erzurum",
+  "ilce": "Yakutiye",
+  "n": "Çifte Minareli Medrese (Erzurum)",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.90583,
+  "lng": 41.27806,
+  "wiki": "Çifte Minareli Medrese (Erzurum)",
+  "wl": "https://tr.wikipedia.org/wiki/Çifte_Minareli_Medrese_(Erzurum)",
+  "not_": "13. yüzyıl sonu İlhanlı/Selçuklu anıtsal medresesi",
+  "title": "Çifte Minareli Medrese (Erzurum)",
+  "wd": {
+   "q": "Q8077698",
+   "d": 25,
+   "lat": 39.905806,
+   "lng": 41.278357,
+   "en": "Çifte Minareli Medrese, Erzurum"
+  },
+  "osm": null,
+  "revIl": "Erzurum",
+  "revIlce": "Yakutiye",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 53,
+    "n": "Erzurum Kalesi",
+    "d": 214
+   },
+   {
+    "id": 5065,
+    "n": "Erzurum Müzesi",
+    "d": 268
+   }
+  ]
+ },
+ {
+  "il": "Erzurum",
+  "ilce": "Uzundere",
+  "n": "Öşvank Kilisesi (Öşkvank Manastırı)",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.61528,
+  "lng": 41.54694,
+  "wiki": "Öşvank Manastırı",
+  "wl": "https://tr.wikipedia.org/wiki/Öşvank_Manastırı",
+  "not_": "963-973 yılları arasında inşa edilen kubbeli manastır",
+  "title": "Öşvank Manastırı",
+  "wd": null,
+  "osm": null,
+  "revIl": "Erzurum",
+  "revIlce": "Uzundere",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Hakkari",
+  "ilce": "Merkez",
+  "n": "Meydan Medresesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.57361,
+  "lng": 43.73694,
+  "wiki": "Meydan Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Meydan_Medresesi",
+  "not_": "1700 yapımı iki katlı taş medrese",
+  "title": "Meydan Medresesi",
+  "wd": null,
+  "osm": null,
+  "revIl": "Hakkâri",
+  "revIlce": "Dağgöl Mahallesi",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Iğdır",
+  "ilce": "Karakoyunlu",
+  "n": "Koç Başlı Mezar Taşları Açık Hava Müzesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 39.97694,
+  "lng": 44.17806,
+  "wiki": "Iğdır",
+  "wl": "https://tr.wikipedia.org/wiki/Iğdır",
+  "not_": "Karakoyunlu ve Akkoyunlu dönemi anıt mezar taşları",
+  "title": "Iğdır",
+  "wd": {
+   "q": "Q483331",
+   "d": 12794,
+   "lat": 39.92371,
+   "lng": 44.045,
+   "en": "Iğdır"
+  },
+  "osm": null,
+  "revIl": "Iğdır",
+  "revIlce": "Karakoyunlu",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Iğdır",
+  "ilce": "Tuzluca",
+  "n": "Tuzluca Tuz Mağaraları",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.04306,
+  "lng": 43.65194,
+  "wiki": "Tuzluca Tuz Mağaraları",
+  "wl": "https://tr.wikipedia.org/wiki/Tuzluca_Tuz_Mağaraları",
+  "not_": "Tarihi kaya tuzu galerileri",
+  "title": "Tuzluca Tuz Mağaraları",
+  "wd": null,
+  "osm": null,
+  "revIl": "Iğdır",
+  "revIlce": "Tuzluca",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Kars",
+  "ilce": "Merkez",
+  "n": "Fethiye Camii (Aleksandr Nevski Katedrali) ve Taş Köprü",
+  "kat": "Diğer tarihi alan",
+  "lat": 40.60694,
+  "lng": 43.09361,
+  "wiki": "Fethiye Camii (Kars)",
+  "wl": "https://tr.wikipedia.org/wiki/Fethiye_Camii_(Kars)",
+  "not_": "19. yüzyıl Baltık mimarisi ve 1579 yapımı Osmanlı köprüsü",
+  "title": "Fethiye Camii (Kars)",
+  "wd": {
+   "q": "Q56244780",
+   "d": 826,
+   "lat": 40.600952,
+   "lng": 43.0993964,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Kars",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8053,
+    "n": "Kars Kalesi",
+    "d": 781
+   },
+   {
+    "id": 5106,
+    "n": "Kars Müzesi",
+    "d": 1565
+   }
+  ]
+ },
+ {
+  "il": "Malatya",
+  "ilce": "Battalgazi",
+  "n": "Arslantepe Höyüğü Ören Yeri",
+  "kat": "Antik kent / ören yeri",
+  "lat": 38.38194,
+  "lng": 38.36111,
+  "wiki": "Arslantepe Höyüğü",
+  "wl": "https://tr.wikipedia.org/wiki/Arslantepe_Höyüğü",
+  "not_": "UNESCO Dünya Mirası MÖ 3300 kerpiç saray kompleksi",
+  "title": "Arslantepe Höyüğü",
+  "wd": null,
+  "osm": null,
+  "revIl": "Malatya",
+  "revIlce": "Battalgazi",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 72,
+    "n": "Arslantepe Ören Yeri",
+    "d": 102
+   }
+  ]
+ },
+ {
+  "il": "Malatya",
+  "ilce": "Battalgazi",
+  "n": "Battalgazi Ulu Camii ve Silahtar Mustafa Paşa Kervansarayı",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.42306,
+  "lng": 38.36694,
+  "wiki": "Malatya Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Malatya_Ulu_Camii",
+  "not_": "1224 yapımı Anadolu Selçuklu camii ve 1637 yapımı kervansaray",
+  "title": "Malatya Ulu Camii",
+  "wd": {
+   "q": "Q98091595",
+   "d": 285,
+   "lat": 38.4205,
+   "lng": 38.3668,
+   "en": "Great Mosque of Malatya"
+  },
+  "osm": null,
+  "revIl": "Malatya",
+  "revIlce": "Battalgazi",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Muş",
+  "ilce": "Merkez",
+  "n": "Murat Köprüsü (Tarihi Murat Köprüsü)",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.80306,
+  "lng": 41.48806,
+  "wiki": "Tarihi Murat Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Tarihi_Murat_Köprüsü",
+  "not_": "13. yüzyıl Selçuklu dönemi 12 gözlü taş köprü",
+  "title": "Tarihi Murat Köprüsü",
+  "wd": null,
+  "osm": null,
+  "revIl": "Muş",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Van",
+  "ilce": "İpekyolu",
+  "n": "Hüsrev Paşa Camii ve Kaya Çelebi Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.50194,
+  "lng": 43.34194,
+  "wiki": "Hüsrev Paşa Camii (Van)",
+  "wl": "https://tr.wikipedia.org/wiki/Hüsrev_Paşa_Camii_(Van)",
+  "not_": "1567 yapımı Mimar Sinan eseri külliye",
+  "title": "Hüsrev Paşa Camii (Van)",
+  "wd": null,
+  "osm": null,
+  "revIl": "Van",
+  "revIlce": "İpekyolu",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 127,
+    "n": "Van Kalesi",
+    "d": 197
+   },
+   {
+    "id": 5183,
+    "n": "Van Müzesi",
+    "d": 260
+   }
+  ]
+ },
+ {
+  "il": "Adıyaman",
+  "ilce": "Kahta",
+  "n": "Cendere Köprüsü ve Arsameia Ören Yeri",
+  "kat": "Antik kent / ören yeri",
+  "lat": 37.93194,
+  "lng": 38.60806,
+  "wiki": "Cendere Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Cendere_Köprüsü",
+  "not_": "MS 2. yüzyıl Roma köprüsü ve Kommagene yazıtları",
+  "title": "Cendere Köprüsü",
+  "wd": {
+   "q": "Q1058264",
+   "d": 115,
+   "lat": 37.93292,
+   "lng": 38.60849,
+   "en": "Severan Bridge"
+  },
+  "osm": null,
+  "revIl": "Adıyaman",
+  "revIlce": "Kâhta",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Batman",
+  "ilce": "Hasankeyf",
+  "n": "Hasankeyf Tarihi ve Arkeolojik Alanı",
+  "kat": "Antik kent / ören yeri",
+  "lat": 37.71306,
+  "lng": 41.41194,
+  "wiki": "Hasankeyf",
+  "wl": "https://tr.wikipedia.org/wiki/Hasankeyf",
+  "not_": "Dicle kıyısında mağara yerleşimleri ve taşınan tarihi anıtlar",
+  "title": "Hasankeyf",
+  "wd": {
+   "q": "Q756957",
+   "d": 1980,
+   "lat": 37.730555555555554,
+   "lng": 41.416111111111114,
+   "en": "Hasankeyf"
+  },
+  "osm": null,
+  "revIl": "Batman",
+  "revIlce": "Hasankeyf",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 39,
+    "n": "Hasankeyf Ören Yeri",
+    "d": 189
+   }
+  ]
+ },
+ {
+  "il": "Batman",
+  "ilce": "Kozluk",
+  "n": "Malabadi Köprüsü",
+  "kat": "Diğer tarihi alan",
+  "lat": 38.15361,
+  "lng": 41.20361,
+  "wiki": "Malabadi Köprüsü",
+  "wl": "https://tr.wikipedia.org/wiki/Malabadi_Köprüsü",
+  "not_": "1147 yapımı dünyanın en geniş taş kemerli köprülerinden",
+  "title": "Malabadi Köprüsü",
+  "wd": {
+   "q": "Q3397053",
+   "d": 18,
+   "lat": 38.15348,
+   "lng": 41.20373,
+   "en": "Malabadi Bridge"
+  },
+  "osm": null,
+  "revIl": "Diyarbakır",
+  "revIlce": "Silvan",
+  "ilOk": false,
+  "tekrar": []
+ },
+ {
+  "il": "Diyarbakır",
+  "ilce": "Sur",
+  "n": "Diyarbakır Surları, Hevsel Bahçeleri ve On Gözlü Köprü",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.88722,
+  "lng": 40.22806,
+  "wiki": "Diyarbakır Surları",
+  "wl": "https://tr.wikipedia.org/wiki/Diyarbakır_Surları",
+  "not_": "UNESCO Dünya Mirası bazalt surlar ve 1065 yapımı köprü",
+  "title": "Diyarbakır Surları",
+  "wd": null,
+  "osm": null,
+  "revIl": "Diyarbakır",
+  "revIlce": "Yenişehir",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Diyarbakır",
+  "ilce": "Sur",
+  "n": "Diyarbakır Ulu Camii ve Hasan Paşa Hanı",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.91278,
+  "lng": 40.23611,
+  "wiki": "Diyarbakır Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Diyarbakır_Ulu_Camii",
+  "not_": "Anadolu'nun en eski camilerinden ve 1575 yapımı tarihi han",
+  "title": "Diyarbakır Ulu Camii",
+  "wd": {
+   "q": "Q3675546",
+   "d": 67,
+   "lat": 37.912222222222,
+   "lng": 40.235833333333,
+   "en": "Great Mosque of Diyarbakır"
+  },
+  "osm": null,
+  "revIl": "Diyarbakır",
+  "revIlce": "Sur",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5055,
+    "n": "Diyarbakır Cahit Sıtkı Tarancı Evi Etnoğtafya Müzesi",
+    "d": 64
+   },
+   {
+    "id": 5058,
+    "n": "Diyarbakır Ziya Gökalp Müzesi",
+    "d": 362
+   }
+  ]
+ },
+ {
+  "il": "Gaziantep",
+  "ilce": "Şahinbey",
+  "n": "Tarihi Bakırcılar Çarşısı ve Bey Mahallesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.06306,
+  "lng": 37.38194,
+  "wiki": "Bey Mahallesi, Şahinbey",
+  "wl": "https://tr.wikipedia.org/wiki/Bey_Mahallesi,_Şahinbey",
+  "not_": "Geleneksel Antep taş konakları ve zanaat çarşısı",
+  "title": "Bey Mahallesi, Şahinbey",
+  "wd": null,
+  "osm": null,
+  "revIl": "Gaziantep",
+  "revIlce": "Şahinbey",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8007,
+    "n": "Gaziantep Kalesi",
+    "d": 397
+   }
+  ]
+ },
+ {
+  "il": "Kilis",
+  "ilce": "Merkez",
+  "n": "Kilis Ulu Camii ve Tarihi Sabunhaneler",
+  "kat": "Diğer tarihi alan",
+  "lat": 36.71611,
+  "lng": 37.11528,
+  "wiki": "Kilis Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Kilis_Ulu_Camii",
+  "not_": "1388 yapımı Memlük dönemi camii ve taş dokusu",
+  "title": "Kilis Ulu Camii",
+  "wd": {
+   "q": "Q97924889",
+   "d": 289,
+   "lat": 36.713517,
+   "lng": 37.115167,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Kilis",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Mardin",
+  "ilce": "Artuklu",
+  "n": "Deyrulzafaran Manastırı",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 37.3125,
+  "lng": 40.79361,
+  "wiki": "Deyrüzzaferân Manastırı",
+  "wl": "https://tr.wikipedia.org/wiki/Deyrüzzaferân_Manastırı",
+  "not_": "5. yüzyıldan kalma tarihi Süryani manastırı",
+  "title": "Deyrüzzaferân Manastırı",
+  "wd": {
+   "q": "Q1776325",
+   "d": 1461,
+   "lat": 37.299388888889,
+   "lng": 40.792611111111,
+   "en": "Mor Hananyo Monastery"
+  },
+  "osm": null,
+  "revIl": "Mardin",
+  "revIlce": "Artuklu",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Mardin",
+  "ilce": "Midyat",
+  "n": "Mor Gabriel Manastırı ve Tarihi Midyat Konakları",
+  "kat": "Kaya kilisesi, manastır, yeraltı şehri",
+  "lat": 37.32361,
+  "lng": 41.53806,
+  "wiki": "Mor Gabriel Manastırı",
+  "wl": "https://tr.wikipedia.org/wiki/Mor_Gabriel_Manastırı",
+  "not_": "397 yılında kurulan dünyanın en eski Süryani manastırlarından",
+  "title": "Mor Gabriel Manastırı",
+  "wd": {
+   "q": "Q1434981",
+   "d": 207,
+   "lat": 37.321777777778,
+   "lng": 41.5385,
+   "en": "Mor Gabriel Monastery"
+  },
+  "osm": null,
+  "revIl": "Mardin",
+  "revIlce": "Midyat",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Mardin",
+  "ilce": "Artuklu",
+  "n": "Zinciriye Medresesi ve Kasımiye Medresesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.31361,
+  "lng": 40.73528,
+  "wiki": "Zinciriye Medresesi",
+  "wl": "https://tr.wikipedia.org/wiki/Zinciriye_Medresesi",
+  "not_": "14-15. yüzyıl Artuklu/Akkoyunlu taş işçiliği şaheserleri",
+  "title": "Zinciriye Medresesi",
+  "wd": {
+   "q": "Q97321202",
+   "d": null,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Mardin",
+  "revIlce": "Artuklu",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 5135,
+    "n": "Mardin Müzesi",
+    "d": 61
+   }
+  ]
+ },
+ {
+  "il": "Siirt",
+  "ilce": "Merkez",
+  "n": "Siirt Ulu Camii",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.92694,
+  "lng": 41.94694,
+  "wiki": "Siirt Ulu Camii",
+  "wl": "https://tr.wikipedia.org/wiki/Siirt_Ulu_Camii",
+  "not_": "1129 yapımı Büyük Selçuklu eseri",
+  "title": "Siirt Ulu Camii",
+  "wd": {
+   "q": "Q98091621",
+   "d": 253,
+   "lat": 37.92505555555555,
+   "lng": 41.94533333333333,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Siirt",
+  "revIlce": "",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Siirt",
+  "ilce": "Tillo",
+  "n": "İsmail Fakirullah ve İbrahim Hakkı Hazretleri Türbesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.94806,
+  "lng": 42.01194,
+  "wiki": "İsmail Fakirullah Türbesi",
+  "wl": "https://tr.wikipedia.org/wiki/İsmail_Fakirullah_Türbesi",
+  "not_": "Işık Hadisesi astronomik düzeneğiyle ünlü tarihi türbe",
+  "title": "İsmail Fakirullah Türbesi",
+  "wd": {
+   "q": "Q21528395",
+   "d": 224,
+   "lat": 37.94913888888889,
+   "lng": 42.00977777777778,
+   "en": "Tomb of İsmail Fakirullah"
+  },
+  "osm": null,
+  "revIl": "Siirt",
+  "revIlce": "Tillo",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Şanlıurfa",
+  "ilce": "Eyyübiye",
+  "n": "Balıklıgöl (Halil-ür Rahman ve Rızvaniye Külliyeleri)",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.14778,
+  "lng": 38.78444,
+  "wiki": "Balıklıgöl",
+  "wl": "https://tr.wikipedia.org/wiki/Balıklıgöl",
+  "not_": "Tarihi külliyeler ve kutsal göl kompleksi",
+  "title": "Balıklıgöl",
+  "wd": {
+   "q": "Q805908",
+   "d": 0,
+   "lat": 37.14777778,
+   "lng": 38.78444444,
+   "en": "Balıklıgöl"
+  },
+  "osm": null,
+  "revIl": "Şanlıurfa",
+  "revIlce": "Eyyübiye",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 151,
+    "n": "Şanlıurfa Kalesi",
+    "d": 232
+   },
+   {
+    "id": 5172,
+    "n": "Şanlıurfa E Mozaik Müzesi",
+    "d": 388
+   }
+  ]
+ },
+ {
+  "il": "Şanlıurfa",
+  "ilce": "Halfeti",
+  "n": "Eski Halfeti (Batık Kent)",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.24556,
+  "lng": 37.86806,
+  "wiki": "Halfeti",
+  "wl": "https://tr.wikipedia.org/wiki/Halfeti",
+  "not_": "Fırat kıyısında sular altında kalan tarihi taş yerleşim",
+  "title": "Halfeti",
+  "wd": {
+   "q": "Q258838",
+   "d": 133,
+   "lat": 37.24444444444445,
+   "lng": 37.868611111111115,
+   "en": "Halfeti"
+  },
+  "osm": null,
+  "revIl": "Şanlıurfa",
+  "revIlce": "Halfeti",
+  "ilOk": true,
+  "tekrar": []
+ },
+ {
+  "il": "Şırnak",
+  "ilce": "Cizre",
+  "n": "Kırmızı Medrese ve Nuh Peygamber Türbesi",
+  "kat": "Diğer tarihi alan",
+  "lat": 37.32694,
+  "lng": 42.19056,
+  "wiki": "Kırmızı Medrese",
+  "wl": "https://tr.wikipedia.org/wiki/Kırmızı_Medrese",
+  "not_": "15. yüzyıl Cizre beyleri dönemi tarihi yapıları",
+  "title": "Kırmızı Medrese",
+  "wd": {
+   "q": "Q6007763",
+   "d": 283,
+   "lat": 37.3252258,
+   "lng": 42.1881981,
+   "en": ""
+  },
+  "osm": null,
+  "revIl": "Şırnak",
+  "revIlce": "Cizre",
+  "ilOk": true,
+  "tekrar": [
+   {
+    "id": 8125,
+    "n": "Cizre Kalesi",
+    "d": 354
+   }
+  ]
+ }
+]
