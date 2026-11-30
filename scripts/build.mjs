@@ -506,7 +506,7 @@ async function overpass(q, rounds = 2) {
    Bakanlık listesine sonradan girenler (500 m içinde) burada tekrar etmesin. */
 const DIGER = fs.existsSync('veri/diger.json') ? JSON.parse(fs.readFileSync('veri/diger.json', 'utf8')) : [];
 const resmi = BASE.concat(MUZE.filter(m => !m.yok));
-const dig = DIGER.filter(d => d.src !== 'osm+wd' || !resmi.some(b => hav([b.lat, b.lng], [d.lat, d.lng]) < 500)) /* adı denetlenmiş (src:'wd') yerler müzenin yanında olsa da kalır */.map(({ wt, ...o }) => wt ? { ...o, tw: wt } : o);
+const dig = DIGER.filter(d => d.src !== 'osm+wd' || !resmi.some(b => hav([b.lat, b.lng], [d.lat, d.lng]) < 500)) /* adı denetlenmiş (src:'wd') yerler müzenin yanında olsa da kalır */.map(({ wt, kk, ...o }) => wt ? { ...o, tw: wt } : o);
 let EV = prevEv;
 const doEV = process.env.EV === '1' || !prevEv;
 if (!doEV) console.log('Şarj/otopark verisi bu çalıştırmada yenilenmiyor (haftalık).');
