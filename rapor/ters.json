@@ -1,0 +1,252 @@
+[
+ {
+  "id": 8533,
+  "p": [
+   40.025482,
+   30.179296
+  ],
+  "il": "Bilecik",
+  "ilce": "Söğüt",
+  "ad": "Sırhoca, Söğüt, Bilecik, Marmara Bölgesi, 11655, Türkiye"
+ },
+ {
+  "id": 8538,
+  "p": [
+   40.974119,
+   27.50995
+  ],
+  "il": "Tekirdağ",
+  "ilce": "Süleymanpaşa",
+  "ad": "Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi, Türkiye"
+ },
+ {
+  "id": 8540,
+  "p": [
+   40.664631,
+   29.297526
+  ],
+  "il": "Yalova",
+  "ilce": "Yalova Belediye sınırı",
+  "ad": "Yalova Belediye sınırı, Yalova Merkez, Yalova, Marmara Bölgesi, Türkiye"
+ },
+ {
+  "id": 8542,
+  "p": [
+   39.012722,
+   30.569592
+  ],
+  "il": "Afyonkarahisar",
+  "ilce": "İhsaniye",
+  "ad": "Ayazini, İhsaniye, Afyonkarahisar, Ege Bölgesi, Türkiye"
+ },
+ {
+  "id": 8543,
+  "p": [
+   37.631759,
+   27.178411
+  ],
+  "il": "Aydın",
+  "ilce": "Söke",
+  "ad": "Doğanbey Mahallesi, Söke, Aydın, Ege Bölgesi, Türkiye"
+ },
+ {
+  "id": 8546,
+  "p": [
+   37.828564,
+   29.66568
+  ],
+  "il": "Denizli",
+  "ilce": "Çardak",
+  "ad": "Saray, Çardak, Denizli, Ege Bölgesi, 20360, Türkiye"
+ },
+ {
+  "id": 8549,
+  "p": [
+   38.407858,
+   29.484833
+  ],
+  "il": "Uşak",
+  "ilce": "Karahallı",
+  "ad": "Karayakuplu, Karahallı, Uşak, Ege Bölgesi, Türkiye"
+ },
+ {
+  "id": 8553,
+  "p": [
+   37.26878,
+   36.487798
+  ],
+  "il": "Osmaniye",
+  "ilce": "Düziçi",
+  "ad": "Gökçayır, Düziçi, Osmaniye, Akdeniz Bölgesi, 80600, Türkiye"
+ },
+ {
+  "id": 8556,
+  "p": [
+   40.60103,
+   33.60329
+  ],
+  "il": "Çankırı",
+  "ilce": "Aksu Mahallesi",
+  "ad": "Aksu, Aksu Mahallesi, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi, 18200, Türkiye"
+ },
+ {
+  "id": 8562,
+  "p": [
+   39.580838,
+   33.429303
+  ],
+  "il": "Kırıkkale",
+  "ilce": "Karakeçili Belediyesi",
+  "ad": "Zafer Mahallesi, Karakeçili Belediyesi, Karakeçili, Kırıkkale, İç Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8566,
+  "p": [
+   40.785554,
+   41.747345
+  ],
+  "il": "Artvin",
+  "ilce": "Yusufeli",
+  "ad": "İşhan, Yusufeli, Artvin, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8570,
+  "p": [
+   40.275912,
+   38.507192
+  ],
+  "il": "Giresun",
+  "ilce": "Şebinkarahisar",
+  "ad": "Yıltarıç, Şebinkarahisar, Giresun, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8572,
+  "p": [
+   41.282126,
+   32.685039
+  ],
+  "il": "Karabük",
+  "ilce": "Safranbolu",
+  "ad": "Gayza, Safranbolu, Karabük, Karadeniz Bölgesi, 78600, Türkiye"
+ },
+ {
+  "id": 8573,
+  "p": [
+   41.097127,
+   37.240132
+  ],
+  "il": "Ordu",
+  "ilce": "Ünye",
+  "ad": "Güzelkale Mahallesi, Ünye, Ordu, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8574,
+  "p": [
+   40.997491,
+   40.975024
+  ],
+  "il": "Rize",
+  "ilce": "Çamlıhemşin",
+  "ad": "Şenyuva, Çamlıhemşin, Rize, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8576,
+  "p": [
+   40.979785,
+   39.697459
+  ],
+  "il": "Trabzon",
+  "ilce": "Ortahisar",
+  "ad": "Çamlık, Soğuksu Mahallesi, Bengisu, Ortahisar, Trabzon, Karadeniz Bölgesi, 61060, Türkiye"
+ },
+ {
+  "id": 8578,
+  "p": [
+   41.154065,
+   43.132064
+  ],
+  "il": "Ardahan",
+  "ilce": "Çıldır",
+  "ad": "Yıldırımtepe, Çıldır, Ardahan, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8581,
+  "p": [
+   40.614007,
+   41.542723
+  ],
+  "il": "Erzurum",
+  "ilce": "Uzundere",
+  "ad": "Çamlıyamaç Mahallesi, Uzundere, Erzurum, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8582,
+  "p": [
+   37.567451,
+   43.743904
+  ],
+  "il": "Hakkâri",
+  "ilce": "Hakkari Merkez",
+  "ad": "Medrese, Hakkari Merkez, Hakkâri, Doğu Anadolu Bölgesi, 30000, Türkiye"
+ },
+ {
+  "id": 8586,
+  "p": [
+   38.862892,
+   41.512817
+  ],
+  "il": "Muş",
+  "ilce": "Muş Merkez",
+  "ad": "Muratgören, Muş Merkez, Muş, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8587,
+  "p": [
+   38.497853,
+   43.340745
+  ],
+  "il": "Van",
+  "ilce": "İpekyolu",
+  "ad": "Yalı Mahallesi, Van, İpekyolu, Van, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8590,
+  "p": [
+   37.06225,
+   37.386421
+  ],
+  "il": "Gaziantep",
+  "ilce": "Şahinbey",
+  "ad": "Alaybey Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8591,
+  "p": [
+   37.299443,
+   40.792831
+  ],
+  "il": "Mardin",
+  "ilce": "Artuklu",
+  "ad": "Eskikale, Artuklu, Mardin, Güneydoğu Anadolu Bölgesi, 47100, Türkiye"
+ },
+ {
+  "id": 8592,
+  "p": [
+   37.31423,
+   40.739883
+  ],
+  "il": "Mardin",
+  "ilce": "Artuklu",
+  "ad": "Medrese Mah., Medrese Mahallesi, Artuklu, Mardin, Güneydoğu Anadolu Bölgesi, 47100, Türkiye"
+ },
+ {
+  "id": 0,
+  "p": [
+   40.545,
+   39.40306
+  ],
+  "il": "Gümüşhane",
+  "ilce": "Torul",
+  "ad": "Karaca, Cebeli, Torul, Gümüşhane, Karadeniz Bölgesi, Türkiye"
+ }
+]
