@@ -1,0 +1,2416 @@
+[
+ {
+  "id": 8533,
+  "n": "Ertuğrul Gazi Türbesi",
+  "il": "Bilecik",
+  "q": [
+   "Ertuğrul Gazi Türbesi"
+  ],
+  "eski": [
+   40.01583,
+   30.18111
+  ],
+  "yeni": [
+   40.01583,
+   30.18111
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Ertuğrul Gazi Türbesi",
+    "ad": "Ertuğrul Gazi Türbesi, Ertuğrul Gazi Caddesi, Söğüt, Bilecik, Marmara Bölgesi, 11600, Türkiye",
+    "t": "historic/monument",
+    "lat": 40.0254817,
+    "lng": 30.1792958,
+    "dEski": 1084,
+    "dYeni": 1084
+   }
+  ],
+  "wd": [
+   {
+    "q": "Ertuğrul Gazi Türbesi",
+    "id": "Q6085562",
+    "ad": "Ertuğrul Gazi Türbesi",
+    "lat": 40.0255,
+    "lng": 30.1794,
+    "dEski": 1085,
+    "dYeni": 1085
+   },
+   {
+    "q": "Ertuğrul Gazi Türbesi",
+    "id": "Q127643005",
+    "ad": "Ertuğrul Gazi Türbesi",
+    "lat": 40.0117264,
+    "lng": 30.1797867,
+    "dEski": 470,
+    "dYeni": 470
+   },
+   {
+    "q": "Ertuğrul Gazi Türbesi",
+    "id": "Q134734736",
+    "ad": "Ertuğrul Gazi Türbesi Haziresi",
+    "lat": 40.0256042,
+    "lng": 30.1792507,
+    "dEski": 1098,
+    "dYeni": 1098
+   },
+   {
+    "q": "Ertuğrul Gazi Türbesi",
+    "id": "Q130683942",
+    "ad": "Ertuğrul Gazi Türbesi Çeşmesi 3",
+    "lat": 40.0258408,
+    "lng": 30.1796188,
+    "dEski": 1120,
+    "dYeni": 1120
+   }
+  ],
+  "rev": "Ertuğrul Gazi Caddesi, Sırhoca, Söğüt, Bilecik, Marmara Bölgesi, 11655, Türkiye"
+ },
+ {
+  "id": 8534,
+  "n": "Bozcaada Kalesi",
+  "il": "Çanakkale",
+  "q": [
+   "Bozcaada Kalesi"
+  ],
+  "eski": [
+   39.83694,
+   26.07194
+  ],
+  "yeni": [
+   39.83694,
+   26.07194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Bozcaada Kalesi",
+    "ad": "Bozcaada Kalesi, Bozcaada Anıt Meydanı, Alaybey, Bozcaada, Çanakkale, Marmara Bölgesi, 17680, Türkiye",
+    "t": "historic/fort",
+    "lat": 39.8361565,
+    "lng": 26.072448,
+    "dEski": 97,
+    "dYeni": 97
+   }
+  ],
+  "wd": [
+   {
+    "q": "Bozcaada Kalesi",
+    "id": "Q6050068",
+    "ad": "Bozcaada Kalesi",
+    "lat": 39.83333333,
+    "lng": 26.06666667,
+    "dEski": 603,
+    "dYeni": 603
+   }
+  ],
+  "rev": "Mektep Arkası Sokak, Cumhuriyet, Bozcaada, Çanakkale, Marmara Bölgesi, 17680, Türkiye"
+ },
+ {
+  "id": 8535,
+  "n": "Çanakkale Şehitler Abidesi ve Tarihi Yarımada",
+  "il": "Çanakkale",
+  "q": [
+   "Çanakkale Şehitler Abidesi ve Tarihi Yarımada",
+   "Çanakkale Şehitler Abidesi",
+   "Yarımada"
+  ],
+  "eski": [
+   40.05028,
+   26.21806
+  ],
+  "yeni": [
+   40.05083,
+   26.21861
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "Çanakkale Şehitler Abidesi",
+    "ad": "Çanakkale Şehitler Abidesi, D550, Seddülbahir Köyü, Eceabat, Çanakkale, Marmara Bölgesi, Türkiye",
+    "t": "building/yes",
+    "lat": 40.0498172,
+    "lng": 26.2183522,
+    "dEski": 57,
+    "dYeni": 115
+   },
+   {
+    "q": "Yarımada",
+    "ad": "Yarımada Kasabı, Büyük Cami Sokak, Camiikebir, Camiikebir Mahallesi, Gelibolu, Çanakkale, Marmara Bölgesi, 175",
+    "t": "shop/butcher",
+    "lat": 40.4080415,
+    "lng": 26.6726171,
+    "dEski": 55422,
+    "dYeni": 55346
+   }
+  ],
+  "wd": [
+   {
+    "q": "Çanakkale Şehitler Abidesi",
+    "id": "Q8077504",
+    "ad": "Çanakkale Şehitleri Anıtı",
+    "lat": 40.050164,
+    "lng": 26.21928,
+    "dEski": 105,
+    "dYeni": 93
+   }
+  ],
+  "rev": "D550, Seddülbahir Köyü, Eceabat, Çanakkale, Marmara Bölgesi, Türkiye"
+ },
+ {
+  "id": 8536,
+  "n": "Sokullu Mehmet Paşa Külliyesi",
+  "il": "Kırklareli",
+  "q": [
+   "Sokullu Mehmet Paşa Külliyesi"
+  ],
+  "eski": [
+   41.40556,
+   27.35694
+  ],
+  "yeni": [
+   41.40556,
+   27.35694
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Sokullu Mehmet Paşa Külliyesi",
+    "id": "Q128122389",
+    "ad": "Sokullu Mehmet Paşa Hamamı",
+    "lat": 41.408166666666666,
+    "lng": 27.351777777777777,
+    "dEski": 519,
+    "dYeni": 519
+   }
+  ],
+  "rev": "Fatih 3. Ara Sokak, Yeni Mahalle, Lüleburgaz, Kırklareli, Marmara Bölgesi, 39750, Türkiye"
+ },
+ {
+  "id": 8537,
+  "n": "Taraklı Tarihi Evleri ve Yunus Paşa Camii",
+  "il": "Sakarya",
+  "q": [
+   "Taraklı Tarihi Evleri ve Yunus Paşa Camii",
+   "Taraklı Tarihi Evleri",
+   "Yunus Paşa Camii"
+  ],
+  "eski": [
+   40.3975,
+   30.49306
+  ],
+  "yeni": [
+   40.3975,
+   30.49306
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Yunus Paşa Camii",
+    "ad": "Kurşunlu Camii, Alt Rüştüye Sokak, Ulucamii, Taraklı, Sakarya, Marmara Bölgesi, Türkiye",
+    "t": "amenity/place_of_worship",
+    "lat": 40.3957773,
+    "lng": 30.4923202,
+    "dEski": 202,
+    "dYeni": 202
+   }
+  ],
+  "wd": [
+   {
+    "q": "Yunus Paşa Camii",
+    "id": "Q127788374",
+    "ad": "Yunus Paşa Camii",
+    "lat": 40.3959618,
+    "lng": 30.4921513,
+    "dEski": 188,
+    "dYeni": 188
+   }
+  ],
+  "rev": "Doğan Sokak, Hacımurat, Taraklı, Sakarya, Marmara Bölgesi, Türkiye"
+ },
+ {
+  "id": 8538,
+  "n": "Rakoczi Müzesi",
+  "il": "Tekirdağ",
+  "q": [
+   "Rakoczi Müzesi"
+  ],
+  "eski": [
+   40.97639,
+   27.51278
+  ],
+  "yeni": [
+   40.97639,
+   27.51278
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Rakoczi Müzesi",
+    "ad": "Rakoczi Müzesi, 36, Rakoczi Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi, 59",
+    "t": "tourism/museum",
+    "lat": 40.9741185,
+    "lng": 27.5099499,
+    "dEski": 347,
+    "dYeni": 347
+   },
+   {
+    "q": "Rakoczi Müzesi",
+    "ad": "Rakoczi Müzesi, Rakoczi Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi, 59200,",
+    "t": "highway/bus_stop",
+    "lat": 40.9732329,
+    "lng": 27.5093945,
+    "dEski": 452,
+    "dYeni": 452
+   },
+   {
+    "q": "Rakoczi Müzesi",
+    "ad": "Macaristan Fahri Konsolosluğu, 36, Rakoczi Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marm",
+    "t": "office/diplomatic",
+    "lat": 40.9741071,
+    "lng": 27.5100191,
+    "dEski": 344,
+    "dYeni": 344
+   }
+  ],
+  "wd": [],
+  "rev": "Fırın Sokak, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi, 59200, Türkiye"
+ },
+ {
+  "id": 8539,
+  "n": "Rüstem Paşa Camii",
+  "il": "Tekirdağ",
+  "q": [
+   "Rüstem Paşa Camii"
+  ],
+  "eski": [
+   40.97806,
+   27.515
+  ],
+  "yeni": [
+   40.97806,
+   27.515
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Rüstem Paşa Camii",
+    "ad": "Rüstem Paşa Camii, Mimar Sinan Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi,",
+    "t": "amenity/place_of_worship",
+    "lat": 40.9777861,
+    "lng": 27.5162572,
+    "dEski": 110,
+    "dYeni": 110
+   }
+  ],
+  "wd": [
+   {
+    "q": "Rüstem Paşa Camii",
+    "id": "Q126015581",
+    "ad": "Rüstem Paşa Camii",
+    "lat": 40.9778,
+    "lng": 27.5162,
+    "dEski": 105,
+    "dYeni": 105
+   }
+  ],
+  "rev": "Mimar Sinan Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi, 59200, Türkiye"
+ },
+ {
+  "id": 8540,
+  "n": "Yürüyen Köşk",
+  "il": "Yalova",
+  "q": [
+   "Yürüyen Köşk"
+  ],
+  "eski": [
+   40.66306,
+   29.28694
+  ],
+  "yeni": [
+   40.66318,
+   29.28698
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "Yürüyen Köşk",
+    "ad": "Yürüyen Köşk, Yalova Yolu, İsmet Paşa Mahallesi, Yalova Belediye sınırı, Yalova Merkez, Yalova, Marmara Bölges",
+    "t": "tourism/museum",
+    "lat": 40.6646307,
+    "lng": 29.2975257,
+    "dEski": 910,
+    "dYeni": 904
+   }
+  ],
+  "wd": [
+   {
+    "q": "Yürüyen Köşk",
+    "id": "Q8047515",
+    "ad": "Yalova Atatürk Köşkü",
+    "lat": 40.60374,
+    "lng": 29.17472,
+    "dEski": 11541,
+    "dYeni": 11551
+   },
+   {
+    "q": "Yürüyen Köşk",
+    "id": "Q21288238",
+    "ad": "Yürüyen Köşk",
+    "lat": 40.66484269619434,
+    "lng": 29.297806689791223,
+    "dEski": 938,
+    "dYeni": 932
+   }
+  ],
+  "rev": "Süleyman Bey Mahallesi, Yalova Belediye sınırı, Yalova Merkez, Yalova, Marmara Bölgesi, 77100, Türkiye"
+ },
+ {
+  "id": 8541,
+  "n": "Afyon Ulu Camii",
+  "il": "Afyonkarahisar",
+  "q": [
+   "Afyon Ulu Camii"
+  ],
+  "eski": [
+   38.75556,
+   30.53056
+  ],
+  "yeni": [
+   38.75556,
+   30.53056
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Tacı Ahmet, Afyonkarahisar Merkez, Afyonkarahisar, Ege Bölgesi, 03100, Türkiye"
+ },
+ {
+  "id": 8542,
+  "n": "Frig Vadisi ve Ayazini Kaya Yerleşimi",
+  "il": "Afyonkarahisar",
+  "q": [
+   "Frig Vadisi ve Ayazini Kaya Yerleşimi",
+   "Frig Vadisi",
+   "Ayazini Kaya Yerleşimi"
+  ],
+  "eski": [
+   39.04889,
+   30.48306
+  ],
+  "yeni": [
+   39.04885,
+   30.48315
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "Frig Vadisi",
+    "ad": "Kral Midas'ın Hazine Odaları, Frig Vadisi, Üçlerkayası, İhsaniye, Afyonkarahisar, Ege Bölgesi, Türkiye",
+    "t": "historic/memorial",
+    "lat": 39.0882153,
+    "lng": 30.4192673,
+    "dEski": 7032,
+    "dYeni": 7041
+   }
+  ],
+  "wd": [
+   {
+    "q": "Frig Vadisi",
+    "id": "Q32579",
+    "ad": "Frigya",
+    "lat": 39,
+    "lng": 31,
+    "dEski": 44985,
+    "dYeni": 44977
+   },
+   {
+    "q": "Frig Vadisi",
+    "id": "Q1476034",
+    "ad": "Frig Vadisi",
+    "lat": 39.04833333,
+    "lng": 30.52333333,
+    "dEski": 3478,
+    "dYeni": 3471
+   }
+  ],
+  "rev": "Beyköy, İhsaniye, Afyonkarahisar, Ege Bölgesi, Türkiye"
+ },
+ {
+  "id": 8543,
+  "n": "Eski Doğanbey Köyü (Domatia)",
+  "il": "Aydın",
+  "q": [
+   "Eski Doğanbey Köyü",
+   "Domatia"
+  ],
+  "eski": [
+   37.65139,
+   27.14361
+  ],
+  "yeni": [
+   37.65139,
+   27.14361
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Domatia",
+    "ad": "Eski Doğanbey, Doğanbey Mahallesi, Söke, Aydın, Ege Bölgesi, Türkiye",
+    "t": "place/neighbourhood",
+    "lat": 37.6317589,
+    "lng": 27.1784107,
+    "dEski": 3762,
+    "dYeni": 3762
+   },
+   {
+    "q": "Domatia",
+    "ad": "Domatia, 09-55, Atburgazı Mahallesi, Söke, Aydın, Ege Bölgesi, Türkiye",
+    "t": "shop/gift",
+    "lat": 37.63378,
+    "lng": 27.1780869,
+    "dEski": 3612,
+    "dYeni": 3612
+   }
+  ],
+  "wd": [
+   {
+    "q": "Domatia",
+    "id": "Q4824211",
+    "ad": "Doğanbey",
+    "lat": 37.61861111,
+    "lng": 27.18083333,
+    "dEski": 4902,
+    "dYeni": 4902
+   }
+  ],
+  "rev": "Doğanbey Mahallesi, Söke, Aydın, Ege Bölgesi, Türkiye"
+ },
+ {
+  "id": 8544,
+  "n": "Öküz Mehmet Paşa Kervansarayı",
+  "il": "Aydın",
+  "q": [
+   "Öküz Mehmet Paşa Kervansarayı"
+  ],
+  "eski": [
+   37.86111,
+   27.25722
+  ],
+  "yeni": [
+   37.86111,
+   27.25722
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Öküz Mehmet Paşa Kervansarayı",
+    "ad": "Öküz Mehmet Paşa Kervansarayı, Barbaros Bulvarı, Dağ Mahallesi, Kuşadası, Aydın, Ege Bölgesi, 90400, Türkiye",
+    "t": "tourism/attraction",
+    "lat": 37.8602433,
+    "lng": 27.2563603,
+    "dEski": 122,
+    "dYeni": 122
+   }
+  ],
+  "wd": [
+   {
+    "q": "Öküz Mehmet Paşa Kervansarayı",
+    "id": "Q16896105",
+    "ad": "Öküz Mehmet Paşa Kervansarayı",
+    "lat": 37.8603,
+    "lng": 27.2566,
+    "dEski": 105,
+    "dYeni": 105
+   }
+  ],
+  "rev": "Atatürk Bulvarı, Camikebir Mahallesi, Kuşadası, Aydın, Ege Bölgesi, 90400, Türkiye"
+ },
+ {
+  "id": 8545,
+  "n": "Colossae Antik Kenti",
+  "il": "Denizli",
+  "q": [
+   "Colossae Antik Kenti"
+  ],
+  "eski": [
+   37.78694,
+   29.26194
+  ],
+  "yeni": [
+   37.78694,
+   29.26194
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Höyük Caddesi, Cumhuriyet, Honaz, Denizli, Ege Bölgesi, 20330, Türkiye"
+ },
+ {
+  "id": 8546,
+  "n": "Hanabat Kervansarayı (Çardak Han)",
+  "il": "Denizli",
+  "q": [
+   "Hanabat Kervansarayı",
+   "Çardak Han"
+  ],
+  "eski": [
+   37.82361,
+   29.66694
+  ],
+  "yeni": [
+   37.82361,
+   29.66694
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Çardak Han",
+    "ad": "Çardak Han (Abat, Abad, Hanbat), Kervansaray Caddesi, Çınar, Çardak, Denizli, Ege Bölgesi, 20360, Türkiye",
+    "t": "historic/caravanserai",
+    "lat": 37.8285637,
+    "lng": 29.6656804,
+    "dEski": 562,
+    "dYeni": 562
+   }
+  ],
+  "wd": [
+   {
+    "q": "Çardak Han",
+    "id": "Q54935392",
+    "ad": "Çardak Han",
+    "lat": 37.828553814227234,
+    "lng": 29.665810804497415,
+    "dEski": 559,
+    "dYeni": 559
+   },
+   {
+    "q": "Çardak Han",
+    "id": "Q272634",
+    "ad": "Çardak",
+    "lat": 37.825,
+    "lng": 29.66861111111111,
+    "dEski": 213,
+    "dYeni": 213
+   }
+  ],
+  "rev": "Cumhuriyet, Çardak, Denizli, Ege Bölgesi, 20360, Türkiye"
+ },
+ {
+  "id": 8547,
+  "n": "Birgi Tarihi Köyü ve Aydınoğlu Mehmet Bey Camii",
+  "il": "İzmir",
+  "q": [
+   "Birgi Tarihi Köyü ve Aydınoğlu Mehmet Bey Camii",
+   "Birgi Tarihi Köyü",
+   "Aydınoğlu Mehmet Bey Camii"
+  ],
+  "eski": [
+   38.25639,
+   28.065
+  ],
+  "yeni": [
+   38.25639,
+   28.065
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Aydınoğlu Mehmet Bey Camii",
+    "ad": "Aydınoğlu Mehmet Bey Camii, Şehit Güral Maden Caddesi, Birgi Mahallesi, Ödemiş, İzmir, Ege Bölgesi, 35750, Tür",
+    "t": "amenity/place_of_worship",
+    "lat": 38.256556,
+    "lng": 28.0673647,
+    "dEski": 207,
+    "dYeni": 207
+   }
+  ],
+  "wd": [
+   {
+    "q": "Aydınoğlu Mehmet Bey Camii",
+    "id": "Q5995415",
+    "ad": "Aydınoğlu Mehmet Bey Camii",
+    "lat": 38.256555555556,
+    "lng": 28.067194444444,
+    "dEski": 192,
+    "dYeni": 192
+   }
+  ],
+  "rev": "Birgi Mahallesi, Ödemiş, İzmir, Ege Bölgesi, 35750, Türkiye"
+ },
+ {
+  "id": 8548,
+  "n": "Tarihi Kula Evleri ve Yunus Emre Türbesi",
+  "il": "Manisa",
+  "q": [
+   "Kula Evleri ve Yunus Emre Türbesi",
+   "Kula Evleri",
+   "Yunus Emre Türbesi"
+  ],
+  "eski": [
+   38.54583,
+   28.64722
+  ],
+  "yeni": [
+   38.54583,
+   28.64722
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Kula Evleri",
+    "ad": "Opet Kula, 16 D: 1, Uşak - İzmir Yolu, Zaferiye Mahallesi, Kula, Manisa, Ege Bölgesi, 45170, Türkiye",
+    "t": "amenity/fuel",
+    "lat": 38.549048,
+    "lng": 28.67673,
+    "dEski": 2591,
+    "dYeni": 2591
+   }
+  ],
+  "wd": [],
+  "rev": "Demirciler Caddesi, Camii Cedit Mahallesi, Kula, Manisa, Ege Bölgesi, 45170, Türkiye"
+ },
+ {
+  "id": 8549,
+  "n": "Clandras Köprüsü",
+  "il": "Uşak",
+  "q": [
+   "Clandras Köprüsü"
+  ],
+  "eski": [
+   38.43167,
+   29.40361
+  ],
+  "yeni": [
+   38.43167,
+   29.40361
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Clandras Köprüsü",
+    "ad": "Klandras Köprüsü, Karahallı, Uşak, Ege Bölgesi, Türkiye",
+    "t": "highway/footway",
+    "lat": 38.4078581,
+    "lng": 29.4848328,
+    "dEski": 7555,
+    "dYeni": 7555
+   }
+  ],
+  "wd": [
+   {
+    "q": "Clandras Köprüsü",
+    "id": "Q6036371",
+    "ad": "Clandras Köprüsü",
+    "lat": 38.40785,
+    "lng": 29.48479,
+    "dEski": 7552,
+    "dYeni": 7552
+   }
+  ],
+  "rev": "Avgan, Ulubey, Uşak, Ege Bölgesi, Türkiye"
+ },
+ {
+  "id": 8550,
+  "n": "Yivli Minare Camii ve Külliyesi",
+  "il": "Antalya",
+  "q": [
+   "Yivli Minare Camii ve Külliyesi",
+   "Yivli Minare Camii",
+   "Külliyesi"
+  ],
+  "eski": [
+   36.88639,
+   30.70444
+  ],
+  "yeni": [
+   36.88639,
+   30.70444
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Yivli Minare Camii",
+    "ad": "Yivli Minare Camii, Ömer Reis Çıkmazı, Selçuk Mahallesi, Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, ",
+    "t": "amenity/place_of_worship",
+    "lat": 36.8866106,
+    "lng": 30.7044745,
+    "dEski": 25,
+    "dYeni": 25
+   }
+  ],
+  "wd": [
+   {
+    "q": "Yivli Minare Camii",
+    "id": "Q1753844",
+    "ad": "Yivli Minare",
+    "lat": 36.886388888889,
+    "lng": 30.704444444444,
+    "dEski": 0,
+    "dYeni": 0
+   }
+  ],
+  "rev": "Selçuk Mahallesi, Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, Türkiye"
+ },
+ {
+  "id": 8551,
+  "n": "Susuz Han Kervansarayı",
+  "il": "Burdur",
+  "q": [
+   "Susuz Han Kervansarayı"
+  ],
+  "eski": [
+   37.3925,
+   30.58556
+  ],
+  "yeni": [
+   37.3925,
+   30.58556
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Bucak, Burdur, Akdeniz Bölgesi, 15300, Türkiye"
+ },
+ {
+  "id": 8552,
+  "n": "St. Pierre Anıt Müzesi (Sen Piyer Kilisesi)",
+  "il": "Hatay",
+  "q": [
+   "St. Pierre Anıt Müzesi",
+   "Sen Piyer Kilisesi"
+  ],
+  "eski": [
+   36.20917,
+   36.17806
+  ],
+  "yeni": [
+   36.20917,
+   36.17806
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Senpiyer Caddesi, Küçükdalyan Mahallesi, Hatay, Antakya, Hatay, Akdeniz Bölgesi, 31040, Türkiye"
+ },
+ {
+  "id": 8553,
+  "n": "Haruniye Kalesi",
+  "il": "Osmaniye",
+  "q": [
+   "Haruniye Kalesi"
+  ],
+  "eski": [
+   37.28972,
+   36.48056
+  ],
+  "yeni": [
+   37.2725,
+   36.49444
+  ],
+  "kontrol": "Yanlış",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Haruniye Kalesi",
+    "id": "Q11925259",
+    "ad": "Harun Reşit Kalesi",
+    "lat": 37.268785,
+    "lng": 36.4879936,
+    "dEski": 2419,
+    "dYeni": 704
+   }
+  ],
+  "rev": "Düziçi, Osmaniye, Akdeniz Bölgesi, 80600, Türkiye"
+ },
+ {
+  "id": 8554,
+  "n": "Sultanhanı Kervansarayı",
+  "il": "Aksaray",
+  "q": [
+   "Sultanhanı Kervansarayı"
+  ],
+  "eski": [
+   38.2475,
+   33.5475
+  ],
+  "yeni": [
+   38.2475,
+   33.5475
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Sultanhanı, Zafer, Sultanhanı, Aksaray, İç Anadolu Bölgesi, 68802, Türkiye"
+ },
+ {
+  "id": 8555,
+  "n": "Hamamönü Tarihi Evleri ve Karacabey Hamamı",
+  "il": "Ankara",
+  "q": [
+   "Hamamönü Tarihi Evleri ve Karacabey Hamamı",
+   "Hamamönü Tarihi Evleri",
+   "Karacabey Hamamı"
+  ],
+  "eski": [
+   39.93222,
+   32.86611
+  ],
+  "yeni": [
+   39.93222,
+   32.86611
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Karacabey Hamamı",
+    "ad": "Karacabey Hamamı, Talatpaşa Bulvarı, Hamamönü, Hacettepe Mahallesi, Altındağ, Ankara, İç Anadolu Bölgesi, 0623",
+    "t": "amenity/public_bath",
+    "lat": 39.9338517,
+    "lng": 32.8661883,
+    "dEski": 182,
+    "dYeni": 182
+   }
+  ],
+  "wd": [
+   {
+    "q": "Karacabey Hamamı",
+    "id": "Q19611618",
+    "ad": "Karacabey Hamamı",
+    "lat": 39.934027777778,
+    "lng": 32.866,
+    "dEski": 201,
+    "dYeni": 201
+   }
+  ],
+  "rev": "İlhan Cavcav Sokak, Hamamönü, Hacettepe Mahallesi, Altındağ, Ankara, İç Anadolu Bölgesi, 06230, Türkiye"
+ },
+ {
+  "id": 8556,
+  "n": "Taş Mescit (Cemaleddin Ferruh Darüşşifası)",
+  "il": "Çankırı",
+  "q": [
+   "Taş Mescit",
+   "Cemaleddin Ferruh Darüşşifası"
+  ],
+  "eski": [
+   40.60278,
+   33.61528
+  ],
+  "yeni": [
+   40.60278,
+   33.61528
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Taş Mescit",
+    "ad": "Taş Mescit, Deve Yolu, Aksu, Aksu Mahallesi, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi, 18200, Türkiye",
+    "t": "amenity/place_of_worship",
+    "lat": 40.6010298,
+    "lng": 33.6032904,
+    "dEski": 1031,
+    "dYeni": 1031
+   }
+  ],
+  "wd": [
+   {
+    "q": "Taş Mescit",
+    "id": "Q131741450",
+    "ad": "Taş Mescit",
+    "lat": 40.601162,
+    "lng": 33.6032486,
+    "dEski": 1032,
+    "dYeni": 1032
+   },
+   {
+    "q": "Taş Mescit",
+    "id": "Q132133959",
+    "ad": "Yeni Cami (Çankırı)",
+    "lat": 40.6032677,
+    "lng": 33.6164665,
+    "dEski": 114,
+    "dYeni": 114
+   }
+  ],
+  "rev": "Mimar Sinan, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi, 18200, Türkiye"
+ },
+ {
+  "id": 8557,
+  "n": "Çankırı Tuz Mağarası (Hitit Kaya Tuzu Galerisi)",
+  "il": "Çankırı",
+  "q": [
+   "Çankırı Tuz Mağarası",
+   "Hitit Kaya Tuzu Galerisi"
+  ],
+  "eski": [
+   40.55611,
+   33.76694
+  ],
+  "yeni": [
+   40.55611,
+   33.76694
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Çankırı Tuz Mağarası",
+    "id": "Q139437289",
+    "ad": "Çankırı Tuz Mağarası Tarihi",
+    "lat": 40.5441878,
+    "lng": 33.759613,
+    "dEski": 1463,
+    "dYeni": 1463
+   }
+  ],
+  "rev": "Tuzlağan, Balıbağı, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8558,
+  "n": "Odunpazarı Tarihi Evleri ve Kurşunlu Külliyesi",
+  "il": "Eskişehir",
+  "q": [
+   "Odunpazarı Tarihi Evleri ve Kurşunlu Külliyesi",
+   "Odunpazarı Tarihi Evleri",
+   "Kurşunlu Külliyesi"
+  ],
+  "eski": [
+   39.76417,
+   30.525
+  ],
+  "yeni": [
+   39.76417,
+   30.525
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Kurşunlu Külliyesi",
+    "id": "Q6018353",
+    "ad": "Eskişehir Mevlevîhânesi",
+    "lat": 39.762825,
+    "lng": 30.5261383,
+    "dEski": 178,
+    "dYeni": 178
+   },
+   {
+    "q": "Kurşunlu Külliyesi",
+    "id": "Q132530307",
+    "ad": "Kurşunlu Külliyesi Sıbyan Mektebi",
+    "lat": 39.7631569,
+    "lng": 30.5260239,
+    "dEski": 143,
+    "dYeni": 143
+   },
+   {
+    "q": "Kurşunlu Külliyesi",
+    "id": "Q132681796",
+    "ad": "Kurşunlu Külliyesi Kervansarayı",
+    "lat": 39.763176,
+    "lng": 30.5250187,
+    "dEski": 111,
+    "dYeni": 111
+   },
+   {
+    "q": "Kurşunlu Külliyesi",
+    "id": "Q134732094",
+    "ad": "Kurşunlu Külliyesi Mutfak Binası",
+    "lat": 39.7628937,
+    "lng": 30.5252323,
+    "dEski": 143,
+    "dYeni": 143
+   }
+  ],
+  "rev": "Paşa Mahallesi, Eskişehir, Odunpazarı, Eskişehir, İç Anadolu Bölgesi, 26249, Türkiye"
+ },
+ {
+  "id": 8560,
+  "n": "Gevher Nesibe Şifahanesi (Selçuklu Uygarlığı Müzesi)",
+  "il": "Kayseri",
+  "q": [
+   "Gevher Nesibe Şifahanesi",
+   "Selçuklu Uygarlığı Müzesi"
+  ],
+  "eski": [
+   38.72444,
+   35.48528
+  ],
+  "yeni": [
+   38.72445,
+   35.48535
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "Selçuklu Uygarlığı Müzesi",
+    "ad": "Gevher Nesibe Medresesi, Tekin Sokak, Gevher Nesibe Mahallesi, Kocasinan, Kayseri, İç Anadolu Bölgesi, 38010, ",
+    "t": "tourism/museum",
+    "lat": 38.7241014,
+    "lng": 35.4841745,
+    "dEski": 103,
+    "dYeni": 109
+   }
+  ],
+  "wd": [],
+  "rev": "Gevher Nesibe Mahallesi, Kocasinan, Kayseri, İç Anadolu Bölgesi, 38010, Türkiye"
+ },
+ {
+  "id": 8561,
+  "n": "Hunat Hatun Külliyesi ve Kayseri Kalesi",
+  "il": "Kayseri",
+  "q": [
+   "Hunat Hatun Külliyesi ve Kayseri Kalesi",
+   "Hunat Hatun Külliyesi",
+   "Kayseri Kalesi"
+  ],
+  "eski": [
+   38.72111,
+   35.49028
+  ],
+  "yeni": [
+   38.72111,
+   35.49028
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Hunat Hatun Külliyesi",
+    "ad": "Hunat Hatun Külliyesi, Hunat Pasajı, Cumhuriyet Mahallesi, Seyitgazi, Hunat Mahallesi, Kayseri, Melikgazi, Kay",
+    "t": "tourism/attraction",
+    "lat": 38.720869,
+    "lng": 35.4910241,
+    "dEski": 70,
+    "dYeni": 70
+   },
+   {
+    "q": "Hunat Hatun Külliyesi",
+    "ad": "Hunat Camii, Hunat Hatun Caddesi, Seyitgazi, Hunat Mahallesi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi,",
+    "t": "amenity/place_of_worship",
+    "lat": 38.7207652,
+    "lng": 35.4914264,
+    "dEski": 107,
+    "dYeni": 107
+   },
+   {
+    "q": "Kayseri Kalesi",
+    "ad": "Kayseri Kalesi, Seyyid Burhanettin Bulvarı, Seyitgazi, Hunat Mahallesi, Kayseri, Melikgazi, Kayseri, İç Anadol",
+    "t": "building/yes",
+    "lat": 38.7211448,
+    "lng": 35.4894212,
+    "dEski": 75,
+    "dYeni": 75
+   }
+  ],
+  "wd": [
+   {
+    "q": "Hunat Hatun Külliyesi",
+    "id": "Q6053376",
+    "ad": "Hunad Hatun Camii",
+    "lat": 38.7207,
+    "lng": 35.4914,
+    "dEski": 107,
+    "dYeni": 107
+   },
+   {
+    "q": "Kayseri Kalesi",
+    "id": "Q6104716",
+    "ad": "Kayseri Kalesi",
+    "lat": 38.7211,
+    "lng": 35.4888,
+    "dEski": 128,
+    "dYeni": 128
+   }
+  ],
+  "rev": "Seyyid Burhanettin Bulvarı, Seyitgazi, Hunat Mahallesi, Kayseri, Melikgazi, Kayseri, İç Anadolu Bölgesi, 38140, Türkiye"
+ },
+ {
+  "id": 8562,
+  "n": "Çeşnigir Köprüsü",
+  "il": "Kırıkkale",
+  "q": [
+   "Çeşnigir Köprüsü"
+  ],
+  "eski": [
+   39.58806,
+   33.43806
+  ],
+  "yeni": [
+   39.58806,
+   33.43806
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Çeşnigir Köprüsü",
+    "ad": "Çeşnigir Köprüsü, Zafer Mahallesi, Karakeçili Belediyesi, Karakeçili, Kırıkkale, İç Anadolu Bölgesi, 71500, Tü",
+    "t": "highway/unclassified",
+    "lat": 39.5808383,
+    "lng": 33.429303,
+    "dEski": 1099,
+    "dYeni": 1099
+   }
+  ],
+  "wd": [
+   {
+    "q": "Çeşnigir Köprüsü",
+    "id": "Q19613355",
+    "ad": "Çeşnigir Köprüsü",
+    "lat": 39.58086,
+    "lng": 33.42939,
+    "dEski": 1092,
+    "dYeni": 1092
+   }
+  ],
+  "rev": "Köprüköy, Keskin, Kırıkkale, İç Anadolu Bölgesi, 71860, Türkiye"
+ },
+ {
+  "id": 8563,
+  "n": "Alaeddin Camii ve Niğde Kalesi",
+  "il": "Niğde",
+  "q": [
+   "Alaeddin Camii ve Niğde Kalesi",
+   "Alaeddin Camii",
+   "Niğde Kalesi"
+  ],
+  "eski": [
+   37.96806,
+   34.67806
+  ],
+  "yeni": [
+   37.96806,
+   34.67806
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Niğde Kalesi",
+    "ad": "Nigde Kalesi, Murat Zeren Caddesi, Niğde, Kale Mah., Kale Mahallesi, Niğde Merkez, Niğde, İç Anadolu Bölgesi, ",
+    "t": "tourism/attraction",
+    "lat": 37.9683391,
+    "lng": 34.6794378,
+    "dEski": 125,
+    "dYeni": 125
+   }
+  ],
+  "wd": [
+   {
+    "q": "Alaeddin Camii",
+    "id": "Q16858226",
+    "ad": "Alaeddin Camii",
+    "lat": 37.96639294200054,
+    "lng": 34.67870899184001,
+    "dEski": 194,
+    "dYeni": 194
+   },
+   {
+    "q": "Niğde Kalesi",
+    "id": "Q93392457",
+    "ad": "Niğde Kalesi",
+    "lat": 37.96816666666667,
+    "lng": 34.679611111111114,
+    "dEski": 136,
+    "dYeni": 136
+   }
+  ],
+  "rev": "Külhan Sokak, Niğde, Kale Mah., Kale Mahallesi, Niğde Merkez, Niğde, İç Anadolu Bölgesi, 51100, Türkiye"
+ },
+ {
+  "id": 8564,
+  "n": "II. Bayezid Külliyesi (Amasya)",
+  "il": "Amasya",
+  "q": [
+   "II. Bayezid Külliyesi"
+  ],
+  "eski": [
+   40.65028,
+   35.82667
+  ],
+  "yeni": [
+   40.65028,
+   35.82667
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [
+   {
+    "q": "II. Bayezid Külliyesi",
+    "id": "Q134734882",
+    "ad": "II. Bayezid Külliyesi Haziresi, Amasya",
+    "lat": 40.6500359,
+    "lng": 35.8276405,
+    "dEski": 86,
+    "dYeni": 86
+   },
+   {
+    "q": "II. Bayezid Külliyesi",
+    "id": "Q130683310",
+    "ad": "II. Bayezid Külliyesi Çeşmesi",
+    "lat": 40.6500587,
+    "lng": 35.8279305,
+    "dEski": 109,
+    "dYeni": 109
+   },
+   {
+    "q": "II. Bayezid Külliyesi",
+    "id": "Q139432377",
+    "ad": "II. Bayezid Külliyesi Muvakkithanesi",
+    "lat": 40.6504764275846,
+    "lng": 35.8265839405548,
+    "dEski": 23,
+    "dYeni": 23
+   }
+  ],
+  "rev": "Mustafa Kemal Paşa Caddesi, Hacı İlyas, Hacı İlyas Mahallesi, Amasya, Karadeniz Bölgesi, 05100, Türkiye"
+ },
+ {
+  "id": 8565,
+  "n": "Tibeti Kilisesi",
+  "il": "Artvin",
+  "q": [
+   "Tibeti Kilisesi"
+  ],
+  "eski": [
+   41.21639,
+   42.34556
+  ],
+  "yeni": [
+   41.21639,
+   42.34556
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Ovacık, Armutlu, Kireçli, Şavşat, Artvin, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8566,
+  "n": "İşhan Kilisesi (İşhan Manastırı)",
+  "il": "Artvin",
+  "q": [
+   "İşhan Kilisesi",
+   "İşhan Manastırı"
+  ],
+  "eski": [
+   40.78194,
+   41.67806
+  ],
+  "yeni": [
+   40.78528,
+   41.67861
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "İşhan Kilisesi",
+    "ad": "İşhan Manastırı, Artvin - Olur Yolu, İşhan, Yusufeli, Artvin, Karadeniz Bölgesi, 08890, Türkiye",
+    "t": "amenity/place_of_worship",
+    "lat": 40.785554,
+    "lng": 41.7473447,
+    "dEski": 5847,
+    "dYeni": 5787
+   }
+  ],
+  "wd": [
+   {
+    "q": "İşhan Kilisesi",
+    "id": "Q3653191",
+    "ad": "İşhani Manastırı",
+    "lat": 40.78565,
+    "lng": 41.74698,
+    "dEski": 5817,
+    "dYeni": 5756
+   }
+  ],
+  "rev": "Yeniköy, Yusufeli, Artvin, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8567,
+  "n": "Göynük Tarihi Evleri, Zafer Kulesi ve Akşemseddin Türbesi",
+  "il": "Bolu",
+  "q": [
+   "Göynük Tarihi Evleri, Zafer Kulesi ve Akşemseddin Türbesi",
+   "Göynük Tarihi Evleri",
+   "Zafer Kulesi",
+   "Akşemseddin Türbesi"
+  ],
+  "eski": [
+   40.39944,
+   30.78694
+  ],
+  "yeni": [
+   40.39944,
+   30.78694
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Zafer Kulesi",
+    "ad": "Zafer Kulesi, D160, Hacı Abdi Mahallesi, Tepebaşı, Göynük, Bolu, Karadeniz Bölgesi, Türkiye",
+    "t": "tourism/attraction",
+    "lat": 40.4002557,
+    "lng": 30.7861281,
+    "dEski": 114,
+    "dYeni": 114
+   },
+   {
+    "q": "Zafer Kulesi",
+    "ad": "Zafer Kulesi, D160, Hacı Abdi Mahallesi, Tepebaşı, Göynük, Bolu, Karadeniz Bölgesi, Türkiye",
+    "t": "tourism/viewpoint",
+    "lat": 40.4004427,
+    "lng": 30.7863374,
+    "dEski": 123,
+    "dYeni": 123
+   }
+  ],
+  "wd": [
+   {
+    "q": "Zafer Kulesi",
+    "id": "Q21526129",
+    "ad": "Göynük Saat Kulesi",
+    "lat": 40.400333333333336,
+    "lng": 30.785527777777776,
+    "dEski": 155,
+    "dYeni": 155
+   },
+   {
+    "q": "Akşemseddin Türbesi",
+    "id": "Q109366855",
+    "ad": "Akşemseddin Türbesi",
+    "lat": 40.3984489,
+    "lng": 30.7858047,
+    "dEski": 146,
+    "dYeni": 146
+   }
+  ],
+  "rev": "Cuma Mahallesi, Tepebaşı, Göynük, Bolu, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8568,
+  "n": "Ceneviz Kalesi (Akçakoca)",
+  "il": "Düzce",
+  "q": [
+   "Ceneviz Kalesi",
+   "Akçakoca"
+  ],
+  "eski": [
+   41.08472,
+   31.09306
+  ],
+  "yeni": [
+   41.08472,
+   31.09306
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Ceneviz Kalesi",
+    "ad": "Ceneviz Kalesi, Akçakoca, Düzce, Karadeniz Bölgesi, Türkiye",
+    "t": "leisure/common",
+    "lat": 41.086183,
+    "lng": 31.0924982,
+    "dEski": 169,
+    "dYeni": 169
+   },
+   {
+    "q": "Ceneviz Kalesi",
+    "ad": "Ceneviz Kalesi, Kale Plajı İç yolu, Edilli, Akçakoca, Düzce, Karadeniz Bölgesi, Türkiye",
+    "t": "historic/castle",
+    "lat": 41.0861328,
+    "lng": 31.0924927,
+    "dEski": 164,
+    "dYeni": 164
+   },
+   {
+    "q": "Akçakoca",
+    "ad": "Akçakoca, Düzce, Karadeniz Bölgesi, 81650, Türkiye",
+    "t": "boundary/administrative",
+    "lat": 41.0882278,
+    "lng": 31.1239833,
+    "dEski": 2621,
+    "dYeni": 2621
+   }
+  ],
+  "wd": [
+   {
+    "q": "Akçakoca",
+    "id": "Q610268",
+    "ad": "Akçakoca",
+    "lat": 41.088965,
+    "lng": 31.1249743,
+    "dEski": 2716,
+    "dYeni": 2716
+   }
+  ],
+  "rev": "Barlas Sokak, Edilli, Akçakoca, Düzce, Karadeniz Bölgesi, Türkiye"
+ },
+ {
+  "id": 8569,
+  "n": "Prusias ad Hypium Antik Kenti (Konuralp Antik Tiyatro)",
+  "il": "Düzce",
+  "q": [
+   "Prusias ad Hypium Antik Kenti",
+   "Konuralp Antik Tiyatro"
+  ],
+  "eski": [
+   40.90528,
+   31.14806
+  ],
+  "yeni": [
+   40.90528,
+   31.14806
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Prusias ad Hypium Antik Kenti",
+    "ad": "Prusias Ad Hypium Antik Kenti, Konuralp Başol Sokak, Çiftepınarlar Mah., Konuralp, Terzialiler, Yakaköy, Düzce",
+    "t": "historic/memorial",
+    "lat": 40.905862,
+    "lng": 31.1480823,
+    "dEski": 65,
+    "dYeni": 65
+   }
+  ],
+  "wd": [],
+  "rev": "Konuralp Cami Sokak, Çiftepınarlar Mah., Konuralp, Terzialiler, Yakaköy, Düzce Merkez, Düzce, Karadeniz Bölgesi, 81110, "
+ },
+ {
+  "id": 8570,
+  "n": "Meryem Ana Manastırı (Şebinkarahisar)",
+  "il": "Giresun",
+  "q": [
+   "Meryem Ana Manastırı",
+   "Şebinkarahisar"
+  ],
+  "eski": [
+   40.25806,
+   38.43194
+  ],
+  "yeni": [
+   40.25833,
+   38.43167
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "Meryem Ana Manastırı",
+    "ad": "Meryem Ana Manastırı, Kayadibi Köyü - Meryemana Manastır Yollu, Kayadibi, Şebinkarahisar, Giresun, Karadeniz B",
+    "t": "amenity/place_of_worship",
+    "lat": 40.2759118,
+    "lng": 38.5071922,
+    "dEski": 6686,
+    "dYeni": 6699
+   },
+   {
+    "q": "Şebinkarahisar",
+    "ad": "Şebinkarahisar, Giresun, Karadeniz Bölgesi, 28400, Türkiye",
+    "t": "boundary/administrative",
+    "lat": 40.2886007,
+    "lng": 38.4236116,
+    "dEski": 3469,
+    "dYeni": 3435
+   }
+  ],
+  "wd": [
+   {
+    "q": "Meryem Ana Manastırı",
+    "id": "Q12810831",
+    "ad": "Meryem Ana Manastırı",
+    "lat": 40.2761879,
+    "lng": 38.50634766,
+    "dEski": 6627,
+    "dYeni": 6640
+   },
+   {
+    "q": "Şebinkarahisar",
+    "id": "Q388662",
+    "ad": "Şebinkarahisar",
+    "lat": 40.283333333333,
+    "lng": 38.416666666667,
+    "dEski": 3095,
+    "dYeni": 3058
+   },
+   {
+    "q": "Şebinkarahisar",
+    "id": "Q1860390",
+    "ad": "Şebinkarahisar",
+    "lat": 40.28611111111111,
+    "lng": 38.425,
+    "dEski": 3174,
+    "dYeni": 3141
+   }
+  ],
+  "rev": "Taş Mah., Karaağaç, Şebinkarahisar, Giresun, Karadeniz Bölgesi, 28400, Türkiye"
+ },
+ {
+  "id": 8571,
+  "n": "Safranbolu Tarihi Çarşısı, Cinci Han ve Hıdırlık Tepesi",
+  "il": "Karabük",
+  "q": [
+   "Safranbolu Tarihi Çarşısı, Cinci Han ve Hıdırlık Tepesi",
+   "Safranbolu Tarihi Çarşısı",
+   "Cinci Han",
+   "Hıdırlık Tepesi"
+  ],
+  "eski": [
+   41.24583,
+   32.69361
+  ],
+  "yeni": [
+   41.24583,
+   32.69361
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Cinci Han",
+    "id": "Q132752944",
+    "ad": "Cinci Han, Safranbolu",
+    "lat": 41.2446899,
+    "lng": 32.6934853,
+    "dEski": 127,
+    "dYeni": 127
+   }
+  ],
+  "rev": "78-04, Atatürk, Safranbolu, Karabük, Karadeniz Bölgesi, 78600, Türkiye"
+ },
+ {
+  "id": 8572,
+  "n": "İncekaya Su Kemeri",
+  "il": "Karabük",
+  "q": [
+   "İncekaya Su Kemeri"
+  ],
+  "eski": [
+   41.2775,
+   32.68194
+  ],
+  "yeni": [
+   41.2775,
+   32.68194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "İncekaya Su Kemeri",
+    "ad": "İncekaya Su Kemeri, Tokatlı Köprüsü, Aşağı Tokatlı Bağları, Aşağı Tokatlı, Tokatlı, Safranbolu, Karabük, Karad",
+    "t": "tourism/attraction",
+    "lat": 41.2821259,
+    "lng": 32.6850386,
+    "dEski": 576,
+    "dYeni": 576
+   }
+  ],
+  "wd": [
+   {
+    "q": "İncekaya Su Kemeri",
+    "id": "Q39060309",
+    "ad": "İncekaya Su Kemeri",
+    "lat": 41.282249,
+    "lng": 32.6850557,
+    "dEski": 589,
+    "dYeni": 589
+   }
+  ],
+  "rev": "Esentepe, Tokatlı, Safranbolu, Karabük, Karadeniz Bölgesi, 78600, Türkiye"
+ },
+ {
+  "id": 8573,
+  "n": "Ünye Kalesi",
+  "il": "Ordu",
+  "q": [
+   "Ünye Kalesi"
+  ],
+  "eski": [
+   41.10194,
+   37.24306
+  ],
+  "yeni": [
+   41.10194,
+   37.24306
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Ünye Kalesi",
+    "ad": "Ünye Kalesi, Ünye - Niksar Yolu, Güzelkale Mahallesi, Ünye, Ordu, Karadeniz Bölgesi, 52300, Türkiye",
+    "t": "historic/castle",
+    "lat": 41.0971271,
+    "lng": 37.2401317,
+    "dEski": 589,
+    "dYeni": 589
+   }
+  ],
+  "wd": [
+   {
+    "q": "Ünye Kalesi",
+    "id": "Q118151562",
+    "ad": "Ünye Kalesi",
+    "lat": 41.09719444444445,
+    "lng": 37.240027777777776,
+    "dEski": 586,
+    "dYeni": 586
+   },
+   {
+    "q": "Ünye Kalesi",
+    "id": "Q118946559",
+    "ad": "Ünye Kalesi Kaya Mezarı",
+    "lat": 41.0965,
+    "lng": 37.239583333333336,
+    "dEski": 671,
+    "dYeni": 671
+   }
+  ],
+  "rev": "Çatalpınar Mahallesi, Ünye, Ordu, Karadeniz Bölgesi, 52300, Türkiye"
+ },
+ {
+  "id": 8574,
+  "n": "Şenyuva (Çinçiva) Tarihi Taş Kemer Köprüsü",
+  "il": "Rize",
+  "q": [
+   "Şenyuva Tarihi Taş Kemer Köprüsü",
+   "Çinçiva"
+  ],
+  "eski": [
+   40.99472,
+   40.96194
+  ],
+  "yeni": [
+   40.99472,
+   40.96194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Çinçiva",
+    "ad": "Şenyuva, Çamlıhemşin, Rize, Karadeniz Bölgesi, Türkiye",
+    "t": "boundary/administrative",
+    "lat": 40.9979761,
+    "lng": 40.9704196,
+    "dEski": 798,
+    "dYeni": 798
+   }
+  ],
+  "wd": [
+   {
+    "q": "Çinçiva",
+    "id": "Q61076454",
+    "ad": "Şenyuva Köprüsü",
+    "lat": 40.9974908067,
+    "lng": 40.9750244021,
+    "dEski": 1141,
+    "dYeni": 1141
+   }
+  ],
+  "rev": "Şenyuva, Çamlıhemşin, Rize, Karadeniz Bölgesi, 53780, Türkiye"
+ },
+ {
+  "id": 8575,
+  "n": "Gökmedrese (Pervane Darüşşifası) ve Taşhan",
+  "il": "Tokat",
+  "q": [
+   "Gökmedrese ve Taşhan",
+   "Pervane Darüşşifası",
+   "Gökmedrese",
+   "Taşhan"
+  ],
+  "eski": [
+   40.31694,
+   36.55194
+  ],
+  "yeni": [
+   40.31694,
+   36.55194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Taşhan",
+    "ad": "Taşhan, Gaziosmanpaşa Bulvarı, Semerkant, Semerkant Mahallesi, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+    "t": "amenity/marketplace",
+    "lat": 40.3176975,
+    "lng": 36.5519087,
+    "dEski": 84,
+    "dYeni": 84
+   }
+  ],
+  "wd": [
+   {
+    "q": "Gökmedrese",
+    "id": "Q19605502",
+    "ad": "Gökmedrese",
+    "lat": 40.318602,
+    "lng": 36.551514,
+    "dEski": 188,
+    "dYeni": 188
+   }
+  ],
+  "rev": "Gaziosmanpaşa Bulvarı, Semerkant, Semerkant Mahallesi, Tokat, Karadeniz Bölgesi, 60100, Türkiye"
+ },
+ {
+  "id": 8576,
+  "n": "Atatürk Köşkü (Soğuksu)",
+  "il": "Trabzon",
+  "q": [
+   "Atatürk Köşkü",
+   "Soğuksu"
+  ],
+  "eski": [
+   40.98694,
+   39.69472
+  ],
+  "yeni": [
+   40.98694,
+   39.69472
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Atatürk Köşkü",
+    "ad": "Atatürk Köşkü, Köşk Caddesi, Çamlık, Soğuksu Mahallesi, Aktoprak, Ortahisar, Trabzon, Karadeniz Bölgesi, 61060",
+    "t": "tourism/museum",
+    "lat": 40.9797848,
+    "lng": 39.6974593,
+    "dEski": 828,
+    "dYeni": 828
+   },
+   {
+    "q": "Soğuksu",
+    "ad": "Soğuksu Mahallesi, Aktoprak, Ortahisar, Trabzon, Karadeniz Bölgesi, Türkiye",
+    "t": "boundary/administrative",
+    "lat": 40.9819443,
+    "lng": 39.6925743,
+    "dEski": 584,
+    "dYeni": 584
+   },
+   {
+    "q": "Soğuksu",
+    "ad": "Soğuksu, Vakfıkebir, Trabzon, Karadeniz Bölgesi, 61400, Türkiye",
+    "t": "place/village",
+    "lat": 41.003468,
+    "lng": 39.293415,
+    "dEski": 33730,
+    "dYeni": 33730
+   },
+   {
+    "q": "Soğuksu",
+    "ad": "Soğuksu, Sürmene, Trabzon, Karadeniz Bölgesi, 61600, Türkiye",
+    "t": "place/suburb",
+    "lat": 40.9070829,
+    "lng": 40.1341669,
+    "dEski": 37961,
+    "dYeni": 37961
+   },
+   {
+    "q": "Soğuksu",
+    "ad": "Soğuksu, Küçük Tepeköy, Düzköy, Trabzon, Karadeniz Bölgesi, Türkiye",
+    "t": "place/locality",
+    "lat": 40.924526,
+    "lng": 39.4440464,
+    "dEski": 22165,
+    "dYeni": 22165
+   }
+  ],
+  "wd": [
+   {
+    "q": "Atatürk Köşkü",
+    "id": "Q6025611",
+    "ad": "Atatürk Köşkü",
+    "lat": 40.97977777777778,
+    "lng": 39.697472222222224,
+    "dEski": 829,
+    "dYeni": 829
+   }
+  ],
+  "rev": "Postacı Sokak, Çamlık, Soğuksu Mahallesi, Aktoprak, Ortahisar, Trabzon, Karadeniz Bölgesi, 61060, Türkiye"
+ },
+ {
+  "id": 8577,
+  "n": "Ahmed-i Hani Türbesi ve Urartu Kalesi",
+  "il": "Ağrı",
+  "q": [
+   "Ahmed-i Hani Türbesi ve Urartu Kalesi",
+   "Ahmed-i Hani Türbesi",
+   "Urartu Kalesi"
+  ],
+  "eski": [
+   39.52194,
+   44.1325
+  ],
+  "yeni": [
+   39.52194,
+   44.1325
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Ahmed-i Hani Türbesi",
+    "id": "Q131390482",
+    "ad": "Ahmed-i Hani Türbesi",
+    "lat": 39.5202,
+    "lng": 44.1347,
+    "dEski": 270,
+    "dYeni": 270
+   }
+  ],
+  "rev": "Doğubayazıt, Ağrı, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8578,
+  "n": "Şeytan Kalesi",
+  "il": "Ardahan",
+  "q": [
+   "Şeytan Kalesi"
+  ],
+  "eski": [
+   41.15361,
+   43.15194
+  ],
+  "yeni": [
+   41.15361,
+   43.15194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Şeytan Kalesi",
+    "ad": "Şeytan Kalesi, Çıldır - Aktaş Sınır Kapısı Yolu, Yıldırımtepe, Saymalı, Çıldır, Ardahan, Doğu Anadolu Bölgesi,",
+    "t": "tourism/attraction",
+    "lat": 41.1540647,
+    "lng": 43.1320637,
+    "dEski": 1665,
+    "dYeni": 1665
+   }
+  ],
+  "wd": [
+   {
+    "q": "Şeytan Kalesi",
+    "id": "Q12870139",
+    "ad": "Şeytan Kalesi",
+    "lat": 41.1541,
+    "lng": 43.1313,
+    "dEski": 1729,
+    "dYeni": 1729
+   }
+  ],
+  "rev": "Çıldır - Aktaş Sınır Kapısı Yolu, Yıldırımtepe, Saymalı, Çıldır, Ardahan, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8579,
+  "n": "Zağ Mağaraları",
+  "il": "Bingöl",
+  "q": [
+   "Zağ Mağaraları"
+  ],
+  "eski": [
+   38.89556,
+   40.95806
+  ],
+  "yeni": [
+   38.89861,
+   40.96194
+  ],
+  "kontrol": "Yanlış",
+  "nom": [],
+  "wd": [],
+  "rev": "Muratüstü, Muratköy, Solhan, Bingöl, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8580,
+  "n": "Ahlat Selçuklu Meydan Mezarlığı",
+  "il": "Bitlis",
+  "q": [
+   "Ahlat Selçuklu Meydan Mezarlığı"
+  ],
+  "eski": [
+   38.75806,
+   42.49556
+  ],
+  "yeni": [
+   38.75806,
+   42.49556
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Ahlat, Bitlis, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8581,
+  "n": "Öşvank Kilisesi (Öşkvank Manastırı)",
+  "il": "Erzurum",
+  "q": [
+   "Öşvank Kilisesi",
+   "Öşkvank Manastırı"
+  ],
+  "eski": [
+   40.61528,
+   41.54694
+  ],
+  "yeni": [
+   40.61528,
+   41.54694
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Öşvank Kilisesi",
+    "ad": "Öşk Kilisesi, Çamlıyamaç Mahallesi, Uzundere, Erzurum, Doğu Anadolu Bölgesi, Türkiye",
+    "t": "amenity/place_of_worship",
+    "lat": 40.6140072,
+    "lng": 41.542723,
+    "dEski": 383,
+    "dYeni": 383
+   }
+  ],
+  "wd": [],
+  "rev": "Çamlıyamaç Mahallesi, Uzundere, Erzurum, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8582,
+  "n": "Meydan Medresesi",
+  "il": "Hakkari",
+  "q": [
+   "Meydan Medresesi"
+  ],
+  "eski": [
+   37.57361,
+   43.73694
+  ],
+  "yeni": [
+   37.57639,
+   43.73972
+  ],
+  "kontrol": "Yanlış",
+  "nom": [],
+  "wd": [
+   {
+    "q": "Meydan Medresesi",
+    "id": "Q131741399",
+    "ad": "Meydan Medresesi",
+    "lat": 37.5674515,
+    "lng": 43.7439041,
+    "dEski": 920,
+    "dYeni": 1060
+   }
+  ],
+  "rev": "Bulak, Bulak Mahallesi, Hakkari Merkez, Hakkâri, Doğu Anadolu Bölgesi, 30000, Türkiye"
+ },
+ {
+  "id": 8583,
+  "n": "Koç Başlı Mezar Taşları Açık Hava Müzesi",
+  "il": "Iğdır",
+  "q": [
+   "Koç Başlı Mezar Taşları Açık Hava Müzesi"
+  ],
+  "eski": [
+   39.97694,
+   44.17806
+  ],
+  "yeni": [
+   39.97694,
+   44.17806
+  ],
+  "kontrol": "Doğru",
+  "nom": [],
+  "wd": [],
+  "rev": "Fatih Mah., Gökçeli, Karakoyunlu, Iğdır, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8584,
+  "n": "Tuzluca Tuz Mağaraları",
+  "il": "Iğdır",
+  "q": [
+   "Tuzluca Tuz Mağaraları"
+  ],
+  "eski": [
+   40.04306,
+   43.65194
+  ],
+  "yeni": [
+   40.04583,
+   43.65528
+  ],
+  "kontrol": "Yanlış",
+  "nom": [],
+  "wd": [],
+  "rev": "Iğdır - Erzurum Yolu, Yeni, Tuzluca, Iğdır, Doğu Anadolu Bölgesi, Türkiye"
+ },
+ {
+  "id": 8585,
+  "n": "Fethiye Camii (Aleksandr Nevski Katedrali) ve Taş Köprü",
+  "il": "Kars",
+  "q": [
+   "Fethiye Camii ve Taş Köprü",
+   "Aleksandr Nevski Katedrali",
+   "Fethiye Camii",
+   "Taş Köprü"
+  ],
+  "eski": [
+   40.60694,
+   43.09361
+  ],
+  "yeni": [
+   40.60694,
+   43.09361
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Taş Köprü",
+    "ad": "Taş Köprü, Kaleiçi Mahallesi, Kars Merkez, Kars, Doğu Anadolu Bölgesi, 36100, Türkiye",
+    "t": "highway/residential",
+    "lat": 40.6118055,
+    "lng": 43.0887097,
+    "dEski": 681,
+    "dYeni": 681
+   }
+  ],
+  "wd": [
+   {
+    "q": "Fethiye Camii",
+    "id": "Q196161",
+    "ad": "Ani Katedrali",
+    "lat": 40.506111111111,
+    "lng": 43.572777777778,
+    "dEski": 42005,
+    "dYeni": 42005
+   }
+  ],
+  "rev": "Yusufpaşa Mahallesi, Kars Merkez, Kars, Doğu Anadolu Bölgesi, 36100, Türkiye"
+ },
+ {
+  "id": 8586,
+  "n": "Murat Köprüsü (Tarihi Murat Köprüsü)",
+  "il": "Muş",
+  "q": [
+   "Murat Köprüsü"
+  ],
+  "eski": [
+   38.80306,
+   41.48806
+  ],
+  "yeni": [
+   38.80306,
+   41.48806
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Murat Köprüsü",
+    "ad": "Tarihi Murat Köprüsü, Muş Merkez, Muş, Doğu Anadolu Bölgesi, Türkiye",
+    "t": "highway/unclassified",
+    "lat": 38.8627129,
+    "lng": 41.5125802,
+    "dEski": 6965,
+    "dYeni": 6965
+   },
+   {
+    "q": "Murat Köprüsü",
+    "ad": "Tarihi Murat Köprüsü, Muş Merkez, Muş, Doğu Anadolu Bölgesi, Türkiye",
+    "t": "tourism/attraction",
+    "lat": 38.8628915,
+    "lng": 41.5128166,
+    "dEski": 6990,
+    "dYeni": 6990
+   },
+   {
+    "q": "Murat Köprüsü",
+    "ad": "Tarihi Murat Köprüsü, Muş-Bingöl yolu, Karaköprü, Muş Merkez, Muş, Doğu Anadolu Bölgesi, 49250, Türkiye",
+    "t": "tourism/viewpoint",
+    "lat": 38.782189,
+    "lng": 41.4979547,
+    "dEski": 2474,
+    "dYeni": 2474
+   }
+  ],
+  "wd": [],
+  "rev": "Karaköprü, Muş Merkez, Muş, Doğu Anadolu Bölgesi, 49250, Türkiye"
+ },
+ {
+  "id": 8587,
+  "n": "Hüsrev Paşa Camii ve Kaya Çelebi Camii",
+  "il": "Van",
+  "q": [
+   "Hüsrev Paşa Camii ve Kaya Çelebi Camii",
+   "Hüsrev Paşa Camii",
+   "Kaya Çelebi Camii"
+  ],
+  "eski": [
+   38.50194,
+   43.34194
+  ],
+  "yeni": [
+   38.50194,
+   43.34194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Kaya Çelebi Camii",
+    "ad": "Kaya Çelebi Camii, Eski Kale Yolu, Yalı Mahallesi, Van, İpekyolu, Van, Doğu Anadolu Bölgesi, 65210, Türkiye",
+    "t": "amenity/place_of_worship",
+    "lat": 38.4978533,
+    "lng": 43.3407446,
+    "dEski": 466,
+    "dYeni": 466
+   }
+  ],
+  "wd": [
+   {
+    "q": "Hüsrev Paşa Camii",
+    "id": "Q139420457",
+    "ad": "Hüsrev Paşa Camii Şadırvanı",
+    "lat": 38.4983446641206,
+    "lng": 43.3386779849356,
+    "dEski": 490,
+    "dYeni": 490
+   },
+   {
+    "q": "Kaya Çelebi Camii",
+    "id": "Q127786929",
+    "ad": "Kaya Çelebi Camii",
+    "lat": 38.4977608,
+    "lng": 43.3407745,
+    "dEski": 476,
+    "dYeni": 476
+   }
+  ],
+  "rev": "Yalı Mahallesi, Van, İpekyolu, Van, Doğu Anadolu Bölgesi, 65040, Türkiye"
+ },
+ {
+  "id": 8589,
+  "n": "Diyarbakır Surları, Hevsel Bahçeleri ve On Gözlü Köprü",
+  "il": "Diyarbakır",
+  "q": [
+   "Diyarbakır Surları, Hevsel Bahçeleri ve On Gözlü Köprü",
+   "Diyarbakır Surları",
+   "Hevsel Bahçeleri",
+   "On Gözlü Köprü"
+  ],
+  "eski": [
+   37.88722,
+   40.22806
+  ],
+  "yeni": [
+   37.88722,
+   40.22806
+  ],
+  "kontrol": "Yanlış",
+  "nom": [
+   {
+    "q": "Diyarbakır Surları",
+    "ad": "Diyarbakır surları, Elazığ Bulvarı, Yenişehir Mahallesi, Yenişehir, Diyarbakır, Güneydoğu Anadolu Bölgesi, 211",
+    "t": "building/yes",
+    "lat": 37.9162655,
+    "lng": 40.2371428,
+    "dEski": 3327,
+    "dYeni": 3327
+   },
+   {
+    "q": "Hevsel Bahçeleri",
+    "ad": "Hevsel Bahçeleri, Cevat Paşa Mahallesi, Diyarbakır, Sur, Diyarbakır, Güneydoğu Anadolu Bölgesi, Türkiye",
+    "t": "landuse/orchard",
+    "lat": 37.92205,
+    "lng": 40.2451883,
+    "dEski": 4154,
+    "dYeni": 4154
+   },
+   {
+    "q": "Hevsel Bahçeleri",
+    "ad": "Hevsel Bahçeleri, Bağıvar Mahallesi, Diyarbakır, Sur, Diyarbakır, Güneydoğu Anadolu Bölgesi, Türkiye",
+    "t": "landuse/farmland",
+    "lat": 37.8992847,
+    "lng": 40.2393664,
+    "dEski": 1669,
+    "dYeni": 1669
+   },
+   {
+    "q": "On Gözlü Köprü",
+    "ad": "On Gözlü Köprü, Şehitlik Mahallesi, Yenişehir, Diyarbakır, Güneydoğu Anadolu Bölgesi, 21200, Türkiye",
+    "t": "highway/tertiary",
+    "lat": 37.8871651,
+    "lng": 40.2288931,
+    "dEski": 73,
+    "dYeni": 73
+   }
+  ],
+  "wd": [
+   {
+    "q": "Diyarbakır Surları",
+    "id": "Q7060882",
+    "ad": "Diyarbakır Kalesi",
+    "lat": 37.910861111111,
+    "lng": 40.227277777778,
+    "dEski": 2630,
+    "dYeni": 2630
+   },
+   {
+    "q": "Hevsel Bahçeleri",
+    "id": "Q19611498",
+    "ad": "Hevsel Bahçeleri",
+    "lat": 37.9075,
+    "lng": 40.2475,
+    "dEski": 2828,
+    "dYeni": 2828
+   },
+   {
+    "q": "On Gözlü Köprü",
+    "id": "Q5273857",
+    "ad": "Dicle Köprüsü",
+    "lat": 37.88719,
+    "lng": 40.22882,
+    "dEski": 67,
+    "dYeni": 67
+   }
+  ],
+  "rev": "On Gözlü Köprü, Şehitlik Mahallesi, Yenişehir, Diyarbakır, Güneydoğu Anadolu Bölgesi, 21200, Türkiye"
+ },
+ {
+  "id": 8590,
+  "n": "Tarihi Bakırcılar Çarşısı ve Bey Mahallesi",
+  "il": "Gaziantep",
+  "q": [
+   "Bakırcılar Çarşısı ve Bey Mahallesi",
+   "Bakırcılar Çarşısı",
+   "Bey Mahallesi"
+  ],
+  "eski": [
+   37.06306,
+   37.38194
+  ],
+  "yeni": [
+   37.06306,
+   37.38194
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Bakırcılar Çarşısı",
+    "ad": "Bakircilar Çarsisi, Eski Saray Caddesi, Alaybey Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu B",
+    "t": "tourism/attraction",
+    "lat": 37.0622505,
+    "lng": 37.3864207,
+    "dEski": 408,
+    "dYeni": 408
+   },
+   {
+    "q": "Bey Mahallesi",
+    "ad": "Bey Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu Bölgesi, Türkiye",
+    "t": "boundary/administrative",
+    "lat": 37.0624346,
+    "lng": 37.3769166,
+    "dEski": 451,
+    "dYeni": 451
+   }
+  ],
+  "wd": [
+   {
+    "q": "Bakırcılar Çarşısı",
+    "id": "Q6007327",
+    "ad": "Bakırcılar Çarşısı",
+    "lat": 37.0627937,
+    "lng": 37.3867912,
+    "dEski": 431,
+    "dYeni": 431
+   }
+  ],
+  "rev": "Karagöz Caddesi, Karagöz Mahallesi, Gaziantep, Şahinbey, Gaziantep, Güneydoğu Anadolu Bölgesi, 27400, Türkiye"
+ },
+ {
+  "id": 8591,
+  "n": "Deyrulzafaran Manastırı",
+  "il": "Mardin",
+  "q": [
+   "Deyrulzafaran Manastırı"
+  ],
+  "eski": [
+   37.3125,
+   40.79361
+  ],
+  "yeni": [
+   37.3125,
+   40.79361
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Deyrulzafaran Manastırı",
+    "ad": "Deyrulzafarân Manastırı, Mardin-Akıncı yolu, Şehidiye Mah., Ortaköy, Artuklu, Mardin, Güneydoğu Anadolu Bölges",
+    "t": "amenity/place_of_worship",
+    "lat": 37.299443,
+    "lng": 40.7928312,
+    "dEski": 1454,
+    "dYeni": 1454
+   }
+  ],
+  "wd": [
+   {
+    "q": "Deyrulzafaran Manastırı",
+    "id": "Q1776325",
+    "ad": "Deyrulzafarân Manastırı",
+    "lat": 37.299388888889,
+    "lng": 40.792611111111,
+    "dEski": 1461,
+    "dYeni": 1461
+   }
+  ],
+  "rev": "Kayacan Mah., Eskikale, Artuklu, Mardin, Güneydoğu Anadolu Bölgesi, 47100, Türkiye"
+ },
+ {
+  "id": 8592,
+  "n": "Zinciriye Medresesi ve Kasımiye Medresesi",
+  "il": "Mardin",
+  "q": [
+   "Zinciriye Medresesi ve Kasımiye Medresesi",
+   "Zinciriye Medresesi",
+   "Kasımiye Medresesi"
+  ],
+  "eski": [
+   37.31361,
+   40.73528
+  ],
+  "yeni": [
+   37.31361,
+   40.73528
+  ],
+  "kontrol": "Doğru",
+  "nom": [
+   {
+    "q": "Zinciriye Medresesi",
+    "ad": "Zinciriye Medresesi, 249 Kumru Sokak, Medrese Mah., Medrese Mahallesi, Artuklu, Mardin, Güneydoğu Anadolu Bölg",
+    "t": "building/yes",
+    "lat": 37.3142304,
+    "lng": 40.7398835,
+    "dEski": 413,
+    "dYeni": 413
+   },
+   {
+    "q": "Kasımiye Medresesi",
+    "ad": "Kasımiye Medresesi, 4. Sokak, Yenişehir Mah., Cumhuriyet Mah., Mardin, Artuklu, Mardin, Güneydoğu Anadolu Bölg",
+    "t": "tourism/attraction",
+    "lat": 37.3076107,
+    "lng": 40.7198051,
+    "dEski": 1523,
+    "dYeni": 1523
+   }
+  ],
+  "wd": [
+   {
+    "q": "Kasımiye Medresesi",
+    "id": "Q6051874",
+    "ad": "Kasımiye Medresesi",
+    "lat": 37.307579,
+    "lng": 40.7200623,
+    "dEski": 1504,
+    "dYeni": 1504
+   }
+  ],
+  "rev": "Cumhuriyet Meydanı, Şar Mahallesi, Mardin, Artuklu, Mardin, Güneydoğu Anadolu Bölgesi, 47100, Türkiye"
+ }
+]
