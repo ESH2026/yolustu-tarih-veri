@@ -1,0 +1,1937 @@
+[
+ {
+  "id": 6,
+  "n": "Sofraz Anıt Mezarı",
+  "il": "Adıyaman",
+  "lat": 37.626653,
+  "lng": 37.983594,
+  "nom": [],
+  "wd": [
+   {
+    "q": "Q109521521",
+    "name": "Sofraz Anıt Mezarı",
+    "lat": 37.6266708,
+    "lng": 37.9833755,
+    "d": 19
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "n": "Aziz Mercurius Yeraltı Şehri",
+  "il": "Aksaray",
+  "lat": 38.451589,
+  "lng": 34.23289,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 10,
+  "n": "Manastır Vadisi",
+  "il": "Aksaray",
+  "lat": 38.275573,
+  "lng": 34.371594,
+  "nom": [],
+  "wd": [
+   {
+    "q": "Q1776499",
+    "name": "Manastır Vadisi",
+    "lat": 38.26722222,
+    "lng": 34.36944444,
+    "d": 947
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "n": "Saratlı Kırkgöz Yeraltı Şehri",
+  "il": "Aksaray",
+  "lat": 38.445026,
+  "lng": 34.234511,
+  "nom": [],
+  "wd": [
+   {
+    "q": "Q109324727",
+    "name": "Saratlı Kırkgöz Yeraltı Şehri",
+    "lat": 38.4450257,
+    "lng": 34.2323221,
+    "d": 191
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "n": "Mucur Yeraltı Şehri",
+  "il": "Kırşehir",
+  "lat": 39.062191,
+  "lng": 34.375771,
+  "nom": [],
+  "wd": [
+   {
+    "q": "Q139430773",
+    "name": "Mucur Yeraltı Şehri",
+    "lat": 39.0620956,
+    "lng": 34.3757858,
+    "d": 11
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "n": "Alaşehir Ören Yeri (Philadelphia)",
+  "il": "Manisa",
+  "lat": 38.349411,
+  "lng": 28.517442,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 87,
+  "n": "Uzuncaburç (Diokaisareia) Ören Yeri",
+  "il": "Mersin",
+  "lat": 36.580555,
+  "lng": 33.924801,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 102,
+  "n": "Sedir Adası Ören Yeri (Kedreai)",
+  "il": "Muğla",
+  "lat": 36.993099,
+  "lng": 28.203528,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 105,
+  "n": "Uzunyuva Anıt Mezarı (Hekatomnos)",
+  "il": "Muğla",
+  "lat": 37.314986,
+  "lng": 27.782802,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 110,
+  "n": "Gülşehir Açık Saray Ören Yeri",
+  "il": "Nevşehir",
+  "lat": 38.738543,
+  "lng": 34.663119,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 111,
+  "n": "Gülşehir St. Jean Kilisesi",
+  "il": "Nevşehir",
+  "lat": 38.741101,
+  "lng": 34.634645,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 114,
+  "n": "Paşabağları Ören Yeri",
+  "il": "Nevşehir",
+  "lat": 38.677265,
+  "lng": 34.855688,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 119,
+  "n": "Andaval Ören Yeri",
+  "il": "Niğde",
+  "lat": 38.018718,
+  "lng": 34.740954,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 120,
+  "n": "Gümüşler Manastırı ve Yeraltı Şehri",
+  "il": "Niğde",
+  "lat": 37.998084,
+  "lng": 34.7722,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 123,
+  "n": "Küçük Ayvasıl (St. Anna) Kilisesi",
+  "il": "Trabzon",
+  "lat": 41.005997,
+  "lng": 39.723266,
+  "nom": [
+   {
+    "q": "Küçük Ayvasıl (St. Anna) Kilisesi, Trabzon",
+    "name": "Küçük Ayvasıl Kilisesi, Cevizaltı Sokak, Çarşı Mahallesi, Trabzon, Ortahisar, Trabzon, Karadeniz Bölgesi, 6111",
+    "t": "amenity/place_of_worship",
+    "lat": 41.0059848,
+    "lng": 39.7232301,
+    "d": 3
+   }
+  ],
+  "wd": []
+ },
+ {
+  "id": 130,
+  "n": "Cehennemağzı Mağaraları",
+  "il": "Zonguldak",
+  "lat": 41.291353,
+  "lng": 31.410273,
+  "nom": [
+   {
+    "q": "Cehennemağzı Mağaraları, Zonguldak",
+    "name": "Cehennemağzı Mağaraları Sokak, Süleymanlar Mahallesi, Ereğli, Zonguldak, Karadeniz Bölgesi, 67300, Türkiye",
+    "t": "highway/residential",
+    "lat": 41.2910847,
+    "lng": 31.409613,
+    "d": 63
+   },
+   {
+    "q": "Cehennemağzı Mağaraları, Zonguldak",
+    "name": "Cehennemağzı Mağaraları Sokak, Süleymanlar Mahallesi, Ereğli, Zonguldak, Karadeniz Bölgesi, 67300, Türkiye",
+    "t": "highway/footway",
+    "lat": 41.2920002,
+    "lng": 31.4126279,
+    "d": 209
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q49319098",
+    "name": "Cehennemağzı Mağaraları",
+    "lat": 41.316944444444,
+    "lng": 31.449166666667,
+    "d": 4319
+   }
+  ]
+ },
+ {
+  "id": 5004,
+  "n": "Adıyaman Müzesi",
+  "il": "Adıyaman",
+  "lat": 37.76302,
+  "lng": 38.278,
+  "nom": [
+   {
+    "q": "Müzesi, Adıyaman",
+    "name": "Adıyaman Müzesi, Atatürk Bulvarı Yanyolu, Yenipınar Mahallesi, Adıyaman Merkez, Adıyaman, Güneydoğu Anadolu Bö",
+    "t": "tourism/museum",
+    "lat": 37.7630223,
+    "lng": 38.277998,
+    "d": 0
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1997479
+   }
+  ]
+ },
+ {
+  "id": 5005,
+  "n": "Afyonkarahisar Müzesi",
+  "il": "Afyonkarahisar",
+  "lat": 38.78652,
+  "lng": 30.47331,
+  "nom": [
+   {
+    "q": "Müzesi, Afyonkarahisar",
+    "name": "Afyonkarahisar Müzesi, Turgut Özal Cd., Sadıkbey, Afyonkarahisar Merkez, Afyonkarahisar, Ege Bölgesi, 03211, T",
+    "t": "tourism/museum",
+    "lat": 38.7865192,
+    "lng": 30.4733131,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Afyonkarahisar",
+    "name": "Zafer Müzesi, Millî Birlik Cd., Karaman, Karaman Mahallesi, Afyonkarahisar Merkez, Afyonkarahisar, Ege Bölgesi",
+    "t": "tourism/museum",
+    "lat": 38.7578529,
+    "lng": 30.5385726,
+    "d": 6494
+   },
+   {
+    "q": "Müzesi, Afyonkarahisar",
+    "name": "Sucuk Müzesi, 2685. Sokak, Akçin, Afyonkarahisar Merkez, Afyonkarahisar, Ege Bölgesi, 03030, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.7826413,
+    "lng": 30.5705134,
+    "d": 8436
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1504449
+   }
+  ]
+ },
+ {
+  "id": 5007,
+  "n": "Aksaray Müzesi",
+  "il": "Aksaray",
+  "lat": 38.36056,
+  "lng": 33.99383,
+  "nom": [
+   {
+    "q": "Müzesi, Aksaray",
+    "name": "Aksaray Müzesi, Ankara - Adana Yolu, Hacılar Harmanı, Aksaray Merkez, Aksaray, İç Anadolu Bölgesi, 68000, Türk",
+    "t": "tourism/museum",
+    "lat": 38.360556,
+    "lng": 33.9938338,
+    "d": 1
+   },
+   {
+    "q": "Müzesi, Aksaray",
+    "name": "AKSARAY BELEDİYESİ ŞEHITLER MÜZESI, 68-30, Coğlaki, Aksaray Merkez, Aksaray, İç Anadolu Bölgesi, 68200, Türkiy",
+    "t": "tourism/museum",
+    "lat": 38.3714613,
+    "lng": 34.0408283,
+    "d": 4273
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1711583
+   }
+  ]
+ },
+ {
+  "id": 5008,
+  "n": "Amasya Müzesi",
+  "il": "Amasya",
+  "lat": 40.6495,
+  "lng": 35.82475,
+  "nom": [
+   {
+    "q": "Müzesi, Amasya",
+    "name": "Amasya Müzesi, 91, Mustafa Kemal Paşa Caddesi, Yüzevler, Üçler Mahallesi, Amasya, Karadeniz Bölgesi, 05100, Tü",
+    "t": "tourism/museum",
+    "lat": 40.6493787,
+    "lng": 35.8245466,
+    "d": 22
+   },
+   {
+    "q": "Müzesi, Amasya",
+    "name": "Ferhat ile Şirin Aşıklar Müzesi, Ferhat Arası Caddesi, Helvacı, Helvacı Mahallesi, Amasya, Karadeniz Bölgesi, ",
+    "t": "tourism/museum",
+    "lat": 40.6331601,
+    "lng": 35.8135655,
+    "d": 2047
+   },
+   {
+    "q": "Müzesi, Amasya",
+    "name": "Sabuncuoğlu Tıp ve Cerrahi Tarihi Müzesi, Habibi Sokak, Pirinççi, Pirinççi Mahallesi, Amasya, Karadeniz Bölges",
+    "t": "historic/building",
+    "lat": 40.6538059,
+    "lng": 35.8357478,
+    "d": 1044
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1618180
+   }
+  ]
+ },
+ {
+  "id": 5014,
+  "n": "Kahramankazan 15 Temmuz Şehitleri ve Demokrasi Müzesi",
+  "il": "Ankara",
+  "lat": 40.206,
+  "lng": 32.683,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5020,
+  "n": "Antalya Müzesi",
+  "il": "Antalya",
+  "lat": 36.88577,
+  "lng": 30.67976,
+  "nom": [
+   {
+    "q": "Müzesi, Antalya",
+    "name": "Antalya Arkeoloji Müzesi (Museum), 88, Konyaaltı Caddesi, Bahçelievler Mahallesi, Antalya, Muratpaşa, Antalya,",
+    "t": "tourism/museum",
+    "lat": 36.8857682,
+    "lng": 30.6797586,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Antalya",
+    "name": "Alanya Arkeoloji Müzesi, Ismail Hilmi Balci Caddesi, Saray Mahallesi, Alanya, Antalya, Akdeniz Bölgesi, 07400,",
+    "t": "tourism/museum",
+    "lat": 36.5439402,
+    "lng": 31.9889103,
+    "d": 122726
+   },
+   {
+    "q": "Müzesi, Antalya",
+    "name": "Side Müzesi, Side Caddesi, Selimiye, Side, Manavgat, Antalya, Akdeniz Bölgesi, 07380, Türkiye",
+    "t": "tourism/museum",
+    "lat": 36.769066,
+    "lng": 31.3909975,
+    "d": 64620
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1698805
+   }
+  ]
+ },
+ {
+  "id": 5021,
+  "n": "Antalya Aziz (St.) Nikolaos Anıt Müzesi",
+  "il": "Antalya",
+  "lat": 36.32251,
+  "lng": 29.84337,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5035,
+  "n": "Bilecik Müzesi",
+  "il": "Bilecik",
+  "lat": 40.14361,
+  "lng": 29.98194,
+  "nom": [
+   {
+    "q": "Müzesi, Bilecik",
+    "name": "Söğüt Ertuğrul Gazi Müzesi, Ertuğrul Gazi Caddesi, Sırhoca, Söğüt, Bilecik, Marmara Bölgesi, 11655, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.0151426,
+    "lng": 30.1816528,
+    "d": 22199
+   },
+   {
+    "q": "Müzesi, Bilecik",
+    "name": "Yaşayan Şehir Müzesi, Çarşı Sokak, Bahçelievler, Bahçelievler Mahallesi, Bilecik Merkez, Bilecik, Marmara Bölg",
+    "t": "tourism/museum",
+    "lat": 40.1562397,
+    "lng": 29.977558,
+    "d": 1453
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1353437
+   }
+  ]
+ },
+ {
+  "id": 5038,
+  "n": "Bolu Müzesi",
+  "il": "Bolu",
+  "lat": 40.7333,
+  "lng": 31.60705,
+  "nom": [
+   {
+    "q": "Müzesi, Bolu",
+    "name": "Bolu Müzesi, Katlı Otopark, Büyükcami Mahallesi, Bolu Merkez, Bolu, Karadeniz Bölgesi, 14500, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.7332951,
+    "lng": 31.6070484,
+    "d": 1
+   },
+   {
+    "q": "Müzesi, Bolu",
+    "name": "V Orman Bitki Müzesi, V Orman Araç Yolu, V Orman Resort, Çevreli, Mudurnu, Bolu, Karadeniz Bölgesi, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.5285907,
+    "lng": 31.050643,
+    "d": 52181
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1377782
+   }
+  ]
+ },
+ {
+  "id": 5040,
+  "n": "Burdur Müzesi",
+  "il": "Burdur",
+  "lat": 37.71955,
+  "lng": 30.28588,
+  "nom": [
+   {
+    "q": "Müzesi, Burdur",
+    "name": "Burdur Muzesi, Adliye Caddesi, Konak Mahallesi, Burdur Merkez, Burdur, Akdeniz Bölgesi, 15030, Türkiye",
+    "t": "tourism/museum",
+    "lat": 37.7195484,
+    "lng": 30.2858786,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Burdur",
+    "name": "Burdur Doga Tarihi Muzesi, Cumhuriyet Caddesi, Zafer Mahallesi, Burdur Merkez, Burdur, Akdeniz Bölgesi, 15200,",
+    "t": "tourism/museum",
+    "lat": 37.7141115,
+    "lng": 30.2812305,
+    "d": 730
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1600447
+   }
+  ]
+ },
+ {
+  "id": 5049,
+  "n": "Çankırı Müzesi",
+  "il": "Çankırı",
+  "lat": 40.5998,
+  "lng": 33.61662,
+  "nom": [
+   {
+    "q": "Müzesi, Çankırı",
+    "name": "Çankırı Müzesi, Atatürk Caddesi, Cumhuriyet, Cumhuriyet Mahallesi, Çankırı Merkez, Çankırı, İç Anadolu Bölgesi",
+    "t": "tourism/museum",
+    "lat": 40.5998034,
+    "lng": 33.6166196,
+    "d": 0
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1496075
+   }
+  ]
+ },
+ {
+  "id": 5051,
+  "n": "Çorum Müzesi",
+  "il": "Çorum",
+  "lat": 40.54105,
+  "lng": 34.9512,
+  "nom": [
+   {
+    "q": "Müzesi, Çorum",
+    "name": "Çorum Müzesi, Cengiz Topel Caddesi, Gülabibey Mahallesi, Çorum Merkez, Çorum, Karadeniz Bölgesi, 19100, Türkiy",
+    "t": "tourism/museum",
+    "lat": 40.5410546,
+    "lng": 34.9511966,
+    "d": 1
+   },
+   {
+    "q": "Müzesi, Çorum",
+    "name": "15 Temmuz Şehitler Müzesi, Gazi Caddesi, Bahçelievler Mahallesi, Çorum Merkez, Çorum, Karadeniz Bölgesi, 19000",
+    "t": "tourism/museum",
+    "lat": 40.5599038,
+    "lng": 34.9726968,
+    "d": 2774
+   },
+   {
+    "q": "Müzesi, Çorum",
+    "name": "Alacahöyük Müzesi, 19-50, Alacahüyük, Alaca, Çorum, Karadeniz Bölgesi, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.2330888,
+    "lng": 34.6959668,
+    "d": 40496
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1576055
+   }
+  ]
+ },
+ {
+  "id": 5054,
+  "n": "Denizli Kent Müzesi",
+  "il": "Denizli",
+  "lat": 37.78186,
+  "lng": 29.08517,
+  "nom": [
+   {
+    "q": "Kent Müzesi, Denizli",
+    "name": "Denizli Kent Müzesi, Gazi Mustafa Kemal Bulvan, Saraylar Mahallesi, Merkezefendi, Denizli, Ege Bölgesi, 20010,",
+    "t": "tourism/museum",
+    "lat": 37.7818572,
+    "lng": 29.0851685,
+    "d": 0
+   }
+  ],
+  "wd": []
+ },
+ {
+  "id": 5060,
+  "n": "Edirne Müzesi",
+  "il": "Edirne",
+  "lat": 41.67889,
+  "lng": 26.56077,
+  "nom": [
+   {
+    "q": "Müzesi, Edirne",
+    "name": "Edirne Müzesi, Kadir Paşa Mektep Sokak, Meydan Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türki",
+    "t": "tourism/museum",
+    "lat": 41.678894,
+    "lng": 26.5607674,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Edirne",
+    "name": "Sultan II.Beyazıd Külliyesi ve Sağlık Müzesi, 2. Beyazıt Caddesi, Yeniimaret Mahallesi, Edirne Merkez, Edirne,",
+    "t": "tourism/museum",
+    "lat": 41.6863046,
+    "lng": 26.5437758,
+    "d": 1634
+   },
+   {
+    "q": "Müzesi, Edirne",
+    "name": "Lozan Anıtı, İstasyon Caddesi, Karaağaç Mahallesi, Edirne Merkez, Edirne, Marmara Bölgesi, 22100, Türkiye",
+    "t": "historic/monument",
+    "lat": 41.6526224,
+    "lng": 26.5200197,
+    "d": 4471
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1063273
+   }
+  ]
+ },
+ {
+  "id": 5062,
+  "n": "Edirne Türk İslam Eserleri Müzesi",
+  "il": "Edirne",
+  "lat": 40.84962,
+  "lng": 26.63796,
+  "nom": [
+   {
+    "q": "Türk İslam Eserleri Müzesi, Edirne",
+    "name": "Selimiye Külliyesi Darülhadis Medresesi, Taş Odalar Sokak, Meydan Mahallesi, Edirne Merkez, Edirne, Marmara Bö",
+    "t": "building/yes",
+    "lat": 41.6779806,
+    "lng": 26.5603398,
+    "d": 92338
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6098147",
+    "name": "Türk-İslam Eserleri Müzesi",
+    "lat": 40.1816,
+    "lng": 29.0732,
+    "d": 218842
+   }
+  ]
+ },
+ {
+  "id": 5064,
+  "n": "Elazığ Müzesi",
+  "il": "Elazığ",
+  "lat": 38.67302,
+  "lng": 39.19011,
+  "nom": [
+   {
+    "q": "Müzesi, Elazığ",
+    "name": "Elazığ Arkeoloji ve Etnografya Müzesi, Elazığ-Keban yolu, Üniversite Mahallesi, Çaydaçıra Mahallesi, Elâzığ Me",
+    "t": "tourism/museum",
+    "lat": 38.673016,
+    "lng": 39.1901132,
+    "d": 1
+   },
+   {
+    "q": "Müzesi, Elazığ",
+    "name": "Muziki müzesi, Ahmet Kabaklı Sk., Harput, Elâzığ Merkez, Elazığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.7036119,
+    "lng": 39.2545528,
+    "d": 6546
+   },
+   {
+    "q": "Müzesi, Elazığ",
+    "name": "Kahve fincani müzesi, Ahmet Kabaklı Sk., Harput, Elâzığ Merkez, Elazığ, Doğu Anadolu Bölgesi, 23280, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.7038314,
+    "lng": 39.2544171,
+    "d": 6549
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1976512
+   }
+  ]
+ },
+ {
+  "id": 5065,
+  "n": "Erzurum Müzesi",
+  "il": "Erzurum",
+  "lat": 39.90345,
+  "lng": 41.27753,
+  "nom": [
+   {
+    "q": "Müzesi, Erzurum",
+    "name": "Baksı Müzesi, Bayburt - İspir Yolu, Bayburt Merkez, Bayburt, Karadeniz Bölgesi, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.3856758,
+    "lng": 40.5662973,
+    "d": 80808
+   },
+   {
+    "q": "Müzesi, Erzurum",
+    "name": "Erzurum Müzesi, Yenikapı Caddesi, Erzurum, Rabia Ana Mahallesi, Erzurum, Yakutiye, Erzurum, Doğu Anadolu Bölge",
+    "t": "tourism/museum",
+    "lat": 39.9033867,
+    "lng": 41.2773671,
+    "d": 16
+   },
+   {
+    "q": "Müzesi, Erzurum",
+    "name": "Atatürk Üniversitesi Biyoçeşitlilik Bilim Müzesi, Batı Kampüs Sokak, Üniversite, Erzurum, Yakutiye, Erzurum, D",
+    "t": "tourism/museum",
+    "lat": 39.8938581,
+    "lng": 41.2306054,
+    "d": 4143
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 2012105
+   }
+  ]
+ },
+ {
+  "id": 5071,
+  "n": "Giresun Müzesi",
+  "il": "Giresun",
+  "lat": 40.91944,
+  "lng": 38.39389,
+  "nom": [
+   {
+    "q": "Müzesi, Giresun",
+    "name": "Şebinkarahisar Atatürk Evi Müzesi, Küpeli Sokak, Bülbül Mah., Şebinkarahisar, Giresun, Karadeniz Bölgesi, 2840",
+    "t": "tourism/museum",
+    "lat": 40.2887384,
+    "lng": 38.4229355,
+    "d": 70174
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1754253
+   }
+  ]
+ },
+ {
+  "id": 5072,
+  "n": "Gümüşhane Müzesi",
+  "il": "Gümüşhane",
+  "lat": 40.46178,
+  "lng": 39.47573,
+  "nom": [
+   {
+    "q": "Müzesi",
+    "name": "Topkapı Sarayı, Harem Ağaları Taşlığı, Cankurtaran Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bölgesi, 3412",
+    "t": "tourism/museum",
+    "lat": 41.011344,
+    "lng": 28.9832034,
+    "d": 885616
+   },
+   {
+    "q": "Müzesi",
+    "name": "Türk ve İslam Eserleri Müzesi, Atmeydanı Caddesi, Binbirdirek Mahallesi, İstanbul, Fatih, İstanbul, Marmara Bö",
+    "t": "tourism/museum",
+    "lat": 41.0062801,
+    "lng": 28.974915,
+    "d": 886306
+   },
+   {
+    "q": "Müzesi",
+    "name": "Gökyay Vakfı Satranç Müzesi, 3, Ulucanlar Caddesi, Samanpazarı, Hacettepe Mahallesi, Altındağ, Ankara, İç Anad",
+    "t": "tourism/museum",
+    "lat": 39.9346959,
+    "lng": 32.8633082,
+    "d": 564524
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1856241
+   }
+  ]
+ },
+ {
+  "id": 5074,
+  "n": "Isparta Müzesi",
+  "il": "Isparta",
+  "lat": 37.77083,
+  "lng": 30.55833,
+  "nom": [
+   {
+    "q": "Müzesi, Isparta",
+    "name": "Yalvaç Müzesi, 32-10, Pazaraşağı, Yalvaç, Isparta, Akdeniz Bölgesi, 32400, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.2981244,
+    "lng": 31.1786474,
+    "d": 79933
+   },
+   {
+    "q": "Müzesi, Isparta",
+    "name": "Etnografya Müzesi, Müslim Sevgi Caddesi, Keçeci Mahallesi, Isparta Belediyesi, Isparta Merkez, Isparta, Akdeni",
+    "t": "tourism/museum",
+    "lat": 37.7548461,
+    "lng": 30.5504744,
+    "d": 1907
+   },
+   {
+    "q": "Müzesi, Isparta",
+    "name": "Misparta Koku Müzesi, 2224. Sokak, Turan Mahallesi, Isparta Belediyesi, Isparta Merkez, Isparta, Akdeniz Bölge",
+    "t": "tourism/museum",
+    "lat": 37.7567236,
+    "lng": 30.5525801,
+    "d": 1648
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1606652
+   }
+  ]
+ },
+ {
+  "id": 5075,
+  "n": "Isparta Uluborlu Müzesi",
+  "il": "Isparta",
+  "lat": 38.07874,
+  "lng": 30.44918,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5081,
+  "n": "Mehmet Akif Ersoy Hatıra Evi",
+  "il": "İstanbul",
+  "lat": 41.02787,
+  "lng": 28.78719,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5089,
+  "n": "İstanbul Türbeler Müzesi",
+  "il": "İstanbul",
+  "lat": 41.02591,
+  "lng": 28.98281,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5094,
+  "n": "İzmir Efes Yamaç Evler",
+  "il": "İzmir",
+  "lat": 38.49253,
+  "lng": 27.09093,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5101,
+  "n": "Kahramanmaraş Müzesi",
+  "il": "Kahramanmaraş",
+  "lat": 37.57389,
+  "lng": 36.92611,
+  "nom": [
+   {
+    "q": "Müzesi, Kahramanmaraş",
+    "name": "Uğur Böceği ve Kelebek Müzesi, Kayseri-Kahramanmaraş Yolu, Kazım Karabekir Mah., Hasancıklı, Onikişubat, Kahra",
+    "t": "building/yes",
+    "lat": 37.6041244,
+    "lng": 36.7838344,
+    "d": 12979
+   },
+   {
+    "q": "Müzesi, Kahramanmaraş",
+    "name": "Edebiyat Müzesi, 29005, Gazi Paşa Mah., Kahramanmaraş, Dulkadiroğlu, Kahramanmaraş, Akdeniz Bölgesi, 36002, Tü",
+    "t": "tourism/museum",
+    "lat": 37.5939379,
+    "lng": 36.9296415,
+    "d": 2251
+   },
+   {
+    "q": "Müzesi, Kahramanmaraş",
+    "name": "Dondurma Müzesi, 42015 Sk, Kapalı Çarşı, Kurtuluş, Kurtuluş Mahallesi, Dulkadiroğlu, Kahramanmaraş, Akdeniz Bö",
+    "t": "tourism/museum",
+    "lat": 37.5841345,
+    "lng": 36.9270195,
+    "d": 1142
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1937339
+   }
+  ]
+ },
+ {
+  "id": 5102,
+  "n": "Elbistan Şehir Müzesi",
+  "il": "Kahramanmaraş",
+  "lat": 38.20216,
+  "lng": 37.19062,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5103,
+  "n": "Karaman Müzesi",
+  "il": "Karaman",
+  "lat": 37.18256,
+  "lng": 33.21168,
+  "nom": [
+   {
+    "q": "Müzesi, Karaman",
+    "name": "Karaman Müzesi, Atatürk Bulvarı, İmaret Mahallesi, Karaman Merkez, Karaman, İç Anadolu Bölgesi, 70100, Türkiye",
+    "t": "tourism/museum",
+    "lat": 37.1825604,
+    "lng": 33.2116819,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Karaman",
+    "name": "Zafer Müzesi, Millî Birlik Cd., Karaman, Karaman Mahallesi, Afyonkarahisar Merkez, Afyonkarahisar, Ege Bölgesi",
+    "t": "tourism/museum",
+    "lat": 38.7578529,
+    "lng": 30.5385726,
+    "d": 292533
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1781471
+   }
+  ]
+ },
+ {
+  "id": 5104,
+  "n": "Ermenek Müzesi",
+  "il": "Karaman",
+  "lat": 36.6389,
+  "lng": 32.88887,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5106,
+  "n": "Kars Müzesi",
+  "il": "Kars",
+  "lat": 40.61335,
+  "lng": 43.11011,
+  "nom": [
+   {
+    "q": "Müzesi, Kars",
+    "name": "Kars Müzesi̇, Cumhuriyet Caddesi, İstasyon Mahallesi, Kars Merkez, Kars, Doğu Anadolu Bölgesi, 36000, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.6133509,
+    "lng": 43.1101093,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Kars",
+    "name": "Kafkas Cephesi Harp Tarihi Müzesi, 1. Aralık Sokak, Şehitler Mahallesi, Kars Merkez, Kars, Doğu Anadolu Bölges",
+    "t": "tourism/museum",
+    "lat": 40.5909827,
+    "lng": 43.0958296,
+    "d": 2764
+   },
+   {
+    "q": "Müzesi, Kars",
+    "name": "Peynir Müzesi, Resul Yıldız Caddesi, Ortakapı Mahallesi, Kars Merkez, Kars, Doğu Anadolu Bölgesi, 36100, Türki",
+    "t": "tourism/museum",
+    "lat": 40.6015803,
+    "lng": 43.0904907,
+    "d": 2111
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 2081534
+   }
+  ]
+ },
+ {
+  "id": 5107,
+  "n": "Kastamonu Müzesi",
+  "il": "Kastamonu",
+  "lat": 41.37374,
+  "lng": 33.77572,
+  "nom": [
+   {
+    "q": "Müzesi, Kastamonu",
+    "name": "Kastamonu Arkeoloji Müzesi, Cumhuriyet Caddesi, İsfendiyar, İsfendiyar Mahallesi, Kastamonu Merkez, Kastamonu,",
+    "t": "tourism/museum",
+    "lat": 41.3737352,
+    "lng": 33.7757237,
+    "d": 1
+   },
+   {
+    "q": "Müzesi, Kastamonu",
+    "name": "Şapka Müzesi, Koru Sokak, Saraçlar, Saraçlar Mahallesi, Kastamonu Merkez, Kastamonu, Karadeniz Bölgesi, 37100,",
+    "t": "tourism/museum",
+    "lat": 41.3657685,
+    "lng": 33.7642155,
+    "d": 1307
+   },
+   {
+    "q": "Müzesi, Kastamonu",
+    "name": "Liva Paşa Etnografya Müzesi, Cumhuriyet Caddesi, İsfendiyar, Hepkebirler Mahallesi, Kastamonu Merkez, Kastamon",
+    "t": "tourism/museum",
+    "lat": 41.3750641,
+    "lng": 33.7754998,
+    "d": 148
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1441019
+   }
+  ]
+ },
+ {
+  "id": 5111,
+  "n": "Kayseri Güpgüpoğlu Konağı Etnografya Müzesi",
+  "il": "Kayseri",
+  "lat": 38.71858,
+  "lng": 35.49112,
+  "nom": [],
+  "wd": [
+   {
+    "q": "Q132089307",
+    "name": "Güpgüpoğlu Konağı Etnografya Müzesi",
+    "lat": 38.7184372,
+    "lng": 35.4909744,
+    "d": 20
+   }
+  ]
+ },
+ {
+  "id": 5113,
+  "n": "Kayseri Örenşehir Örenyer",
+  "il": "Kayseri",
+  "lat": 38.99686,
+  "lng": 36.65016,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5114,
+  "n": "Kırklareli Müzesi",
+  "il": "Kırklareli",
+  "lat": 41.73371,
+  "lng": 27.22483,
+  "nom": [
+   {
+    "q": "Müzesi, Kırklareli",
+    "name": "Kırklareli Müzesi, Mustafa Kemal Bulvarı, Karakaş Mahallesi, Karacaibrahim, Karacaibrahim Mahallesi, Kırklarel",
+    "t": "tourism/museum",
+    "lat": 41.733711,
+    "lng": 27.2248336,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Kırklareli",
+    "name": "Büyükkarıştıran Etnografya Müzesi, Kervan Sokak, Yeni, Yeni Mahalle, Büyükkarıştıran, Lüleburgaz, Kırklareli, ",
+    "t": "tourism/museum",
+    "lat": 41.2987774,
+    "lng": 27.5462619,
+    "d": 55273
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1083443
+   }
+  ]
+ },
+ {
+  "id": 5116,
+  "n": "Kırşehir Müzesi",
+  "il": "Kırşehir",
+  "lat": 39.14861,
+  "lng": 34.15861,
+  "nom": [
+   {
+    "q": "Müzesi, Kırşehir",
+    "name": "Kalehöyük Arkeoloji Müzesi, Balâ yolu, Kaleköy, Kaman, Kırşehir, İç Anadolu Bölgesi, Türkiye",
+    "t": "tourism/museum",
+    "lat": 39.3456801,
+    "lng": 33.7909497,
+    "d": 38504
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1650186
+   }
+  ]
+ },
+ {
+  "id": 5117,
+  "n": "Kırşehir Ahilik Müzesi",
+  "il": "Kırşehir",
+  "lat": 39.14825,
+  "lng": 34.15887,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5123,
+  "n": "Konya Akşehir N.hoca Ark.ve Etn.müzesi",
+  "il": "Konya",
+  "lat": 38.35676,
+  "lng": 31.41132,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5131,
+  "n": "Kütahya Müzesi",
+  "il": "Kütahya",
+  "lat": 39.41704,
+  "lng": 29.97608,
+  "nom": [
+   {
+    "q": "Müzesi, Kütahya",
+    "name": "Sadık Atakan Özel Çini Müzesi, Gediz Cd., Kütahya Merkez, Kütahya, Ege Bölgesi, 43000, Türkiye",
+    "t": "historic/building",
+    "lat": 39.41707,
+    "lng": 29.9750615,
+    "d": 88
+   },
+   {
+    "q": "Müzesi, Kütahya",
+    "name": "Kütahya Hava Müzesi, Kütahya - Balıkesir Yolu, Cumhuriyet Mahallesi, Kütahya Merkez, Kütahya, Ege Bölgesi, 430",
+    "t": "tourism/museum",
+    "lat": 39.4122484,
+    "lng": 30.020149,
+    "d": 3823
+   },
+   {
+    "q": "Müzesi, Kütahya",
+    "name": "Kütahya Arkeoloji ve Maden Müzesi, Bozüyük - Kütahya Yolu, İnköy, Kütahya Merkez, Kütahya, Ege Bölgesi, 43100,",
+    "t": "tourism/museum",
+    "lat": 39.4437051,
+    "lng": 30.0037981,
+    "d": 3802
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1422270
+   }
+  ]
+ },
+ {
+  "id": 5132,
+  "n": "Malatya Atatürk Anı Evi ve Etnoğrafya Müzesi",
+  "il": "Malatya",
+  "lat": 38.34844,
+  "lng": 38.32546,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5133,
+  "n": "Malatya Müzesi",
+  "il": "Malatya",
+  "lat": 38.34291,
+  "lng": 38.32471,
+  "nom": [
+   {
+    "q": "Müzesi, Malatya",
+    "name": "Malatya Müzesi, Sonsuz Sokak, Kernek, Kernek Mahallesi, Malatya, Battalgazi, Malatya, Doğu Anadolu Bölgesi, 44",
+    "t": "tourism/museum",
+    "lat": 38.3429137,
+    "lng": 38.3247088,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Malatya",
+    "name": "Savaş Makineleri Açık Hava Müzesi, Sevgi Duvarı, Yakınca Mahallesi, Yeşilyurt, Malatya, Doğu Anadolu Bölgesi, ",
+    "t": "tourism/museum",
+    "lat": 38.3342822,
+    "lng": 38.2126283,
+    "d": 9822
+   },
+   {
+    "q": "Müzesi, Malatya",
+    "name": "Malatya Kent Müzesi, Erenler Sokak, Kernek, Fırat Mahallesi, Malatya, Battalgazi, Malatya, Doğu Anadolu Bölges",
+    "t": "tourism/museum",
+    "lat": 38.3473118,
+    "lng": 38.3279274,
+    "d": 564
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1951935
+   }
+  ]
+ },
+ {
+  "id": 5134,
+  "n": "Manisa Müzesi",
+  "il": "Manisa",
+  "lat": 38.61488,
+  "lng": 27.4008,
+  "nom": [
+   {
+    "q": "Müzesi, Manisa",
+    "name": "Manisa Müzesi, 159, Mimar Sinan Bulvarı, Akmescit Mahallesi, Yunus Emre, Manisa, Ege Bölgesi, 45110, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.6148766,
+    "lng": 27.4007968,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Manisa",
+    "name": "Manisa Kurtuluş Müzesi, Mimar Sinan Bulvarı, Laleli Mahallesi, Yunus Emre, Manisa, Ege Bölgesi, 45030, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.6155742,
+    "lng": 27.3964623,
+    "d": 385
+   },
+   {
+    "q": "Müzesi, Manisa",
+    "name": "Manisa Mevevihane Müzesi, Murat Caddesi, Çarşı Mahallesi, Manisa, Şehzadeler, Manisa, Ege Bölgesi, 45010, Türk",
+    "t": "tourism/museum",
+    "lat": 38.6084252,
+    "lng": 27.4399817,
+    "d": 3479
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1403111
+   }
+  ]
+ },
+ {
+  "id": 5135,
+  "n": "Mardin Müzesi",
+  "il": "Mardin",
+  "lat": 37.31378,
+  "lng": 40.73463,
+  "nom": [
+   {
+    "q": "Müzesi, Mardin",
+    "name": "Mardin Müzesi, 241 Erdes Sk., Şar Mahallesi, Mardin, Artuklu, Mardin, Güneydoğu Anadolu Bölgesi, 47100, Türkiy",
+    "t": "tourism/museum",
+    "lat": 37.313782,
+    "lng": 40.7346344,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Mardin",
+    "name": "Telkari Müzesi, Ulus Caddesi, Akçakaya Mahallesi, Midyat, Mardin, Güneydoğu Anadolu Bölgesi, 47510, Türkiye",
+    "t": "tourism/museum",
+    "lat": 37.4153134,
+    "lng": 41.3756663,
+    "d": 57767
+   },
+   {
+    "q": "Müzesi, Mardin",
+    "name": "Midyat Kent Müzesi, Dr. Alaaettin Aslan Caddesi, Ulucami Mahallesi, Düzoba, Midyat, Mardin, Güneydoğu Anadolu ",
+    "t": "tourism/museum",
+    "lat": 37.4252135,
+    "lng": 41.3359233,
+    "d": 54562
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 2179320
+   }
+  ]
+ },
+ {
+  "id": 5138,
+  "n": "Mersin Müzesi",
+  "il": "Mersin",
+  "lat": 36.78134,
+  "lng": 34.60011,
+  "nom": [
+   {
+    "q": "Müzesi, Mersin",
+    "name": "Mersin Deniz Müzesi, Adnan Menderes Bulvarı, Gazi Mahallesi, Yenişehir, Mersin, Akdeniz Bölgesi, 33140, Türkiy",
+    "t": "tourism/museum",
+    "lat": 36.7813428,
+    "lng": 34.6001078,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Mersin",
+    "name": "Silifke Müzesi, Antalya - Mersin Yolu, Atik, Silifke, Mersin, Akdeniz Bölgesi, 33960, Türkiye",
+    "t": "tourism/museum",
+    "lat": 36.373513,
+    "lng": 33.9423927,
+    "d": 74201
+   },
+   {
+    "q": "Müzesi, Mersin",
+    "name": "Taşucu Aslan Eyce Amfora Müzesi, İsmet İnönü Caddesi, Taşucu, Silifke, Mersin, Akdeniz Bölgesi, 33900, Türkiye",
+    "t": "tourism/museum",
+    "lat": 36.3177212,
+    "lng": 33.8780141,
+    "d": 82572
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1886177
+   }
+  ]
+ },
+ {
+  "id": 5151,
+  "n": "Muğla Müzesi",
+  "il": "Muğla",
+  "lat": 37.21742,
+  "lng": 28.36856,
+  "nom": [
+   {
+    "q": "Müzesi, Muğla",
+    "name": "Muğla Müzesi, Ahmet Yesevi Sokak, Müştakbey Mahallesi, Muğla, Menteşe, Muğla, Ege Bölgesi, 48050, Türkiye",
+    "t": "tourism/museum",
+    "lat": 37.2174224,
+    "lng": 28.3685637,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Muğla",
+    "name": "Milas Müzesi, 13, Köprüler Meydanı, Ahmetçavuş-Hayıtlı Mah., Milas, Muğla, Ege Bölgesi, 48200, Türkiye",
+    "t": "tourism/museum",
+    "lat": 37.3132661,
+    "lng": 27.7842146,
+    "d": 52798
+   },
+   {
+    "q": "Müzesi, Muğla",
+    "name": "Zeki Müren Sanat Müzesi, Zeki Müren Caddesi, Kumbahçe, Bodrum, Muğla, Ege Bölgesi, 48440, Türkiye",
+    "t": "tourism/museum",
+    "lat": 37.0302623,
+    "lng": 27.4397318,
+    "d": 84938
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1579164
+   }
+  ]
+ },
+ {
+  "id": 5156,
+  "n": "Nevşehir Müzesi",
+  "il": "Nevşehir",
+  "lat": 38.62788,
+  "lng": 34.72516,
+  "nom": [
+   {
+    "q": "Müzesi, Nevşehir",
+    "name": "Nevşehir Müzesi, Kayseri Caddesi, 350 Evler, Nevşehir İl Merkezi, Nevşehir Merkez, Nevşehir, İç Anadolu Bölges",
+    "t": "tourism/museum",
+    "lat": 38.6278791,
+    "lng": 34.7251566,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Nevşehir",
+    "name": "Hacı Bektaş-ı Veli Türbesi, Hacıbektaş İlçe Merkezi, Hacıbektaş, Nevşehir, İç Anadolu Bölgesi, 50800, Türkiye",
+    "t": "leisure/park",
+    "lat": 38.9431151,
+    "lng": 34.5628466,
+    "d": 37771
+   },
+   {
+    "q": "Müzesi, Nevşehir",
+    "name": "Etnoğrafya Müzesi, Cumhuriyet Meydanı, Ortahisar, Ortahisar Beldesi, Ürgüp, Nevşehir, İç Anadolu Bölgesi, 5065",
+    "t": "tourism/museum",
+    "lat": 38.6213041,
+    "lng": 34.8648523,
+    "d": 12157
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1725997
+   }
+  ]
+ },
+ {
+  "id": 5158,
+  "n": "Ordu Müzesi",
+  "il": "Ordu",
+  "lat": 40.98278,
+  "lng": 37.87528,
+  "nom": [
+   {
+    "q": "Müzesi, Ordu",
+    "name": "Fatsa Matematik Müzesi, Gaye Sokak, Fatsa, Mustafakemalpaşa Mahallesi, Fatsa, Ordu, Karadeniz Bölgesi, 52400, ",
+    "t": "tourism/museum",
+    "lat": 41.0319716,
+    "lng": 37.4873526,
+    "d": 33008
+   },
+   {
+    "q": "Müzesi, Ordu",
+    "name": "Ünye Belediyesi Yaşayan Kültürel Miras Müzesi, Hacı Emin Caddesi, Hamidiye, Ünye, Ordu, Karadeniz Bölgesi, 523",
+    "t": "tourism/museum",
+    "lat": 41.1307179,
+    "lng": 37.2833482,
+    "d": 52287
+   },
+   {
+    "q": "Müzesi, Ordu",
+    "name": "Yaşayan Kültürel Miras Müzesi, Hacı Emin Caddesi, Hamidiye, Ünye, Ordu, Karadeniz Bölgesi, 52300, Türkiye",
+    "t": "tourism/museum",
+    "lat": 41.1307672,
+    "lng": 37.2833197,
+    "d": 52291
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1717102
+   }
+  ]
+ },
+ {
+  "id": 5159,
+  "n": "Osmaniye Müzesi",
+  "il": "Osmaniye",
+  "lat": 37.05466,
+  "lng": 36.22308,
+  "nom": [
+   {
+    "q": "Müzesi, Osmaniye",
+    "name": "2023 Açıkhava Müzesi, Musa Şahin Bulvarı, Esenevler Mahallesi, Alibeyli Mahallesi, Osmaniye Merkez, Osmaniye, ",
+    "t": "tourism/museum",
+    "lat": 37.0756017,
+    "lng": 36.2491135,
+    "d": 3280
+   },
+   {
+    "q": "Müzesi, Osmaniye",
+    "name": "Fıstık Müzesi, Profesör Dr. Kazım Tülücü Bulvarı, Fakıuşağı, Dereobası, Osmaniye Merkez, Osmaniye, Akdeniz Böl",
+    "t": "tourism/museum",
+    "lat": 37.0537311,
+    "lng": 36.2306705,
+    "d": 681
+   },
+   {
+    "q": "Müzesi, Osmaniye",
+    "name": "Osmaniye Müzesi, Güney Çevre Yolu Bulvarı, Gebeli, Karacalar, Osmaniye Merkez, Osmaniye, Akdeniz Bölgesi, 8002",
+    "t": "tourism/museum",
+    "lat": 37.0546595,
+    "lng": 36.2230751,
+    "d": 0
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1944854
+   }
+  ]
+ },
+ {
+  "id": 5161,
+  "n": "Rize Müzesi",
+  "il": "Rize",
+  "lat": 41.02443,
+  "lng": 40.51587,
+  "nom": [
+   {
+    "q": "Müzesi, Rize",
+    "name": "Rize Atatürk Evi Müzesi, Atatürk Caddesi, Müftü Mahallesi, Rize Merkez, Rize, Karadeniz Bölgesi, 53020, Türkiy",
+    "t": "tourism/museum",
+    "lat": 41.0234038,
+    "lng": 40.5341522,
+    "d": 1538
+   },
+   {
+    "q": "Müzesi, Rize",
+    "name": "Atatürk Müzesi, Atatürk Caddesi, Piriçelebi Mahallesi, Rize Merkez, Rize, Karadeniz Bölgesi, 53020, Türkiye",
+    "t": "tourism/museum",
+    "lat": 41.0249492,
+    "lng": 40.5154037,
+    "d": 70
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1882417
+   }
+  ]
+ },
+ {
+  "id": 5162,
+  "n": "Sakarya Müzesi",
+  "il": "Sakarya",
+  "lat": 40.77715,
+  "lng": 30.40234,
+  "nom": [
+   {
+    "q": "Müzesi, Sakarya",
+    "name": "Gökyay Vakfı Satranç Müzesi, 3, Ulucanlar Caddesi, Samanpazarı, Hacettepe Mahallesi, Altındağ, Ankara, İç Anad",
+    "t": "tourism/museum",
+    "lat": 39.9346959,
+    "lng": 32.8633082,
+    "d": 228593
+   },
+   {
+    "q": "Müzesi, Sakarya",
+    "name": "Deprem Müzesi, Kavaklar Caddesi, Cumhuriyet Mahallesi, Sakarya, Adapazarı, Sakarya, Marmara Bölgesi, 54040, Tü",
+    "t": "tourism/museum",
+    "lat": 40.7771518,
+    "lng": 30.402341,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Sakarya",
+    "name": "Halide Edip Adıvar ve Kadın Kahramanlar Müzesi, Sakarya Kümeevleri, Şentepe Mahallesi, Sakarya, Polatlı, Ankar",
+    "t": "tourism/museum",
+    "lat": 39.5028091,
+    "lng": 32.0763052,
+    "d": 200808
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1314191
+   }
+  ]
+ },
+ {
+  "id": 5165,
+  "n": "Samsun Müzesi",
+  "il": "Samsun",
+  "lat": 41.30685,
+  "lng": 36.33428,
+  "nom": [
+   {
+    "q": "Müzesi, Samsun",
+    "name": "Gazi Müzesi, Gazi Caddesi, Kale Mahallesi, Samsun, İlkadım, Samsun, Karadeniz Bölgesi, 55030, Türkiye",
+    "t": "tourism/museum",
+    "lat": 41.2901614,
+    "lng": 36.3323946,
+    "d": 1862
+   },
+   {
+    "q": "Müzesi, Samsun",
+    "name": "Ambarköy Açık Hava Müzesi, Samsun - Ladik yolu, Hacıalipınar, İbi, Ladik, Samsun, Karadeniz Bölgesi, 55760, Tü",
+    "t": "tourism/museum",
+    "lat": 40.9329425,
+    "lng": 35.8992889,
+    "d": 55284
+   },
+   {
+    "q": "Müzesi, Samsun",
+    "name": "Samsun Kent Müzesi, Atatürk Bulvarı, Zafer Mahallesi, Samsun, İlkadım, Samsun, Karadeniz Bölgesi, 55030, Türki",
+    "t": "tourism/museum",
+    "lat": 41.286454,
+    "lng": 36.33983,
+    "d": 2315
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1597670
+   }
+  ]
+ },
+ {
+  "id": 5166,
+  "n": "Sinop Arslantorunlar Etnografya Müzesi",
+  "il": "Sinop",
+  "lat": 42.02644,
+  "lng": 35.15282,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5167,
+  "n": "Sinop Müzesi",
+  "il": "Sinop",
+  "lat": 42.02768,
+  "lng": 35.15149,
+  "nom": [
+   {
+    "q": "Müzesi, Sinop",
+    "name": "Sinop Arkeoloji Müzesi, Hakimiyet Cad., Kefevi Mahallesi, Sinop Merkez, Sinop, Karadeniz Bölgesi, 57000, Türki",
+    "t": "tourism/museum",
+    "lat": 42.0275415,
+    "lng": 35.1510715,
+    "d": 38
+   },
+   {
+    "q": "Müzesi, Sinop",
+    "name": "Yaşayan Kültürel Miras Müzesi, Kastamonu-Amasya yolu, Zincirlikuyu, Çorak, Boyabat, Sinop, Karadeniz Bölgesi, ",
+    "t": "tourism/museum",
+    "lat": 41.4658659,
+    "lng": 34.7668323,
+    "d": 70150
+   },
+   {
+    "q": "Müzesi, Sinop",
+    "name": "Etnografya Müzesi, Büyükçeşme Sk., Kefevi Mahallesi, Sinop Merkez, Sinop, Karadeniz Bölgesi, 57000, Türkiye",
+    "t": "tourism/museum",
+    "lat": 42.0264408,
+    "lng": 35.1528152,
+    "d": 176
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1471130
+   }
+  ]
+ },
+ {
+  "id": 5175,
+  "n": "Tekirdağ Müzesi",
+  "il": "Tekirdağ",
+  "lat": 40.97579,
+  "lng": 27.51266,
+  "nom": [
+   {
+    "q": "Müzesi, Tekirdağ",
+    "name": "Tekirdağ Arkeoloji ve Etnografya Müzesi, Rakoczi Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ",
+    "t": "tourism/museum",
+    "lat": 40.9757871,
+    "lng": 27.5126622,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Tekirdağ",
+    "name": "Rakoczi Müzesi, 36, Rakoczi Caddesi, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölgesi, 59",
+    "t": "tourism/museum",
+    "lat": 40.9741185,
+    "lng": 27.5099499,
+    "d": 294
+   },
+   {
+    "q": "Müzesi, Tekirdağ",
+    "name": "Müzik Teknolojileri Müzesi, 4, Sefa Sokak, Ertuğrul Mahallesi, Tekirdağ, Süleymanpaşa, Tekirdağ, Marmara Bölge",
+    "t": "tourism/museum",
+    "lat": 40.9764292,
+    "lng": 27.5109839,
+    "d": 158
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1169069
+   }
+  ]
+ },
+ {
+  "id": 5176,
+  "n": "Tunceli Müzesi",
+  "il": "Tunceli",
+  "lat": 39.10443,
+  "lng": 39.54715,
+  "nom": [
+   {
+    "q": "Müzesi, Tunceli",
+    "name": "Tunceli Müzesi, Behice Boran Sokak, Moğultay Mahallesi, Tunceli, Tunceli Merkez, Tunceli, Doğu Anadolu Bölgesi",
+    "t": "tourism/museum",
+    "lat": 39.1044253,
+    "lng": 39.5471528,
+    "d": 1
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1964030
+   }
+  ]
+ },
+ {
+  "id": 5178,
+  "n": "Tokat Latifoğlu Konağı",
+  "il": "Tokat",
+  "lat": 40.31398,
+  "lng": 36.55244,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5179,
+  "n": "Tokat Müzesi",
+  "il": "Tokat",
+  "lat": 40.31605,
+  "lng": 36.54659,
+  "nom": [
+   {
+    "q": "Müzesi, Tokat",
+    "name": "Tokat Atatürk Evi Müzesi, Fevzii Çakmak Paşa Caddesi, Devegörmez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.3069855,
+    "lng": 36.5592413,
+    "d": 1472
+   },
+   {
+    "q": "Müzesi, Tokat",
+    "name": "Gaziosman Paşa Plevne Müzesi, Fevzii Çakmak Paşa Caddesi, Devegörmez, Tokat, Karadeniz Bölgesi, 60100, Türkiye",
+    "t": "tourism/museum",
+    "lat": 40.3070295,
+    "lng": 36.5591136,
+    "d": 1461
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1687402
+   }
+  ]
+ },
+ {
+  "id": 5181,
+  "n": "Uşak Müzesi",
+  "il": "Uşak",
+  "lat": 38.66514,
+  "lng": 29.40732,
+  "nom": [
+   {
+    "q": "Müzesi, Uşak",
+    "name": "Uşak Arkeoloji Müzesi, 29/D, Orhan Dengiz Bulvarı, Fatih Mahallesi, Uşak, Ege Bölgesi, 64100, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.6651425,
+    "lng": 29.4073197,
+    "d": 0
+   },
+   {
+    "q": "Müzesi, Uşak",
+    "name": "Kilim Müzesi, Eşme-Ulubey-Uşak Yolu, Eşme, Uşak, Ege Bölgesi, 64600, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.3928796,
+    "lng": 29.0167385,
+    "d": 45507
+   },
+   {
+    "q": "Müzesi, Uşak",
+    "name": "Takmak Köyü Etnografya Müzesi, 64-55, Elvanlar Mahallesi, Takmak, Eşme, Uşak, Ege Bölgesi, 64600, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.4483755,
+    "lng": 28.9726178,
+    "d": 44830
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 1471707
+   }
+  ]
+ },
+ {
+  "id": 5182,
+  "n": "Van Akdamar Anıt Müzesi",
+  "il": "Van",
+  "lat": 38.34167,
+  "lng": 43.03528,
+  "nom": [],
+  "wd": []
+ },
+ {
+  "id": 5183,
+  "n": "Van Müzesi",
+  "il": "Van",
+  "lat": 38.50394,
+  "lng": 43.34349,
+  "nom": [
+   {
+    "q": "Müzesi, Van",
+    "name": "Van Müzesi, Melen Caddesi, Yalı Mahallesi, Van, İpekyolu, Van, Doğu Anadolu Bölgesi, 65040, Türkiye",
+    "t": "tourism/museum",
+    "lat": 38.5039427,
+    "lng": 43.3434943,
+    "d": 0
+   }
+  ],
+  "wd": [
+   {
+    "q": "Q6940904",
+    "name": "Kraków Sigortacılık Müzesi",
+    "lat": 50.0644328,
+    "lng": 19.9337804,
+    "d": 2248520
+   }
+  ]
+ },
+ {
+  "id": 5185,
+  "n": "Kdz. Ereğli Müzesi",
+  "il": "Zonguldak",
+  "lat": 41.28211,
+  "lng": 31.41665,
+  "nom": [],
+  "wd": []
+ }
+]
