@@ -1,0 +1,29 @@
+name: Yeni yer denetimi
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['deneme/yeni-kontrol.mjs', 'deneme/yeni-yerler.json']
+
+permissions:
+  contents: write
+
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node deneme/yeni-kontrol.mjs
+      - name: Raporu dala yaz
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/r && cp -r rapor/. /tmp/r/ && rm -rf rapor
+          for i in 1 2 3; do git fetch -q origin deneme-rapor && git checkout -q -B deneme-rapor origin/deneme-rapor && break; sleep 5; done
+          mkdir -p rapor && cp -r /tmp/r/. rapor/
+          git add -f rapor && git commit -qm "Yeni yer denetimi $(date -u +%F)" && (git push origin deneme-rapor || (sleep 20 && git pull -q --rebase origin deneme-rapor && git push origin deneme-rapor))
