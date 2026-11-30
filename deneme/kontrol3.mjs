@@ -1,8 +1,8 @@
-// Kullanıcının düzelttiği konumların bağımsız denetimi: Nominatim ad araması, Overpass (il içinde ad), Wikidata, ters adres.
+// Kullanıcının düzelttiği konumların bağımsız denetimi: Nominatim ad araması, Wikidata, ters adres.
 import fs from 'node:fs';
 const UA = 'YolustuTarih/1.0 (https://github.com/ESH2026/yolustu-tarih; konum denetimi)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-async function get(url, opt = {}) { for (let i = 0; i < 3; i++) { try { const r = await fetch(url, { ...opt, headers: { 'User-Agent': UA, 'Accept-Language': 'tr', ...(opt.headers || {}) }, signal: AbortSignal.timeout(90000) }); if (r.ok) return await r.json(); console.log('HTTP', r.status, url.slice(0, 80)); } catch (e) { console.log('HATA', e.message); } await sleep(4000 * (i + 1)); } return null; }
+async function get(url, opt = {}) { for (let i = 0; i < 3; i++) { try { const r = await fetch(url, { ...opt, headers: { 'User-Agent': UA, 'Accept-Language': 'tr', ...(opt.headers || {}) }, signal: AbortSignal.timeout(30000) }); if (r.ok) return await r.json(); console.log('HTTP', r.status, url.slice(0, 80)); } catch (e) { console.log('HATA', e.message); } await sleep(4000 * (i + 1)); } return null; }
 const R = 6371008.8, rad = Math.PI / 180;
 const hav = (p, q) => { const x = Math.sin((q[0] - p[0]) * rad / 2) ** 2 + Math.cos(p[0] * rad) * Math.cos(q[0] * rad) * Math.sin((q[1] - p[1]) * rad / 2) ** 2; return Math.round(2 * R * Math.asin(Math.sqrt(x))); };
 const L = JSON.parse(fs.readFileSync('deneme/kontrol3-girdi.json', 'utf8'));
@@ -13,11 +13,6 @@ for (const s of L) {
   for (const q of s.q) {
     const j = await get(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=4&countrycodes=tr&q=${encodeURIComponent(q)}`); await sleep(1200);
     for (const x of j || []) r.nom.push({ q, ad: x.display_name.slice(0, 120), t: x.category + '/' + x.type, lat: +x.lat, lng: +x.lon, ...ek([+x.lat, +x.lon]) });
-  }
-  const ovq = `[out:json][timeout:80];area["name"="${s.il}"]["admin_level"="4"]->.a;nwr(area.a)["name"~"${s.ov}",i];out center 40;`;
-  for (const ep of ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']) {
-    const j = await get(ep, { method: 'POST', body: 'data=' + encodeURIComponent(ovq), headers: { 'Content-Type': 'application/x-www-form-urlencoded' } });
-    if (j) { for (const e of j.elements || []) { const p = e.center ? [e.center.lat, e.center.lon] : [e.lat, e.lon]; if (p[0] == null) continue; r.ov.push({ ad: e.tags.name, t: Object.entries(e.tags).filter(([k]) => /^(historic|tourism|amenity|natural|building|man_made|place)$/.test(k)).map(([k, v]) => k + '=' + v).join(','), lat: p[0], lng: p[1], ...ek(p) }); } r.ovOk = true; break; }
   }
   r.ov.sort((a, b) => Math.min(a.dEski, a.dYeni) - Math.min(b.dEski, b.dYeni)); r.ov = r.ov.slice(0, 12);
   const w = await get(`https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=tr&uselang=tr&limit=6&search=${encodeURIComponent(s.n)}`);
