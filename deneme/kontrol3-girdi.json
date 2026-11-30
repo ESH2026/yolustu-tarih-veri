@@ -1,0 +1,15 @@
+[
+ {"id":8535,"n":"Çanakkale Şehitler Abidesi","il":"Çanakkale","q":["Çanakkale Şehitleri Abidesi","Çanakkale Şehitleri Anıtı"],"ov":"Şehitler(i)? (Abidesi|Anıtı)","eski":[40.05028,26.21806],"yeni":[40.05083,26.21861]},
+ {"id":8540,"n":"Yürüyen Köşk","il":"Yalova","q":["Yürüyen Köşk, Yalova","Yürüyen Köşk"],"ov":"Yürüyen","eski":[40.66306,29.28694],"yeni":[40.66318,29.28698]},
+ {"id":8542,"n":"Ayazini","il":"Afyonkarahisar","q":["Ayazini, İhsaniye","Ayazini"],"ov":"Ayazini","eski":[39.04889,30.48306],"yeni":[39.04885,30.48315]},
+ {"id":8553,"n":"Haruniye Kalesi","il":"Osmaniye","q":["Haruniye Kalesi","Haruniye Kalesi, Düziçi"],"ov":"Haruniye","eski":[37.28972,36.48056],"yeni":[37.2725,36.49444]},
+ {"id":8560,"n":"Gevher Nesibe Şifahanesi","il":"Kayseri","q":["Gevher Nesibe Şifahanesi","Selçuklu Uygarlığı Müzesi, Kayseri"],"ov":"Gevher Nesibe|Selçuklu Uygarlığı","eski":[38.72444,35.48528],"yeni":[38.72445,35.48535]},
+ {"id":8566,"n":"İşhan Kilisesi","il":"Artvin","q":["İşhan Kilisesi","İşhan Manastırı","İşhan, Yusufeli"],"ov":"İşhan|Işhan|Ishan","eski":[40.78194,41.67806],"yeni":[40.78528,41.67861]},
+ {"id":8570,"n":"Meryem Ana Manastırı","il":"Giresun","q":["Meryem Ana Manastırı, Şebinkarahisar","Meryem Ana Kilisesi, Şebinkarahisar"],"ov":"Meryem Ana","eski":[40.25806,38.43194],"yeni":[40.25833,38.43167]},
+ {"id":8579,"n":"Zağ Mağaraları","il":"Bingöl","q":["Zağ Mağaraları","Zağ Mağaraları, Solhan"],"ov":"Zağ","eski":[38.89556,40.95806],"yeni":[38.89861,40.96194]},
+ {"id":8582,"n":"Meydan Medresesi","il":"Hakkâri","q":["Meydan Medresesi, Hakkari","Meydan Medresesi"],"ov":"Medrese","eski":[37.57361,43.73694],"yeni":[37.57639,43.73972]},
+ {"id":8584,"n":"Tuzluca Tuz Mağaraları","il":"Iğdır","q":["Tuzluca Tuz Mağarası","Tuz Mağarası, Tuzluca"],"ov":"Tuz","eski":[40.04306,43.65194],"yeni":[40.04583,43.65528]},
+ {"id":8589,"n":"On Gözlü Köprü","il":"Diyarbakır","q":["On Gözlü Köprü, Diyarbakır","Dicle Köprüsü, Diyarbakır"],"ov":"On Gözlü|Dicle Köprüsü","eski":[37.88722,40.22806],"yeni":[37.88722,40.22806]},
+ {"id":0,"n":"Karaca Mağarası","il":"Gümüşhane","q":["Karaca Mağarası","Karaca Mağarası, Torul"],"ov":"Karaca","eski":[40.62583,39.49056],"yeni":[40.545,39.40306]},
+ {"id":0,"n":"Kromni Vadisi","il":"Gümüşhane","q":["Kromni, Gümüşhane","Kurum, Gümüşhane","Krom Vadisi","Yağlıdere, Gümüşhane"],"ov":"Krom|Kurum|Yağlıdere","eski":[40.62583,39.49056],"yeni":[40.62583,39.49056]}
+]
