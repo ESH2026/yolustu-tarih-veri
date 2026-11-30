@@ -150,5 +150,5 @@
 {"id":149,"n":"Harran Ören Yeri","il":"Şanlıurfa","ilce":"Harran","lat":36.859664,"lng":39.035295,"pid":"ChIJwScNu9c9NBUREW2uq0uJHVg","c":"antik","u":"Ücretsiz","w":"Harran","durum":"Kapalı","dn":"ŞANLIURFA HARRAN ÖRENYERİ","kapali":1},
 {"id":150,"n":"Karahantepe Ören Yeri","il":"Şanlıurfa","ilce":"Haliliye","lat":37.094855,"lng":39.304522,"pid":"ChIJD-Mvp71UNBURPNHzEfVy5m0","c":"antik","u":"Ücretsiz","w":"Karahan Tepe","dn":"KARAHANTEPE ÖRENYERİ"},
 {"id":151,"n":"Şanlıurfa Kalesi","il":"Şanlıurfa","ilce":"Eyyübiye","lat":37.14571,"lng":38.78412,"pid":"ChIJP7XuOptxNBURIZ5n5zvOsR4","c":"kale","u":"MüzeKart","w":"Urfa Castle","durum":"Kapalı","dn":"ŞANLIURFA KALESİ","kapali":1},
-{"id":152,"n":"Silifke Astım Mağarası","il":"Mersin","ilce":"","lat":36.44917,"lng":34.10306,"c":"kaya","u":"MüzeKart","dn":"MERSİN SİLİFKE ASTIM MAĞARASI","yeni":"2026-11-29","not":"Konum otomatik bulundu, doğrulanmadı"}
+{"id":152,"n":"Silifke Astım Mağarası","il":"Mersin","ilce":"Silifke","lat":36.44917,"lng":34.10306,"c":"kaya","u":"MüzeKart","dn":"MERSİN SİLİFKE ASTIM MAĞARASI","yeni":"2026-11-29","not":"Konum otomatik bulundu, doğrulanmadı"}
 ]

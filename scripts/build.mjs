@@ -395,6 +395,10 @@ async function searchPage(host, s) {
 const prevImg = {}; for (const s of (prevSites ? prevSites.bakanlik.concat(prevSites.muze || [], prevSites.ek) : [])) if (s.img) prevImg[s.id] = s.img;
 { const n = {}; for (const v of Object.values(prevImg)) n[v] = (n[v] || 0) + 1; for (const [id, v] of Object.entries(prevImg)) if (n[v] >= 2 || !imgPath(v.split('/').pop())) delete prevImg[id]; }
 const fullImg = process.env.EV === '1' || process.env.IMG === '1' || !Object.keys(prevImg).length;
+/* Elle düzeltilen Vikipedi/Wikidata eşleşmeleri (veri/wiki-duzeltme.json): { id: { w, tw, q, img } }; boş değer = yok, arama yapılmaz.
+   Ör. İstanbul'daki Kız Kulesi'ne Rize'deki Kız Kalesi'nin sayfası ve fotoğrafı eşleşmişti. */
+const WFIX = fs.existsSync('veri/wiki-duzeltme.json') ? JSON.parse(fs.readFileSync('veri/wiki-duzeltme.json', 'utf8')) : {};
+for (const s of BASE.concat(MUZE)) { const f = WFIX[s.id]; if (!f) continue; s._fix = f; for (const k of ['w', 'tw', 'q']) if (k in f) { if (f[k]) s[k] = f[k]; else delete s[k]; } delete prevImg[s.id]; }
 try {
   const ALLS = BASE.concat(MUZE.filter(m => !m.yok && !(m.c !== 'muze' && BASE.some(b => hav([b.lat, b.lng], [m.lat, m.lng]) < 2000))), FINAL);
   const need = fullImg ? ALLS : ALLS.filter(s => !prevImg[s.id]);
@@ -405,7 +409,7 @@ try {
   let fixedW = 0;
   for (const s of need) {
     let p = s.w ? en[s.w] : null;
-    if (s.src !== 'w' && (!p || p.bad)) { const f = await searchPage('en.wikipedia.org', s); await sleep(250); if (f) { p = { title: f.title, file: f.pageimage || null, q: f.pageprops && f.pageprops.wikibase_item }; if (s.w !== f.title) fixedW++; s.w = f.title; } else if (p && p.bad) { delete s.w; p = null; } }
+    if (s.src !== 'w' && !s._fix && (!p || p.bad)) { const f = await searchPage('en.wikipedia.org', s); await sleep(250); if (f) { p = { title: f.title, file: f.pageimage || null, q: f.pageprops && f.pageprops.wikibase_item }; if (s.w !== f.title) fixedW++; s.w = f.title; } else if (p && p.bad) { delete s.w; p = null; } }
     if (!p || p.bad) continue;
     if (!s.q && p.q) s.q = p.q; s._en = p.file;
   }
@@ -413,10 +417,10 @@ try {
   const qs0 = [...new Set(need.filter(s => s.q && !s.tw).map(s => s.q))];
   for (let i = 0; i < qs0.length; i += 50) {
     const j = await getJSON(`https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks&sitefilter=trwiki&ids=${qs0.slice(i, i + 50).join('|')}`);
-    for (const s of need) { const e = s.q && j.entities && j.entities[s.q]; if (e && e.sitelinks && e.sitelinks.trwiki && !s.tw) s.tw = e.sitelinks.trwiki.title; }
+    for (const s of need) { const e = s.q && j.entities && j.entities[s.q]; if (e && e.sitelinks && e.sitelinks.trwiki && !s.tw && !s._fix) s.tw = e.sitelinks.trwiki.title; }
     await sleep(200);
   }
-  for (const s of need.filter(s => s.src !== 'w' && !s.tw)) { const f = await searchPage('tr.wikipedia.org', s); await sleep(250); if (f) { s.tw = f.title; if (!s.q && f.pageprops) s.q = f.pageprops.wikibase_item; } }
+  for (const s of need.filter(s => s.src !== 'w' && !s.tw && !s._fix)) { const f = await searchPage('tr.wikipedia.org', s); await sleep(250); if (f) { s.tw = f.title; if (!s.q && f.pageprops) s.q = f.pageprops.wikibase_item; } }
   const tr = await pageInfo('tr.wikipedia.org', [...new Set(need.filter(s => s.tw).map(s => s.tw))]);
   for (const s of need) { const p = s.tw && tr[s.tw]; if (!p) continue; if (p.bad) { if (s.src !== 'w') delete s.tw; continue; } if (!s.q && p.q) s.q = p.q; s._tr = p.file; }
   /* Vikiveri: P18 (görsel), P373 (Commons kategorisi) */
@@ -472,6 +476,7 @@ try {
       await sleep(200);
     }
     if (!s.img && !fullImg && prevImg[s.id]) s.img = prevImg[s.id];
+    if (s._fix && 'img' in s._fix) { if (s._fix.img) s.img = s._fix.img; else delete s.img; }
     if (!s.img) delete s.img;
     delete s._en; delete s._tr; delete s._c; delete s._cat; delete s._p18;
   }
@@ -540,7 +545,7 @@ else try {
 
 /* ---------- 4) çıktı: dist/sites.json, dist/ev.json, dist/version.json, DEGISIKLIKLER.md ---------- */
 const hash = o => crypto.createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 12);
-const pub = s => { const o = { ...s }; delete o.dn; delete o.yok; delete o.kk; const k = [o.durum, o.not].filter(Boolean).join(' · '); delete o.durum; delete o.not; if (k) o.k = k; return o; };
+const pub = s => { const o = { ...s }; delete o.dn; delete o.yok; delete o.kk; delete o._fix; const k = [o.durum, o.not].filter(Boolean).join(' · '); delete o.durum; delete o.not; if (k) o.k = k; return o; };
 const bak = BASE.map(pub);
 /* müze olmayan yapılardan Bakanlık ören yeri kaydıyla aynı yerde olanlar (ör. Ahlat Selçuklu Mezarları) tekrar etmesin */
 const dupOfBase = m => m.c !== 'muze' && BASE.some(b => hav([b.lat, b.lng], [m.lat, m.lng]) < 2000);
