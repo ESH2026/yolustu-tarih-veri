@@ -550,6 +550,17 @@ const bak = BASE.map(pub);
 /* müze olmayan yapılardan Bakanlık ören yeri kaydıyla aynı yerde olanlar (ör. Ahlat Selçuklu Mezarları) tekrar etmesin */
 const dupOfBase = m => m.c !== 'muze' && BASE.some(b => hav([b.lat, b.lng], [m.lat, m.lng]) < 2000);
 const muz = MUZE.filter(m => !m.yok && !dupOfBase(m)).map(pub);
+/* Google yer kimlikleri (veri/google-yer.json, scripts/google-yer.mjs): Google kurallarınca yalnız kimlik saklanır.
+   Kimlik, eşleştirildiği nokta bugünkü koordinatın 2 km yakınındaysa eklenir; konum taşındıysa yeniden sorgulanana dek eklenmez. */
+const GYER = fs.existsSync('veri/google-yer.json') ? JSON.parse(fs.readFileSync('veri/google-yer.json', 'utf8')) : {};
+let gpid = 0;
+for (const s of bak.concat(muz, dig)) {
+  const g = GYER[s.id];
+  if (s.pid || !g || !g.p || !g.k) continue;
+  const [la, lo] = g.k.split(',').map(Number);
+  if (hav([la, lo], [s.lat, s.lng]) <= 2000) { s.pid = g.p; gpid++; }
+}
+if (Object.keys(GYER).length) console.log('Google yer kimliği eklenen:', gpid);
 const sitesBody = { bakanlik: bak, muze: muz, ek: FINAL, diger: dig };
 const hS = hash(sitesBody), hE = hash(EV && { s: EV.s, p: EV.p });
 /* Vikipedi tarafındaki değişiklikler */
