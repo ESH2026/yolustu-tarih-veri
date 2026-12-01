@@ -2,7 +2,8 @@ name: Google yer kimlikleri
 
 # Kimliği olmayan yerler için Google Places "Text Search" ile yer kimliği (place ID) bulur → veri/google-yer.json.
 # Google kurallarınca yalnız kimlik saklanır; Google'ın adı ve koordinatı yalnız eşleşme denetiminde kullanılır.
-# Gerekli sır: GOOGLE_PLACES_KEY. Ayda bir yalnız yeni/taşınan yerler sorgulanır (ücretsiz kota içinde).
+# Gerekli sır: GOOGLE_PLACES_KEY. Her gün çalışır; yalnız kimliği olmayan/taşınan yerleri sorgular, Google'ın günlük
+# sınırına takılınca durur ve kalanlar ertesi güne kalır. Kimlikler bir sonraki günlük veri derlemesinde yayımlanır.
 on:
   workflow_dispatch:
     inputs:
@@ -16,11 +17,10 @@ on:
         description: 'Daha önce eşleşmeyenleri yeniden dene (1)'
         default: '0'
   schedule:
-    - cron: "23 4 2 * *"
+    - cron: "37 8 * * *"   # Google günlük kotası 08:00 UTC (gece yarısı, Pasifik) yenilenir
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: google-yer
@@ -44,9 +44,8 @@ jobs:
           ONLY: ${{ inputs.only }}
           FORCE: ${{ inputs.force }}
         run: node scripts/google-yer.mjs
-      - name: Kaydet ve veriyi yeniden derle
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Kaydet
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
@@ -54,4 +53,3 @@ jobs:
           if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
           git commit -qm "Google yer kimlikleri güncellendi"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
-          gh workflow run guncelle.yml --ref main

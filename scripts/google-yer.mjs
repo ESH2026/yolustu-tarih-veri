@@ -7,6 +7,7 @@
 //
 // Anahtar: GOOGLE_PLACES_KEY (depo sırrı; Places API (New) açık, uygulama kısıtlaması olmayan anahtar).
 // Yalnız kimliği olmayan ya da koordinatı son sorgudan beri değişen yerler sorgulanır.
+// Google günlük sorgu sınırına takılınca durur, bulunanları kaydeder; kalanlar sonraki günlük çalıştırmada sorgulanır.
 // Ortam: LIMIT (en çok kaç sorgu, varsayılan 1000), ONLY (virgülle kimlik listesi), FORCE=1 (eşleşmeyenleri yeniden dene).
 import fs from 'node:fs';
 
@@ -71,6 +72,7 @@ async function search(s) {
       const j = await r.json().catch(() => ({}));
       if (r.ok) return j.places || [];
       const msg = (j.error && (j.error.status + ': ' + j.error.message)) || ('HTTP ' + r.status);
+      if (r.status === 429 && /RESOURCE_EXHAUSTED/.test(msg)) throw Object.assign(new Error(msg), { fatal: true, kota: true });
       if (r.status === 400 || r.status === 403) throw Object.assign(new Error(msg), { fatal: true });
       console.warn('Google:', msg);
     } catch (e) { if (e.fatal) throw e; console.warn('Google:', e.message); }
@@ -102,8 +104,14 @@ async function main() {
   console.log(`Sorgulanacak ${todo.length} yer (toplam ${all.length}, kayıtlı kimlik ${Object.values(prev).filter(g => g.p).length})`);
   const today = new Date().toISOString().slice(0, 10);
   const say = { ok: 0, uzak: 0, yok: 0 };
+  const save = () => fs.writeFileSync(OUT, '{\n' + Object.entries(prev).sort((a, b) => a[0] - b[0]).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n') + '\n}\n');
+  for (const sig of ['SIGINT', 'SIGTERM']) process.on(sig, () => { save(); process.exit(1); }); /* iptal edilse de bulunanlar kalsın */
+  let n = 0;
   for (const s of todo) {
-    const res = await search(s);
+    let res;
+    try { res = await search(s); }
+    catch (e) { if (!e.kota) { save(); throw e; } console.log('Google günlük sorgu sınırı doldu; kalan yerler bir sonraki çalıştırmada sorgulanacak.'); break; }
+    if (++n % 10 === 0) save();
     if (res === null) { console.log(`HATA ${s.id} ${s.n}`); continue; }
     let best = null, uzak = null;
     for (const p of res) {
@@ -119,8 +127,7 @@ async function main() {
     else { say.yok++; console.log(`YOK ${s.id} · ${s.n} (${s.il})`); }
     await new Promise(r => setTimeout(r, 120));
   }
-  const sorted = Object.fromEntries(Object.entries(prev).sort((a, b) => a[0] - b[0]));
-  fs.writeFileSync(OUT, '{\n' + Object.entries(sorted).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n') + '\n}\n');
+  save();
   console.log(`Sonuç: ${say.ok} eşleşti, ${say.uzak} uzakta benzer ad (kimlik yazılmadı), ${say.yok} bulunamadı.`);
 }
 
