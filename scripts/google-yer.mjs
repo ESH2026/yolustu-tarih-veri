@@ -52,7 +52,7 @@ export function judge(s, gName, d) {
   const ortakD = D.filter(t => B.some(u => same(t, u))).length;
   const oran = ortak / A.length, oranB = B.filter(u => A.some(t => same(t, u))).length / B.length;
   /* yalnız genel sözcüklerden oluşan adlar (Amasya Müzesi ~ Amasya Arkeoloji Müzesi): hepsi geçiyor ve 300 m içinde */
-  const adUyar = ortakD >= 1 || (D.length === 0 && oran >= 0.6 && oranB >= 0.6) || (D.length === 0 && oran === 1 && d <= 300);
+  const adUyar = ortakD >= 1 || (D.length === 0 && oran >= 0.6 && oranB >= 0.6) || (D.length === 0 && oran === 1 && d <= 300 && B.every(genel));
   if (adUyar && d <= 2000) return { ok: true, puan: ortakD * 10 + oran + oranB - d / 1e5 };
   if (adUyar && d <= 30000) return { ok: false, uzak: true };
   return { ok: false };
