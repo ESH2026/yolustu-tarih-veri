@@ -51,8 +51,9 @@ export function judge(s, gName, d) {
   const ortak = A.filter(t => B.some(u => same(t, u))).length;
   const ortakD = D.filter(t => B.some(u => same(t, u))).length;
   const oran = ortak / A.length, oranB = B.filter(u => A.some(t => same(t, u))).length / B.length;
-  const adUyar = ortakD >= 1 || (D.length === 0 && oran >= 0.6 && oranB >= 0.6);
-  if (adUyar && d <= 2000) return { ok: true, puan: ortakD * 10 + oran - d / 1e5 };
+  /* yalnız genel sözcüklerden oluşan adlar (Amasya Müzesi ~ Amasya Arkeoloji Müzesi): hepsi geçiyor ve 300 m içinde */
+  const adUyar = ortakD >= 1 || (D.length === 0 && oran >= 0.6 && oranB >= 0.6) || (D.length === 0 && oran === 1 && d <= 300);
+  if (adUyar && d <= 2000) return { ok: true, puan: ortakD * 10 + oran + oranB - d / 1e5 };
   if (adUyar && d <= 30000) return { ok: false, uzak: true };
   return { ok: false };
 }
@@ -113,7 +114,7 @@ async function main() {
       else if (v.uzak && (!uzak || d < uzak)) uzak = d;
     }
     prev[s.id] = { p: best ? best.id : null, k: kOf(s), t: today };
-    if (best) { say.ok++; console.log(`TAMAM ${s.id} ${Math.round(best.d)} m · ${s.n}`); }
+    if (best) { say.ok++; console.log(`TAMAM ${s.id} ${Math.round(best.d)} m · ${s.n}${best.d > 500 ? ' — 500 m üstü: konumumuzu OSM/Wikidata ile denetle' : ''}`); }
     else if (uzak) { say.uzak++; prev[s.id].u = 1; console.log(`UZAK ${s.id} ${(uzak / 1000).toFixed(1)} km · ${s.n} (${s.il}) — konumumuzu OSM/Wikidata ile yeniden denetle`); }
     else { say.yok++; console.log(`YOK ${s.id} · ${s.n} (${s.il})`); }
     await new Promise(r => setTimeout(r, 120));
