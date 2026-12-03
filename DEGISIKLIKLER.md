@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## 2026-12-03
+
+- Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
+
 ## 2026-12-01
 
 - Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
