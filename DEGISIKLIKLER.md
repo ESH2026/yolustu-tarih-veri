@@ -1,5 +1,12 @@
 # Değişiklikler
 
+## 2026-12-18
+
+- Aydın Arkeoloji Müzesi (Aydın): kapalı/ücret notu kalktı
+- İzmir Atatürk Müzesi (İzmir): kapalı/ücret notu kalktı
+- Kocaeli Av Köşkü Saray Müzesi (Kocaeli): kapalı/ücret notu kalktı
+- Mersin Silifke Atatürk Evi ve Etnografya Müzesi (Mersin): kapalı/ücret notu kalktı
+
 ## 2026-12-15
 
 - Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
