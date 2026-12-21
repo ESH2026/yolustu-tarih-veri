@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## 2026-12-21
+
+- Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
+
 ## 2026-12-18
 
 - Aydın Arkeoloji Müzesi (Aydın): kapalı/ücret notu kalktı
