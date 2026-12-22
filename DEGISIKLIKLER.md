@@ -1,5 +1,10 @@
 # Değişiklikler
 
+## 2026-12-22
+
+- Ankara Etnografya Müzesi (Ankara): "10 Eylül 2025 kapalı"
+- Elbistan Şehir Müzesi (Kahramanmaraş): "17.11.2026-22.12.2026 tarihleri arasında ziyarete kapatıl"
+
 ## 2026-12-21
 
 - Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
