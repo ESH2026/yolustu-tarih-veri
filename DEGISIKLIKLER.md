@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## 2026-12-23
+
+- Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
+
 ## 2026-12-22
 
 - Ankara Etnografya Müzesi (Ankara): "10 Eylül 2025 kapalı"
@@ -159,7 +163,3 @@
 ## 2026-11-29
 
 - Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
-
-## 2026-11-29
-
-- İlk sürüm: Bakanlık listesi 152 yer, Vikipedi listesi 833 yer
