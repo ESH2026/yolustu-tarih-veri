@@ -118,7 +118,7 @@
 {"id":5117,"n":"Kırşehir Ahilik Müzesi","il":"Kırşehir","ilce":"Ahievran Mahallesi","lat":39.14825,"lng":34.15887,"c":"muze","u":"MüzeKart","dn":"KIRŞEHİR AHİLİK MÜZESİ","kk":"elle düzeltildi 2026-11 (OSM: Ahi Evran Külliyesi)"},
 {"id":5118,"n":"Atatürk, Redif ve Etnografya Müzesi","il":"Kocaeli","ilce":"İzmit","lat":40.76401,"lng":29.92136,"c":"muze","u":"Ücretsiz","dn":"ATATÜRK, REDİF VE ETNOGRAFYA MÜZESİ","durum":"Kapalı","kapali":1},
 {"id":5119,"n":"Kocaeli Av Köşkü Saray Müzesi","il":"Kocaeli","ilce":"İzmit","lat":40.7631,"lng":29.92061,"c":"muze","u":"MüzeKart","dn":"KOCAELİ AV KÖŞKÜ SARAY MÜZESİ"},
-{"id":5120,"n":"Osman Hamdi Bey Müzesi","il":"Kocaeli","ilce":"Gebze","lat":40.7695,"lng":29.42729,"c":"muze","u":"Ücretsiz","dn":"OSMAN HAMDİ BEY MÜZESİ"},
+{"id":5120,"n":"Osman Hamdi Bey Müzesi","il":"Kocaeli","ilce":"Gebze","lat":40.7695,"lng":29.42729,"c":"muze","u":"Ücretsiz","dn":"OSMAN HAMDİ BEY MÜZESİ","durum":"01 şubat 2027 tarihine kadar ücretsiz"},
 {"id":5121,"n":"Kocaeli Arkeoloji Müzesi","il":"Kocaeli","ilce":"İzmit","lat":40.76255,"lng":29.91589,"c":"muze","u":"MüzeKart","dn":"KOCAELİ ARKEOLOJİ MÜZESİ"},
 {"id":5122,"n":"Konya Akşehir Batı Cephesi Karargahı Müzesi","il":"Konya","ilce":"Akşehir","lat":38.35814,"lng":31.41509,"c":"muze","u":"Ücretsiz","dn":"KONYA AKŞEHİR BATI CEPHESİ KARARGAHI MÜZESİ"},
 {"id":5123,"n":"Konya Akşehir N.hoca Ark.ve Etn.müzesi","il":"Konya","ilce":"Akşehir","lat":38.35676,"lng":31.41132,"c":"muze","u":"Ücretsiz","dn":"KONYA AKŞEHİR N.HOCA ARK.VE ETN.MÜZESİ"},
