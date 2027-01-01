@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## 2027-01-01
+
+- Hadrianapolis Ören Yeri (Karabük): kapalı/ücret notu kalktı
+
 ## 2026-12-31
 
 - Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
@@ -155,10 +159,6 @@
 ## 2026-11-29
 
 - Müzeler eklendi: 186 müze ve tarihi yapı
-
-## 2026-11-29
-
-- Veri yenilendi (şarj/otopark ya da küçük düzeltmeler)
 
 ## 2026-11-29
 
